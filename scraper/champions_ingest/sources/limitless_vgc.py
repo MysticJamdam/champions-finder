@@ -176,12 +176,16 @@ class LimitlessVgcSource(HttpSource):
             format_key=format_key,
             members=[_to_member(m) for m in decklist],
             name=f"{tournament.get('name', 'Tournament')} — {entry.get('name') or player_slug}",
-            # play.limitlesstcg.com, the same host the API lives on, so the
-            # id means the same thing on both. limitlessvgc.com/tournaments/{id}
-            # also returns 200 but ignores the id and renders an unrelated
-            # event, which is exactly the kind of wrong that a status-code
-            # check does not catch — verify the page names the right tournament.
-            source_url=f"https://play.limitlesstcg.com/tournament/{tid}",
+            # Deep link to THIS player's list, not to the tournament.
+            #
+            # A big event contributes thousands of teams, so a tournament-level
+            # link makes every one of them point at the same page — technically
+            # correct and useless, since the thing being cited is one player's
+            # six. The player page names them in its title, which is how this
+            # was verified: a 200 alone proved nothing here, and an earlier
+            # host (limitlessvgc.com) returned 200 while rendering an
+            # unrelated event.
+            source_url=f"https://play.limitlesstcg.com/tournament/{tid}/player/{player_slug}",
             published_on=_to_date(played),
             # Deliberately None. Limitless reports placements, not usage counts,
             # and inventing a popularity figure would make the column a lie.
