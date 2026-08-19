@@ -176,9 +176,12 @@ class LimitlessVgcSource(HttpSource):
             format_key=format_key,
             members=[_to_member(m) for m in decklist],
             name=f"{tournament.get('name', 'Tournament')} — {entry.get('name') or player_slug}",
-            # /tournaments/ plural. The singular form 404s — limitlessvgc.com
-            # and play.limitlesstcg.com use opposite conventions for this path.
-            source_url=f"https://limitlessvgc.com/tournaments/{tid}",
+            # play.limitlesstcg.com, the same host the API lives on, so the
+            # id means the same thing on both. limitlessvgc.com/tournaments/{id}
+            # also returns 200 but ignores the id and renders an unrelated
+            # event, which is exactly the kind of wrong that a status-code
+            # check does not catch — verify the page names the right tournament.
+            source_url=f"https://play.limitlesstcg.com/tournament/{tid}",
             published_on=_to_date(played),
             # Deliberately None. Limitless reports placements, not usage counts,
             # and inventing a popularity figure would make the column a lie.

@@ -123,6 +123,19 @@ export function TeamPage() {
           </p>
         )}
 
+        {/* 89% of the corpus comes from a source that publishes no stat
+            points. Saying so beats silently omitting the section, which reads
+            as the page being broken rather than the data being absent. */}
+        {!team.spread_reference &&
+          !team.members.some((m) => m.build?.stat_points) && (
+            <p className="mt-3 rounded-lg border border-base-700 bg-base-900/60 px-3 py-2 text-xs text-base-300">
+              <span className="text-base-100">{team.source.name}</span> publishes
+              species, items, abilities, natures and moves, but not stat spreads —
+              so this sheet has none. Teams from VGCPastes include them, and a team
+              built identically to one of those borrows its spread with attribution.
+            </p>
+          )}
+
         {team.source.is_sample && (
           <p className="mt-3 rounded-lg border border-amber-500/30 bg-amber-500/5 px-3 py-2 text-xs text-amber-200/90">
             Synthetic development data. Species, items, moves and spreads are legal
