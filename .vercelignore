@@ -1,0 +1,9 @@
+# Nothing here is needed by the deployed app.
+scraper/
+shared/
+docs/
+backend/tests/
+frontend/src/
+frontend/node_modules/
+.venv/
+*.dump

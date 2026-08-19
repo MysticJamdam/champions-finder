@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  /* Dark, dense, competitive-tool palette. Not a SaaS dashboard: the
+     background is near-black so sprites and the search field carry the page. */
+  --color-base-950: #06070a;
+  --color-base-900: #0b0d12;
+  --color-base-850: #10131a;
+  --color-base-800: #161a23;
+  /* 700 and below are structure — borders, rules, separators — and never
+     carry text. 400 is the floor for readable secondary text: measured 4.9:1
+     on the page background, where the previous value sat at 4.39 and failed. */
+  --color-base-700: #262d3b;
+  --color-base-600: #3d4657;
+  --color-base-500: #5c6879;
+  --color-base-400: #838fa1;
+  --color-base-300: #a4aebe;
+  --color-base-200: #c5cdda;
+  --color-base-100: #e6eaf1;
+
+  /* Accent is the Champions gimmick colour: Mega Evolution keystone. */
+  --color-accent-400: #ff4f7a;
+  --color-accent-500: #f42d60;
+  --color-accent-600: #d11048;
+
+  --color-match-400: #34e2a0;
+  --color-match-500: #12c983;
+  --color-mega-400: #b07bff;
+  --color-mega-500: #8b4dff;
+
+  --font-sans: "Inter var", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "JetBrains Mono", "SFMono-Regular", Menlo, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-base-950 text-base-100 font-sans antialiased;
+  /* One light source, top-left, so the search field sits in the lit area and
+     the results list falls away below it. Replaces a centred red vignette that
+     lit nothing in particular. */
+  background-image:
+    radial-gradient(ellipse 70% 40% at 8% -8%, rgba(244, 45, 96, 0.13), transparent 62%),
+    radial-gradient(ellipse 60% 45% at 92% -12%, rgba(139, 77, 255, 0.09), transparent 60%);
+  background-attachment: fixed;
+}
+
+/* Sprites are small pixel art; smoothing them turns them to mush. */
+.sprite {
+  image-rendering: pixelated;
+}
+
+/* Every number in this app is a quantity to compare — usage counts, stat
+   points, dates, rental codes. Lining them up is legibility, not decoration. */
+.tnum {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* The app is driven from the keyboard with a battle timer running, so focus
+   has to be unmistakable rather than tasteful. */
+:focus-visible {
+  outline: 2px solid var(--color-accent-500);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background: var(--color-accent-500);
+  color: white;
+}
+
+/* Compact scrollbars — the results list is the main scrolling surface. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-base-600) transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,11 @@
+# Dependencies for the deployed serverless API.
+#
+# The backend is installed as a path dependency so it lands in site-packages
+# and gets bundled with the function; an editable install would leave the
+# package outside the traced files and fail at import. Its own pyproject pulls
+# in fastapi, sqlalchemy, psycopg and pydantic.
+#
+# The ingestion pipeline is deliberately absent: it is a local batch job that
+# writes to the same database, and shipping it would put scraping code in a
+# public request path for no reason.
+./backend

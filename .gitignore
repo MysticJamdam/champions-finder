@@ -1,0 +1,24 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+scraper/data/cache/
+
+*.dump
+
+# Generated export. Rewritten wholesale by every scrape, so committing it would
+# add ~17 MB of undiffable churn to history per update. Deploys are built and
+# pushed from a machine that has the database; regenerate with:
+#   python scraper/tools/export_static.py
+frontend/public/data/
+build/
+.vercel/

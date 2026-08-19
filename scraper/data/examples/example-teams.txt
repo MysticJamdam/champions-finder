@@ -1,0 +1,123 @@
+name: Example Reg M-B Team (paste format demo)
+player: Example Player
+placement: Top 8
+date: 2026-07-20
+popularity: 128
+url: https://example.com/teams/demo-1
+---
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+SP: 32 HP / 4 Atk / 30 SpD
+Careful Nature
+- Fake Out
+- Knock Off
+- Parting Shot
+- Will-O-Wisp
+
+Gholdengo @ Choice Scarf
+Ability: Good As Gold
+SP: 4 HP / 32 SpA / 30 Spe
+Modest Nature
+- Make It Rain
+- Shadow Ball
+- Nasty Plot
+- Protect
+
+Archaludon @ Leftovers
+Ability: Stamina
+SP: 32 HP / 24 SpA / 10 Def
+Modest Nature
+- Electro Shot
+- Flash Cannon
+- Body Press
+- Protect
+
+Pelipper @ Focus Sash
+Ability: Drizzle
+SP: 4 HP / 32 SpA / 30 Spe
+Modest Nature
+- Hurricane
+- Weather Ball
+- Tailwind
+- Protect
+
+Farigiraf @ Iron Ball
+Ability: Armor Tail
+SP: 32 HP / 24 Def / 10 SpD
+Relaxed Nature
+- Psychic Noise
+- Trick Room
+- Helping Hand
+- Protect
+
+Mega Metagross @ Metagrossite
+Ability: Tough Claws
+SP: 4 HP / 32 Atk / 30 Spe
+Adamant Nature
+- Meteor Mash
+- Bullet Punch
+- Ice Punch
+- Protect
+
+===
+name: Example legacy-format import (EV conversion demo)
+date: 2026-07-02
+popularity: 44
+url: https://example.com/teams/demo-2
+---
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+Level: 50
+Tera Type: Grass
+EVs: 252 HP / 4 Atk / 252 SpD
+IVs: 0 Spe
+Careful Nature
+- Fake Out
+- Knock Off
+- Parting Shot
+- Will-O-Wisp
+
+Whimsicott @ Focus Sash
+Ability: Prankster
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Moonblast
+- Tailwind
+- Encore
+- Helping Hand
+
+Gholdengo @ Life Orb
+Ability: Good As Gold
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+- Make It Rain
+- Shadow Ball
+- Nasty Plot
+- Protect
+
+Pelipper @ Damp Rock
+Ability: Drizzle
+EVs: 252 HP / 4 SpA / 252 Spe
+Timid Nature
+- Hurricane
+- Weather Ball
+- Tailwind
+- Protect
+
+Farigiraf @ Leftovers
+Ability: Armor Tail
+EVs: 252 HP / 252 Def / 4 SpD
+Relaxed Nature
+- Psychic Noise
+- Trick Room
+- Helping Hand
+- Protect
+
+Archaludon @ Assault Vest
+Ability: Stamina
+EVs: 252 HP / 252 SpA / 4 Def
+Modest Nature
+- Electro Shot
+- Flash Cannon
+- Body Press
+- Dragon Tail

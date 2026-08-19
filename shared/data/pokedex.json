@@ -1,0 +1,10351 @@
+{
+ "generated_at": "2026-08-16T05:24:07.563641+00:00",
+ "source": "pokeapi.co",
+ "count": 1293,
+ "pokemon": [
+  {
+   "slug": "bulbasaur",
+   "name": "Bulbasaur",
+   "base_slug": "bulbasaur",
+   "form_slug": null,
+   "dex_no": 1,
+   "sprite_id": 1
+  },
+  {
+   "slug": "ivysaur",
+   "name": "Ivysaur",
+   "base_slug": "ivysaur",
+   "form_slug": null,
+   "dex_no": 2,
+   "sprite_id": 2
+  },
+  {
+   "slug": "venusaur",
+   "name": "Venusaur",
+   "base_slug": "venusaur",
+   "form_slug": null,
+   "dex_no": 3,
+   "sprite_id": 3
+  },
+  {
+   "slug": "venusaur-mega",
+   "name": "Venusaur-Mega",
+   "base_slug": "venusaur",
+   "form_slug": "mega",
+   "dex_no": 3,
+   "sprite_id": 10033
+  },
+  {
+   "slug": "charmander",
+   "name": "Charmander",
+   "base_slug": "charmander",
+   "form_slug": null,
+   "dex_no": 4,
+   "sprite_id": 4
+  },
+  {
+   "slug": "charmeleon",
+   "name": "Charmeleon",
+   "base_slug": "charmeleon",
+   "form_slug": null,
+   "dex_no": 5,
+   "sprite_id": 5
+  },
+  {
+   "slug": "charizard",
+   "name": "Charizard",
+   "base_slug": "charizard",
+   "form_slug": null,
+   "dex_no": 6,
+   "sprite_id": 6
+  },
+  {
+   "slug": "charizard-mega-x",
+   "name": "Charizard-Mega-X",
+   "base_slug": "charizard",
+   "form_slug": "mega-x",
+   "dex_no": 6,
+   "sprite_id": 10034
+  },
+  {
+   "slug": "charizard-mega-y",
+   "name": "Charizard-Mega-Y",
+   "base_slug": "charizard",
+   "form_slug": "mega-y",
+   "dex_no": 6,
+   "sprite_id": 10035
+  },
+  {
+   "slug": "squirtle",
+   "name": "Squirtle",
+   "base_slug": "squirtle",
+   "form_slug": null,
+   "dex_no": 7,
+   "sprite_id": 7
+  },
+  {
+   "slug": "wartortle",
+   "name": "Wartortle",
+   "base_slug": "wartortle",
+   "form_slug": null,
+   "dex_no": 8,
+   "sprite_id": 8
+  },
+  {
+   "slug": "blastoise",
+   "name": "Blastoise",
+   "base_slug": "blastoise",
+   "form_slug": null,
+   "dex_no": 9,
+   "sprite_id": 9
+  },
+  {
+   "slug": "blastoise-mega",
+   "name": "Blastoise-Mega",
+   "base_slug": "blastoise",
+   "form_slug": "mega",
+   "dex_no": 9,
+   "sprite_id": 10036
+  },
+  {
+   "slug": "caterpie",
+   "name": "Caterpie",
+   "base_slug": "caterpie",
+   "form_slug": null,
+   "dex_no": 10,
+   "sprite_id": 10
+  },
+  {
+   "slug": "metapod",
+   "name": "Metapod",
+   "base_slug": "metapod",
+   "form_slug": null,
+   "dex_no": 11,
+   "sprite_id": 11
+  },
+  {
+   "slug": "butterfree",
+   "name": "Butterfree",
+   "base_slug": "butterfree",
+   "form_slug": null,
+   "dex_no": 12,
+   "sprite_id": 12
+  },
+  {
+   "slug": "weedle",
+   "name": "Weedle",
+   "base_slug": "weedle",
+   "form_slug": null,
+   "dex_no": 13,
+   "sprite_id": 13
+  },
+  {
+   "slug": "kakuna",
+   "name": "Kakuna",
+   "base_slug": "kakuna",
+   "form_slug": null,
+   "dex_no": 14,
+   "sprite_id": 14
+  },
+  {
+   "slug": "beedrill",
+   "name": "Beedrill",
+   "base_slug": "beedrill",
+   "form_slug": null,
+   "dex_no": 15,
+   "sprite_id": 15
+  },
+  {
+   "slug": "beedrill-mega",
+   "name": "Beedrill-Mega",
+   "base_slug": "beedrill",
+   "form_slug": "mega",
+   "dex_no": 15,
+   "sprite_id": 10090
+  },
+  {
+   "slug": "pidgey",
+   "name": "Pidgey",
+   "base_slug": "pidgey",
+   "form_slug": null,
+   "dex_no": 16,
+   "sprite_id": 16
+  },
+  {
+   "slug": "pidgeotto",
+   "name": "Pidgeotto",
+   "base_slug": "pidgeotto",
+   "form_slug": null,
+   "dex_no": 17,
+   "sprite_id": 17
+  },
+  {
+   "slug": "pidgeot",
+   "name": "Pidgeot",
+   "base_slug": "pidgeot",
+   "form_slug": null,
+   "dex_no": 18,
+   "sprite_id": 18
+  },
+  {
+   "slug": "pidgeot-mega",
+   "name": "Pidgeot-Mega",
+   "base_slug": "pidgeot",
+   "form_slug": "mega",
+   "dex_no": 18,
+   "sprite_id": 10073
+  },
+  {
+   "slug": "rattata",
+   "name": "Rattata",
+   "base_slug": "rattata",
+   "form_slug": null,
+   "dex_no": 19,
+   "sprite_id": 19
+  },
+  {
+   "slug": "rattata-alola",
+   "name": "Rattata-Alola",
+   "base_slug": "rattata",
+   "form_slug": "alola",
+   "dex_no": 19,
+   "sprite_id": 10091
+  },
+  {
+   "slug": "raticate",
+   "name": "Raticate",
+   "base_slug": "raticate",
+   "form_slug": null,
+   "dex_no": 20,
+   "sprite_id": 20
+  },
+  {
+   "slug": "raticate-alola",
+   "name": "Raticate-Alola",
+   "base_slug": "raticate",
+   "form_slug": "alola",
+   "dex_no": 20,
+   "sprite_id": 10092
+  },
+  {
+   "slug": "spearow",
+   "name": "Spearow",
+   "base_slug": "spearow",
+   "form_slug": null,
+   "dex_no": 21,
+   "sprite_id": 21
+  },
+  {
+   "slug": "fearow",
+   "name": "Fearow",
+   "base_slug": "fearow",
+   "form_slug": null,
+   "dex_no": 22,
+   "sprite_id": 22
+  },
+  {
+   "slug": "ekans",
+   "name": "Ekans",
+   "base_slug": "ekans",
+   "form_slug": null,
+   "dex_no": 23,
+   "sprite_id": 23
+  },
+  {
+   "slug": "arbok",
+   "name": "Arbok",
+   "base_slug": "arbok",
+   "form_slug": null,
+   "dex_no": 24,
+   "sprite_id": 24
+  },
+  {
+   "slug": "pikachu",
+   "name": "Pikachu",
+   "base_slug": "pikachu",
+   "form_slug": null,
+   "dex_no": 25,
+   "sprite_id": 25
+  },
+  {
+   "slug": "raichu",
+   "name": "Raichu",
+   "base_slug": "raichu",
+   "form_slug": null,
+   "dex_no": 26,
+   "sprite_id": 26
+  },
+  {
+   "slug": "raichu-alola",
+   "name": "Raichu-Alola",
+   "base_slug": "raichu",
+   "form_slug": "alola",
+   "dex_no": 26,
+   "sprite_id": 10100
+  },
+  {
+   "slug": "raichu-mega-x",
+   "name": "Raichu-Mega-X",
+   "base_slug": "raichu",
+   "form_slug": "mega-x",
+   "dex_no": 26,
+   "sprite_id": 10304
+  },
+  {
+   "slug": "raichu-mega-y",
+   "name": "Raichu-Mega-Y",
+   "base_slug": "raichu",
+   "form_slug": "mega-y",
+   "dex_no": 26,
+   "sprite_id": 10305
+  },
+  {
+   "slug": "sandshrew",
+   "name": "Sandshrew",
+   "base_slug": "sandshrew",
+   "form_slug": null,
+   "dex_no": 27,
+   "sprite_id": 27
+  },
+  {
+   "slug": "sandshrew-alola",
+   "name": "Sandshrew-Alola",
+   "base_slug": "sandshrew",
+   "form_slug": "alola",
+   "dex_no": 27,
+   "sprite_id": 10101
+  },
+  {
+   "slug": "sandslash",
+   "name": "Sandslash",
+   "base_slug": "sandslash",
+   "form_slug": null,
+   "dex_no": 28,
+   "sprite_id": 28
+  },
+  {
+   "slug": "sandslash-alola",
+   "name": "Sandslash-Alola",
+   "base_slug": "sandslash",
+   "form_slug": "alola",
+   "dex_no": 28,
+   "sprite_id": 10102
+  },
+  {
+   "slug": "nidoran-f",
+   "name": "Nidoran-F",
+   "base_slug": "nidoran-f",
+   "form_slug": null,
+   "dex_no": 29,
+   "sprite_id": 29
+  },
+  {
+   "slug": "nidorina",
+   "name": "Nidorina",
+   "base_slug": "nidorina",
+   "form_slug": null,
+   "dex_no": 30,
+   "sprite_id": 30
+  },
+  {
+   "slug": "nidoqueen",
+   "name": "Nidoqueen",
+   "base_slug": "nidoqueen",
+   "form_slug": null,
+   "dex_no": 31,
+   "sprite_id": 31
+  },
+  {
+   "slug": "nidoran-m",
+   "name": "Nidoran-M",
+   "base_slug": "nidoran-m",
+   "form_slug": null,
+   "dex_no": 32,
+   "sprite_id": 32
+  },
+  {
+   "slug": "nidorino",
+   "name": "Nidorino",
+   "base_slug": "nidorino",
+   "form_slug": null,
+   "dex_no": 33,
+   "sprite_id": 33
+  },
+  {
+   "slug": "nidoking",
+   "name": "Nidoking",
+   "base_slug": "nidoking",
+   "form_slug": null,
+   "dex_no": 34,
+   "sprite_id": 34
+  },
+  {
+   "slug": "clefairy",
+   "name": "Clefairy",
+   "base_slug": "clefairy",
+   "form_slug": null,
+   "dex_no": 35,
+   "sprite_id": 35
+  },
+  {
+   "slug": "clefable",
+   "name": "Clefable",
+   "base_slug": "clefable",
+   "form_slug": null,
+   "dex_no": 36,
+   "sprite_id": 36
+  },
+  {
+   "slug": "clefable-mega",
+   "name": "Clefable-Mega",
+   "base_slug": "clefable",
+   "form_slug": "mega",
+   "dex_no": 36,
+   "sprite_id": 10278
+  },
+  {
+   "slug": "vulpix",
+   "name": "Vulpix",
+   "base_slug": "vulpix",
+   "form_slug": null,
+   "dex_no": 37,
+   "sprite_id": 37
+  },
+  {
+   "slug": "vulpix-alola",
+   "name": "Vulpix-Alola",
+   "base_slug": "vulpix",
+   "form_slug": "alola",
+   "dex_no": 37,
+   "sprite_id": 10103
+  },
+  {
+   "slug": "ninetales",
+   "name": "Ninetales",
+   "base_slug": "ninetales",
+   "form_slug": null,
+   "dex_no": 38,
+   "sprite_id": 38
+  },
+  {
+   "slug": "ninetales-alola",
+   "name": "Ninetales-Alola",
+   "base_slug": "ninetales",
+   "form_slug": "alola",
+   "dex_no": 38,
+   "sprite_id": 10104
+  },
+  {
+   "slug": "jigglypuff",
+   "name": "Jigglypuff",
+   "base_slug": "jigglypuff",
+   "form_slug": null,
+   "dex_no": 39,
+   "sprite_id": 39
+  },
+  {
+   "slug": "wigglytuff",
+   "name": "Wigglytuff",
+   "base_slug": "wigglytuff",
+   "form_slug": null,
+   "dex_no": 40,
+   "sprite_id": 40
+  },
+  {
+   "slug": "zubat",
+   "name": "Zubat",
+   "base_slug": "zubat",
+   "form_slug": null,
+   "dex_no": 41,
+   "sprite_id": 41
+  },
+  {
+   "slug": "golbat",
+   "name": "Golbat",
+   "base_slug": "golbat",
+   "form_slug": null,
+   "dex_no": 42,
+   "sprite_id": 42
+  },
+  {
+   "slug": "oddish",
+   "name": "Oddish",
+   "base_slug": "oddish",
+   "form_slug": null,
+   "dex_no": 43,
+   "sprite_id": 43
+  },
+  {
+   "slug": "gloom",
+   "name": "Gloom",
+   "base_slug": "gloom",
+   "form_slug": null,
+   "dex_no": 44,
+   "sprite_id": 44
+  },
+  {
+   "slug": "vileplume",
+   "name": "Vileplume",
+   "base_slug": "vileplume",
+   "form_slug": null,
+   "dex_no": 45,
+   "sprite_id": 45
+  },
+  {
+   "slug": "paras",
+   "name": "Paras",
+   "base_slug": "paras",
+   "form_slug": null,
+   "dex_no": 46,
+   "sprite_id": 46
+  },
+  {
+   "slug": "parasect",
+   "name": "Parasect",
+   "base_slug": "parasect",
+   "form_slug": null,
+   "dex_no": 47,
+   "sprite_id": 47
+  },
+  {
+   "slug": "venonat",
+   "name": "Venonat",
+   "base_slug": "venonat",
+   "form_slug": null,
+   "dex_no": 48,
+   "sprite_id": 48
+  },
+  {
+   "slug": "venomoth",
+   "name": "Venomoth",
+   "base_slug": "venomoth",
+   "form_slug": null,
+   "dex_no": 49,
+   "sprite_id": 49
+  },
+  {
+   "slug": "diglett",
+   "name": "Diglett",
+   "base_slug": "diglett",
+   "form_slug": null,
+   "dex_no": 50,
+   "sprite_id": 50
+  },
+  {
+   "slug": "diglett-alola",
+   "name": "Diglett-Alola",
+   "base_slug": "diglett",
+   "form_slug": "alola",
+   "dex_no": 50,
+   "sprite_id": 10105
+  },
+  {
+   "slug": "dugtrio",
+   "name": "Dugtrio",
+   "base_slug": "dugtrio",
+   "form_slug": null,
+   "dex_no": 51,
+   "sprite_id": 51
+  },
+  {
+   "slug": "dugtrio-alola",
+   "name": "Dugtrio-Alola",
+   "base_slug": "dugtrio",
+   "form_slug": "alola",
+   "dex_no": 51,
+   "sprite_id": 10106
+  },
+  {
+   "slug": "meowth",
+   "name": "Meowth",
+   "base_slug": "meowth",
+   "form_slug": null,
+   "dex_no": 52,
+   "sprite_id": 52
+  },
+  {
+   "slug": "meowth-alola",
+   "name": "Meowth-Alola",
+   "base_slug": "meowth",
+   "form_slug": "alola",
+   "dex_no": 52,
+   "sprite_id": 10107
+  },
+  {
+   "slug": "meowth-galar",
+   "name": "Meowth-Galar",
+   "base_slug": "meowth",
+   "form_slug": "galar",
+   "dex_no": 52,
+   "sprite_id": 10161
+  },
+  {
+   "slug": "persian",
+   "name": "Persian",
+   "base_slug": "persian",
+   "form_slug": null,
+   "dex_no": 53,
+   "sprite_id": 53
+  },
+  {
+   "slug": "persian-alola",
+   "name": "Persian-Alola",
+   "base_slug": "persian",
+   "form_slug": "alola",
+   "dex_no": 53,
+   "sprite_id": 10108
+  },
+  {
+   "slug": "psyduck",
+   "name": "Psyduck",
+   "base_slug": "psyduck",
+   "form_slug": null,
+   "dex_no": 54,
+   "sprite_id": 54
+  },
+  {
+   "slug": "golduck",
+   "name": "Golduck",
+   "base_slug": "golduck",
+   "form_slug": null,
+   "dex_no": 55,
+   "sprite_id": 55
+  },
+  {
+   "slug": "mankey",
+   "name": "Mankey",
+   "base_slug": "mankey",
+   "form_slug": null,
+   "dex_no": 56,
+   "sprite_id": 56
+  },
+  {
+   "slug": "primeape",
+   "name": "Primeape",
+   "base_slug": "primeape",
+   "form_slug": null,
+   "dex_no": 57,
+   "sprite_id": 57
+  },
+  {
+   "slug": "growlithe",
+   "name": "Growlithe",
+   "base_slug": "growlithe",
+   "form_slug": null,
+   "dex_no": 58,
+   "sprite_id": 58
+  },
+  {
+   "slug": "growlithe-hisui",
+   "name": "Growlithe-Hisui",
+   "base_slug": "growlithe",
+   "form_slug": "hisui",
+   "dex_no": 58,
+   "sprite_id": 10229
+  },
+  {
+   "slug": "arcanine",
+   "name": "Arcanine",
+   "base_slug": "arcanine",
+   "form_slug": null,
+   "dex_no": 59,
+   "sprite_id": 59
+  },
+  {
+   "slug": "arcanine-hisui",
+   "name": "Arcanine-Hisui",
+   "base_slug": "arcanine",
+   "form_slug": "hisui",
+   "dex_no": 59,
+   "sprite_id": 10230
+  },
+  {
+   "slug": "poliwag",
+   "name": "Poliwag",
+   "base_slug": "poliwag",
+   "form_slug": null,
+   "dex_no": 60,
+   "sprite_id": 60
+  },
+  {
+   "slug": "poliwhirl",
+   "name": "Poliwhirl",
+   "base_slug": "poliwhirl",
+   "form_slug": null,
+   "dex_no": 61,
+   "sprite_id": 61
+  },
+  {
+   "slug": "poliwrath",
+   "name": "Poliwrath",
+   "base_slug": "poliwrath",
+   "form_slug": null,
+   "dex_no": 62,
+   "sprite_id": 62
+  },
+  {
+   "slug": "abra",
+   "name": "Abra",
+   "base_slug": "abra",
+   "form_slug": null,
+   "dex_no": 63,
+   "sprite_id": 63
+  },
+  {
+   "slug": "kadabra",
+   "name": "Kadabra",
+   "base_slug": "kadabra",
+   "form_slug": null,
+   "dex_no": 64,
+   "sprite_id": 64
+  },
+  {
+   "slug": "alakazam",
+   "name": "Alakazam",
+   "base_slug": "alakazam",
+   "form_slug": null,
+   "dex_no": 65,
+   "sprite_id": 65
+  },
+  {
+   "slug": "alakazam-mega",
+   "name": "Alakazam-Mega",
+   "base_slug": "alakazam",
+   "form_slug": "mega",
+   "dex_no": 65,
+   "sprite_id": 10037
+  },
+  {
+   "slug": "machop",
+   "name": "Machop",
+   "base_slug": "machop",
+   "form_slug": null,
+   "dex_no": 66,
+   "sprite_id": 66
+  },
+  {
+   "slug": "machoke",
+   "name": "Machoke",
+   "base_slug": "machoke",
+   "form_slug": null,
+   "dex_no": 67,
+   "sprite_id": 67
+  },
+  {
+   "slug": "machamp",
+   "name": "Machamp",
+   "base_slug": "machamp",
+   "form_slug": null,
+   "dex_no": 68,
+   "sprite_id": 68
+  },
+  {
+   "slug": "bellsprout",
+   "name": "Bellsprout",
+   "base_slug": "bellsprout",
+   "form_slug": null,
+   "dex_no": 69,
+   "sprite_id": 69
+  },
+  {
+   "slug": "weepinbell",
+   "name": "Weepinbell",
+   "base_slug": "weepinbell",
+   "form_slug": null,
+   "dex_no": 70,
+   "sprite_id": 70
+  },
+  {
+   "slug": "victreebel",
+   "name": "Victreebel",
+   "base_slug": "victreebel",
+   "form_slug": null,
+   "dex_no": 71,
+   "sprite_id": 71
+  },
+  {
+   "slug": "victreebel-mega",
+   "name": "Victreebel-Mega",
+   "base_slug": "victreebel",
+   "form_slug": "mega",
+   "dex_no": 71,
+   "sprite_id": 10279
+  },
+  {
+   "slug": "tentacool",
+   "name": "Tentacool",
+   "base_slug": "tentacool",
+   "form_slug": null,
+   "dex_no": 72,
+   "sprite_id": 72
+  },
+  {
+   "slug": "tentacruel",
+   "name": "Tentacruel",
+   "base_slug": "tentacruel",
+   "form_slug": null,
+   "dex_no": 73,
+   "sprite_id": 73
+  },
+  {
+   "slug": "geodude",
+   "name": "Geodude",
+   "base_slug": "geodude",
+   "form_slug": null,
+   "dex_no": 74,
+   "sprite_id": 74
+  },
+  {
+   "slug": "geodude-alola",
+   "name": "Geodude-Alola",
+   "base_slug": "geodude",
+   "form_slug": "alola",
+   "dex_no": 74,
+   "sprite_id": 10109
+  },
+  {
+   "slug": "graveler",
+   "name": "Graveler",
+   "base_slug": "graveler",
+   "form_slug": null,
+   "dex_no": 75,
+   "sprite_id": 75
+  },
+  {
+   "slug": "graveler-alola",
+   "name": "Graveler-Alola",
+   "base_slug": "graveler",
+   "form_slug": "alola",
+   "dex_no": 75,
+   "sprite_id": 10110
+  },
+  {
+   "slug": "golem",
+   "name": "Golem",
+   "base_slug": "golem",
+   "form_slug": null,
+   "dex_no": 76,
+   "sprite_id": 76
+  },
+  {
+   "slug": "golem-alola",
+   "name": "Golem-Alola",
+   "base_slug": "golem",
+   "form_slug": "alola",
+   "dex_no": 76,
+   "sprite_id": 10111
+  },
+  {
+   "slug": "ponyta",
+   "name": "Ponyta",
+   "base_slug": "ponyta",
+   "form_slug": null,
+   "dex_no": 77,
+   "sprite_id": 77
+  },
+  {
+   "slug": "ponyta-galar",
+   "name": "Ponyta-Galar",
+   "base_slug": "ponyta",
+   "form_slug": "galar",
+   "dex_no": 77,
+   "sprite_id": 10162
+  },
+  {
+   "slug": "rapidash",
+   "name": "Rapidash",
+   "base_slug": "rapidash",
+   "form_slug": null,
+   "dex_no": 78,
+   "sprite_id": 78
+  },
+  {
+   "slug": "rapidash-galar",
+   "name": "Rapidash-Galar",
+   "base_slug": "rapidash",
+   "form_slug": "galar",
+   "dex_no": 78,
+   "sprite_id": 10163
+  },
+  {
+   "slug": "slowpoke",
+   "name": "Slowpoke",
+   "base_slug": "slowpoke",
+   "form_slug": null,
+   "dex_no": 79,
+   "sprite_id": 79
+  },
+  {
+   "slug": "slowpoke-galar",
+   "name": "Slowpoke-Galar",
+   "base_slug": "slowpoke",
+   "form_slug": "galar",
+   "dex_no": 79,
+   "sprite_id": 10164
+  },
+  {
+   "slug": "slowbro",
+   "name": "Slowbro",
+   "base_slug": "slowbro",
+   "form_slug": null,
+   "dex_no": 80,
+   "sprite_id": 80
+  },
+  {
+   "slug": "slowbro-mega",
+   "name": "Slowbro-Mega",
+   "base_slug": "slowbro",
+   "form_slug": "mega",
+   "dex_no": 80,
+   "sprite_id": 10071
+  },
+  {
+   "slug": "slowbro-galar",
+   "name": "Slowbro-Galar",
+   "base_slug": "slowbro",
+   "form_slug": "galar",
+   "dex_no": 80,
+   "sprite_id": 10165
+  },
+  {
+   "slug": "magnemite",
+   "name": "Magnemite",
+   "base_slug": "magnemite",
+   "form_slug": null,
+   "dex_no": 81,
+   "sprite_id": 81
+  },
+  {
+   "slug": "magneton",
+   "name": "Magneton",
+   "base_slug": "magneton",
+   "form_slug": null,
+   "dex_no": 82,
+   "sprite_id": 82
+  },
+  {
+   "slug": "farfetchd",
+   "name": "Farfetchd",
+   "base_slug": "farfetchd",
+   "form_slug": null,
+   "dex_no": 83,
+   "sprite_id": 83
+  },
+  {
+   "slug": "farfetchd-galar",
+   "name": "Farfetchd-Galar",
+   "base_slug": "farfetchd",
+   "form_slug": "galar",
+   "dex_no": 83,
+   "sprite_id": 10166
+  },
+  {
+   "slug": "doduo",
+   "name": "Doduo",
+   "base_slug": "doduo",
+   "form_slug": null,
+   "dex_no": 84,
+   "sprite_id": 84
+  },
+  {
+   "slug": "dodrio",
+   "name": "Dodrio",
+   "base_slug": "dodrio",
+   "form_slug": null,
+   "dex_no": 85,
+   "sprite_id": 85
+  },
+  {
+   "slug": "seel",
+   "name": "Seel",
+   "base_slug": "seel",
+   "form_slug": null,
+   "dex_no": 86,
+   "sprite_id": 86
+  },
+  {
+   "slug": "dewgong",
+   "name": "Dewgong",
+   "base_slug": "dewgong",
+   "form_slug": null,
+   "dex_no": 87,
+   "sprite_id": 87
+  },
+  {
+   "slug": "grimer",
+   "name": "Grimer",
+   "base_slug": "grimer",
+   "form_slug": null,
+   "dex_no": 88,
+   "sprite_id": 88
+  },
+  {
+   "slug": "grimer-alola",
+   "name": "Grimer-Alola",
+   "base_slug": "grimer",
+   "form_slug": "alola",
+   "dex_no": 88,
+   "sprite_id": 10112
+  },
+  {
+   "slug": "muk",
+   "name": "Muk",
+   "base_slug": "muk",
+   "form_slug": null,
+   "dex_no": 89,
+   "sprite_id": 89
+  },
+  {
+   "slug": "muk-alola",
+   "name": "Muk-Alola",
+   "base_slug": "muk",
+   "form_slug": "alola",
+   "dex_no": 89,
+   "sprite_id": 10113
+  },
+  {
+   "slug": "shellder",
+   "name": "Shellder",
+   "base_slug": "shellder",
+   "form_slug": null,
+   "dex_no": 90,
+   "sprite_id": 90
+  },
+  {
+   "slug": "cloyster",
+   "name": "Cloyster",
+   "base_slug": "cloyster",
+   "form_slug": null,
+   "dex_no": 91,
+   "sprite_id": 91
+  },
+  {
+   "slug": "gastly",
+   "name": "Gastly",
+   "base_slug": "gastly",
+   "form_slug": null,
+   "dex_no": 92,
+   "sprite_id": 92
+  },
+  {
+   "slug": "haunter",
+   "name": "Haunter",
+   "base_slug": "haunter",
+   "form_slug": null,
+   "dex_no": 93,
+   "sprite_id": 93
+  },
+  {
+   "slug": "gengar",
+   "name": "Gengar",
+   "base_slug": "gengar",
+   "form_slug": null,
+   "dex_no": 94,
+   "sprite_id": 94
+  },
+  {
+   "slug": "gengar-mega",
+   "name": "Gengar-Mega",
+   "base_slug": "gengar",
+   "form_slug": "mega",
+   "dex_no": 94,
+   "sprite_id": 10038
+  },
+  {
+   "slug": "onix",
+   "name": "Onix",
+   "base_slug": "onix",
+   "form_slug": null,
+   "dex_no": 95,
+   "sprite_id": 95
+  },
+  {
+   "slug": "drowzee",
+   "name": "Drowzee",
+   "base_slug": "drowzee",
+   "form_slug": null,
+   "dex_no": 96,
+   "sprite_id": 96
+  },
+  {
+   "slug": "hypno",
+   "name": "Hypno",
+   "base_slug": "hypno",
+   "form_slug": null,
+   "dex_no": 97,
+   "sprite_id": 97
+  },
+  {
+   "slug": "krabby",
+   "name": "Krabby",
+   "base_slug": "krabby",
+   "form_slug": null,
+   "dex_no": 98,
+   "sprite_id": 98
+  },
+  {
+   "slug": "kingler",
+   "name": "Kingler",
+   "base_slug": "kingler",
+   "form_slug": null,
+   "dex_no": 99,
+   "sprite_id": 99
+  },
+  {
+   "slug": "voltorb",
+   "name": "Voltorb",
+   "base_slug": "voltorb",
+   "form_slug": null,
+   "dex_no": 100,
+   "sprite_id": 100
+  },
+  {
+   "slug": "voltorb-hisui",
+   "name": "Voltorb-Hisui",
+   "base_slug": "voltorb",
+   "form_slug": "hisui",
+   "dex_no": 100,
+   "sprite_id": 10231
+  },
+  {
+   "slug": "electrode",
+   "name": "Electrode",
+   "base_slug": "electrode",
+   "form_slug": null,
+   "dex_no": 101,
+   "sprite_id": 101
+  },
+  {
+   "slug": "electrode-hisui",
+   "name": "Electrode-Hisui",
+   "base_slug": "electrode",
+   "form_slug": "hisui",
+   "dex_no": 101,
+   "sprite_id": 10232
+  },
+  {
+   "slug": "exeggcute",
+   "name": "Exeggcute",
+   "base_slug": "exeggcute",
+   "form_slug": null,
+   "dex_no": 102,
+   "sprite_id": 102
+  },
+  {
+   "slug": "exeggutor",
+   "name": "Exeggutor",
+   "base_slug": "exeggutor",
+   "form_slug": null,
+   "dex_no": 103,
+   "sprite_id": 103
+  },
+  {
+   "slug": "exeggutor-alola",
+   "name": "Exeggutor-Alola",
+   "base_slug": "exeggutor",
+   "form_slug": "alola",
+   "dex_no": 103,
+   "sprite_id": 10114
+  },
+  {
+   "slug": "cubone",
+   "name": "Cubone",
+   "base_slug": "cubone",
+   "form_slug": null,
+   "dex_no": 104,
+   "sprite_id": 104
+  },
+  {
+   "slug": "marowak",
+   "name": "Marowak",
+   "base_slug": "marowak",
+   "form_slug": null,
+   "dex_no": 105,
+   "sprite_id": 105
+  },
+  {
+   "slug": "marowak-alola",
+   "name": "Marowak-Alola",
+   "base_slug": "marowak",
+   "form_slug": "alola",
+   "dex_no": 105,
+   "sprite_id": 10115
+  },
+  {
+   "slug": "hitmonlee",
+   "name": "Hitmonlee",
+   "base_slug": "hitmonlee",
+   "form_slug": null,
+   "dex_no": 106,
+   "sprite_id": 106
+  },
+  {
+   "slug": "hitmonchan",
+   "name": "Hitmonchan",
+   "base_slug": "hitmonchan",
+   "form_slug": null,
+   "dex_no": 107,
+   "sprite_id": 107
+  },
+  {
+   "slug": "lickitung",
+   "name": "Lickitung",
+   "base_slug": "lickitung",
+   "form_slug": null,
+   "dex_no": 108,
+   "sprite_id": 108
+  },
+  {
+   "slug": "koffing",
+   "name": "Koffing",
+   "base_slug": "koffing",
+   "form_slug": null,
+   "dex_no": 109,
+   "sprite_id": 109
+  },
+  {
+   "slug": "weezing",
+   "name": "Weezing",
+   "base_slug": "weezing",
+   "form_slug": null,
+   "dex_no": 110,
+   "sprite_id": 110
+  },
+  {
+   "slug": "weezing-galar",
+   "name": "Weezing-Galar",
+   "base_slug": "weezing",
+   "form_slug": "galar",
+   "dex_no": 110,
+   "sprite_id": 10167
+  },
+  {
+   "slug": "rhyhorn",
+   "name": "Rhyhorn",
+   "base_slug": "rhyhorn",
+   "form_slug": null,
+   "dex_no": 111,
+   "sprite_id": 111
+  },
+  {
+   "slug": "rhydon",
+   "name": "Rhydon",
+   "base_slug": "rhydon",
+   "form_slug": null,
+   "dex_no": 112,
+   "sprite_id": 112
+  },
+  {
+   "slug": "chansey",
+   "name": "Chansey",
+   "base_slug": "chansey",
+   "form_slug": null,
+   "dex_no": 113,
+   "sprite_id": 113
+  },
+  {
+   "slug": "tangela",
+   "name": "Tangela",
+   "base_slug": "tangela",
+   "form_slug": null,
+   "dex_no": 114,
+   "sprite_id": 114
+  },
+  {
+   "slug": "kangaskhan",
+   "name": "Kangaskhan",
+   "base_slug": "kangaskhan",
+   "form_slug": null,
+   "dex_no": 115,
+   "sprite_id": 115
+  },
+  {
+   "slug": "kangaskhan-mega",
+   "name": "Kangaskhan-Mega",
+   "base_slug": "kangaskhan",
+   "form_slug": "mega",
+   "dex_no": 115,
+   "sprite_id": 10039
+  },
+  {
+   "slug": "horsea",
+   "name": "Horsea",
+   "base_slug": "horsea",
+   "form_slug": null,
+   "dex_no": 116,
+   "sprite_id": 116
+  },
+  {
+   "slug": "seadra",
+   "name": "Seadra",
+   "base_slug": "seadra",
+   "form_slug": null,
+   "dex_no": 117,
+   "sprite_id": 117
+  },
+  {
+   "slug": "goldeen",
+   "name": "Goldeen",
+   "base_slug": "goldeen",
+   "form_slug": null,
+   "dex_no": 118,
+   "sprite_id": 118
+  },
+  {
+   "slug": "seaking",
+   "name": "Seaking",
+   "base_slug": "seaking",
+   "form_slug": null,
+   "dex_no": 119,
+   "sprite_id": 119
+  },
+  {
+   "slug": "staryu",
+   "name": "Staryu",
+   "base_slug": "staryu",
+   "form_slug": null,
+   "dex_no": 120,
+   "sprite_id": 120
+  },
+  {
+   "slug": "starmie",
+   "name": "Starmie",
+   "base_slug": "starmie",
+   "form_slug": null,
+   "dex_no": 121,
+   "sprite_id": 121
+  },
+  {
+   "slug": "starmie-mega",
+   "name": "Starmie-Mega",
+   "base_slug": "starmie",
+   "form_slug": "mega",
+   "dex_no": 121,
+   "sprite_id": 10280
+  },
+  {
+   "slug": "mr-mime",
+   "name": "Mr-Mime",
+   "base_slug": "mr-mime",
+   "form_slug": null,
+   "dex_no": 122,
+   "sprite_id": 122
+  },
+  {
+   "slug": "mr-mime-galar",
+   "name": "Mr-Mime-Galar",
+   "base_slug": "mr-mime",
+   "form_slug": "galar",
+   "dex_no": 122,
+   "sprite_id": 10168
+  },
+  {
+   "slug": "scyther",
+   "name": "Scyther",
+   "base_slug": "scyther",
+   "form_slug": null,
+   "dex_no": 123,
+   "sprite_id": 123
+  },
+  {
+   "slug": "jynx",
+   "name": "Jynx",
+   "base_slug": "jynx",
+   "form_slug": null,
+   "dex_no": 124,
+   "sprite_id": 124
+  },
+  {
+   "slug": "electabuzz",
+   "name": "Electabuzz",
+   "base_slug": "electabuzz",
+   "form_slug": null,
+   "dex_no": 125,
+   "sprite_id": 125
+  },
+  {
+   "slug": "magmar",
+   "name": "Magmar",
+   "base_slug": "magmar",
+   "form_slug": null,
+   "dex_no": 126,
+   "sprite_id": 126
+  },
+  {
+   "slug": "pinsir",
+   "name": "Pinsir",
+   "base_slug": "pinsir",
+   "form_slug": null,
+   "dex_no": 127,
+   "sprite_id": 127
+  },
+  {
+   "slug": "pinsir-mega",
+   "name": "Pinsir-Mega",
+   "base_slug": "pinsir",
+   "form_slug": "mega",
+   "dex_no": 127,
+   "sprite_id": 10040
+  },
+  {
+   "slug": "tauros",
+   "name": "Tauros",
+   "base_slug": "tauros",
+   "form_slug": null,
+   "dex_no": 128,
+   "sprite_id": 128
+  },
+  {
+   "slug": "tauros-paldea-combat-breed",
+   "name": "Tauros-Paldea-Combat-Breed",
+   "base_slug": "tauros",
+   "form_slug": "paldea-combat-breed",
+   "dex_no": 128,
+   "sprite_id": 10250
+  },
+  {
+   "slug": "tauros-paldea-blaze-breed",
+   "name": "Tauros-Paldea-Blaze-Breed",
+   "base_slug": "tauros",
+   "form_slug": "paldea-blaze-breed",
+   "dex_no": 128,
+   "sprite_id": 10251
+  },
+  {
+   "slug": "tauros-paldea-aqua-breed",
+   "name": "Tauros-Paldea-Aqua-Breed",
+   "base_slug": "tauros",
+   "form_slug": "paldea-aqua-breed",
+   "dex_no": 128,
+   "sprite_id": 10252
+  },
+  {
+   "slug": "magikarp",
+   "name": "Magikarp",
+   "base_slug": "magikarp",
+   "form_slug": null,
+   "dex_no": 129,
+   "sprite_id": 129
+  },
+  {
+   "slug": "gyarados",
+   "name": "Gyarados",
+   "base_slug": "gyarados",
+   "form_slug": null,
+   "dex_no": 130,
+   "sprite_id": 130
+  },
+  {
+   "slug": "gyarados-mega",
+   "name": "Gyarados-Mega",
+   "base_slug": "gyarados",
+   "form_slug": "mega",
+   "dex_no": 130,
+   "sprite_id": 10041
+  },
+  {
+   "slug": "lapras",
+   "name": "Lapras",
+   "base_slug": "lapras",
+   "form_slug": null,
+   "dex_no": 131,
+   "sprite_id": 131
+  },
+  {
+   "slug": "ditto",
+   "name": "Ditto",
+   "base_slug": "ditto",
+   "form_slug": null,
+   "dex_no": 132,
+   "sprite_id": 132
+  },
+  {
+   "slug": "eevee",
+   "name": "Eevee",
+   "base_slug": "eevee",
+   "form_slug": null,
+   "dex_no": 133,
+   "sprite_id": 133
+  },
+  {
+   "slug": "vaporeon",
+   "name": "Vaporeon",
+   "base_slug": "vaporeon",
+   "form_slug": null,
+   "dex_no": 134,
+   "sprite_id": 134
+  },
+  {
+   "slug": "jolteon",
+   "name": "Jolteon",
+   "base_slug": "jolteon",
+   "form_slug": null,
+   "dex_no": 135,
+   "sprite_id": 135
+  },
+  {
+   "slug": "flareon",
+   "name": "Flareon",
+   "base_slug": "flareon",
+   "form_slug": null,
+   "dex_no": 136,
+   "sprite_id": 136
+  },
+  {
+   "slug": "porygon",
+   "name": "Porygon",
+   "base_slug": "porygon",
+   "form_slug": null,
+   "dex_no": 137,
+   "sprite_id": 137
+  },
+  {
+   "slug": "omanyte",
+   "name": "Omanyte",
+   "base_slug": "omanyte",
+   "form_slug": null,
+   "dex_no": 138,
+   "sprite_id": 138
+  },
+  {
+   "slug": "omastar",
+   "name": "Omastar",
+   "base_slug": "omastar",
+   "form_slug": null,
+   "dex_no": 139,
+   "sprite_id": 139
+  },
+  {
+   "slug": "kabuto",
+   "name": "Kabuto",
+   "base_slug": "kabuto",
+   "form_slug": null,
+   "dex_no": 140,
+   "sprite_id": 140
+  },
+  {
+   "slug": "kabutops",
+   "name": "Kabutops",
+   "base_slug": "kabutops",
+   "form_slug": null,
+   "dex_no": 141,
+   "sprite_id": 141
+  },
+  {
+   "slug": "aerodactyl",
+   "name": "Aerodactyl",
+   "base_slug": "aerodactyl",
+   "form_slug": null,
+   "dex_no": 142,
+   "sprite_id": 142
+  },
+  {
+   "slug": "aerodactyl-mega",
+   "name": "Aerodactyl-Mega",
+   "base_slug": "aerodactyl",
+   "form_slug": "mega",
+   "dex_no": 142,
+   "sprite_id": 10042
+  },
+  {
+   "slug": "snorlax",
+   "name": "Snorlax",
+   "base_slug": "snorlax",
+   "form_slug": null,
+   "dex_no": 143,
+   "sprite_id": 143
+  },
+  {
+   "slug": "articuno",
+   "name": "Articuno",
+   "base_slug": "articuno",
+   "form_slug": null,
+   "dex_no": 144,
+   "sprite_id": 144
+  },
+  {
+   "slug": "articuno-galar",
+   "name": "Articuno-Galar",
+   "base_slug": "articuno",
+   "form_slug": "galar",
+   "dex_no": 144,
+   "sprite_id": 10169
+  },
+  {
+   "slug": "zapdos",
+   "name": "Zapdos",
+   "base_slug": "zapdos",
+   "form_slug": null,
+   "dex_no": 145,
+   "sprite_id": 145
+  },
+  {
+   "slug": "zapdos-galar",
+   "name": "Zapdos-Galar",
+   "base_slug": "zapdos",
+   "form_slug": "galar",
+   "dex_no": 145,
+   "sprite_id": 10170
+  },
+  {
+   "slug": "moltres",
+   "name": "Moltres",
+   "base_slug": "moltres",
+   "form_slug": null,
+   "dex_no": 146,
+   "sprite_id": 146
+  },
+  {
+   "slug": "moltres-galar",
+   "name": "Moltres-Galar",
+   "base_slug": "moltres",
+   "form_slug": "galar",
+   "dex_no": 146,
+   "sprite_id": 10171
+  },
+  {
+   "slug": "dratini",
+   "name": "Dratini",
+   "base_slug": "dratini",
+   "form_slug": null,
+   "dex_no": 147,
+   "sprite_id": 147
+  },
+  {
+   "slug": "dragonair",
+   "name": "Dragonair",
+   "base_slug": "dragonair",
+   "form_slug": null,
+   "dex_no": 148,
+   "sprite_id": 148
+  },
+  {
+   "slug": "dragonite",
+   "name": "Dragonite",
+   "base_slug": "dragonite",
+   "form_slug": null,
+   "dex_no": 149,
+   "sprite_id": 149
+  },
+  {
+   "slug": "dragonite-mega",
+   "name": "Dragonite-Mega",
+   "base_slug": "dragonite",
+   "form_slug": "mega",
+   "dex_no": 149,
+   "sprite_id": 10281
+  },
+  {
+   "slug": "mewtwo",
+   "name": "Mewtwo",
+   "base_slug": "mewtwo",
+   "form_slug": null,
+   "dex_no": 150,
+   "sprite_id": 150
+  },
+  {
+   "slug": "mewtwo-mega-x",
+   "name": "Mewtwo-Mega-X",
+   "base_slug": "mewtwo",
+   "form_slug": "mega-x",
+   "dex_no": 150,
+   "sprite_id": 10043
+  },
+  {
+   "slug": "mewtwo-mega-y",
+   "name": "Mewtwo-Mega-Y",
+   "base_slug": "mewtwo",
+   "form_slug": "mega-y",
+   "dex_no": 150,
+   "sprite_id": 10044
+  },
+  {
+   "slug": "mew",
+   "name": "Mew",
+   "base_slug": "mew",
+   "form_slug": null,
+   "dex_no": 151,
+   "sprite_id": 151
+  },
+  {
+   "slug": "chikorita",
+   "name": "Chikorita",
+   "base_slug": "chikorita",
+   "form_slug": null,
+   "dex_no": 152,
+   "sprite_id": 152
+  },
+  {
+   "slug": "bayleef",
+   "name": "Bayleef",
+   "base_slug": "bayleef",
+   "form_slug": null,
+   "dex_no": 153,
+   "sprite_id": 153
+  },
+  {
+   "slug": "meganium",
+   "name": "Meganium",
+   "base_slug": "meganium",
+   "form_slug": null,
+   "dex_no": 154,
+   "sprite_id": 154
+  },
+  {
+   "slug": "meganium-mega",
+   "name": "Meganium-Mega",
+   "base_slug": "meganium",
+   "form_slug": "mega",
+   "dex_no": 154,
+   "sprite_id": 10282
+  },
+  {
+   "slug": "cyndaquil",
+   "name": "Cyndaquil",
+   "base_slug": "cyndaquil",
+   "form_slug": null,
+   "dex_no": 155,
+   "sprite_id": 155
+  },
+  {
+   "slug": "quilava",
+   "name": "Quilava",
+   "base_slug": "quilava",
+   "form_slug": null,
+   "dex_no": 156,
+   "sprite_id": 156
+  },
+  {
+   "slug": "typhlosion",
+   "name": "Typhlosion",
+   "base_slug": "typhlosion",
+   "form_slug": null,
+   "dex_no": 157,
+   "sprite_id": 157
+  },
+  {
+   "slug": "typhlosion-hisui",
+   "name": "Typhlosion-Hisui",
+   "base_slug": "typhlosion",
+   "form_slug": "hisui",
+   "dex_no": 157,
+   "sprite_id": 10233
+  },
+  {
+   "slug": "totodile",
+   "name": "Totodile",
+   "base_slug": "totodile",
+   "form_slug": null,
+   "dex_no": 158,
+   "sprite_id": 158
+  },
+  {
+   "slug": "croconaw",
+   "name": "Croconaw",
+   "base_slug": "croconaw",
+   "form_slug": null,
+   "dex_no": 159,
+   "sprite_id": 159
+  },
+  {
+   "slug": "feraligatr",
+   "name": "Feraligatr",
+   "base_slug": "feraligatr",
+   "form_slug": null,
+   "dex_no": 160,
+   "sprite_id": 160
+  },
+  {
+   "slug": "feraligatr-mega",
+   "name": "Feraligatr-Mega",
+   "base_slug": "feraligatr",
+   "form_slug": "mega",
+   "dex_no": 160,
+   "sprite_id": 10283
+  },
+  {
+   "slug": "sentret",
+   "name": "Sentret",
+   "base_slug": "sentret",
+   "form_slug": null,
+   "dex_no": 161,
+   "sprite_id": 161
+  },
+  {
+   "slug": "furret",
+   "name": "Furret",
+   "base_slug": "furret",
+   "form_slug": null,
+   "dex_no": 162,
+   "sprite_id": 162
+  },
+  {
+   "slug": "hoothoot",
+   "name": "Hoothoot",
+   "base_slug": "hoothoot",
+   "form_slug": null,
+   "dex_no": 163,
+   "sprite_id": 163
+  },
+  {
+   "slug": "noctowl",
+   "name": "Noctowl",
+   "base_slug": "noctowl",
+   "form_slug": null,
+   "dex_no": 164,
+   "sprite_id": 164
+  },
+  {
+   "slug": "ledyba",
+   "name": "Ledyba",
+   "base_slug": "ledyba",
+   "form_slug": null,
+   "dex_no": 165,
+   "sprite_id": 165
+  },
+  {
+   "slug": "ledian",
+   "name": "Ledian",
+   "base_slug": "ledian",
+   "form_slug": null,
+   "dex_no": 166,
+   "sprite_id": 166
+  },
+  {
+   "slug": "spinarak",
+   "name": "Spinarak",
+   "base_slug": "spinarak",
+   "form_slug": null,
+   "dex_no": 167,
+   "sprite_id": 167
+  },
+  {
+   "slug": "ariados",
+   "name": "Ariados",
+   "base_slug": "ariados",
+   "form_slug": null,
+   "dex_no": 168,
+   "sprite_id": 168
+  },
+  {
+   "slug": "crobat",
+   "name": "Crobat",
+   "base_slug": "crobat",
+   "form_slug": null,
+   "dex_no": 169,
+   "sprite_id": 169
+  },
+  {
+   "slug": "chinchou",
+   "name": "Chinchou",
+   "base_slug": "chinchou",
+   "form_slug": null,
+   "dex_no": 170,
+   "sprite_id": 170
+  },
+  {
+   "slug": "lanturn",
+   "name": "Lanturn",
+   "base_slug": "lanturn",
+   "form_slug": null,
+   "dex_no": 171,
+   "sprite_id": 171
+  },
+  {
+   "slug": "pichu",
+   "name": "Pichu",
+   "base_slug": "pichu",
+   "form_slug": null,
+   "dex_no": 172,
+   "sprite_id": 172
+  },
+  {
+   "slug": "cleffa",
+   "name": "Cleffa",
+   "base_slug": "cleffa",
+   "form_slug": null,
+   "dex_no": 173,
+   "sprite_id": 173
+  },
+  {
+   "slug": "igglybuff",
+   "name": "Igglybuff",
+   "base_slug": "igglybuff",
+   "form_slug": null,
+   "dex_no": 174,
+   "sprite_id": 174
+  },
+  {
+   "slug": "togepi",
+   "name": "Togepi",
+   "base_slug": "togepi",
+   "form_slug": null,
+   "dex_no": 175,
+   "sprite_id": 175
+  },
+  {
+   "slug": "togetic",
+   "name": "Togetic",
+   "base_slug": "togetic",
+   "form_slug": null,
+   "dex_no": 176,
+   "sprite_id": 176
+  },
+  {
+   "slug": "natu",
+   "name": "Natu",
+   "base_slug": "natu",
+   "form_slug": null,
+   "dex_no": 177,
+   "sprite_id": 177
+  },
+  {
+   "slug": "xatu",
+   "name": "Xatu",
+   "base_slug": "xatu",
+   "form_slug": null,
+   "dex_no": 178,
+   "sprite_id": 178
+  },
+  {
+   "slug": "mareep",
+   "name": "Mareep",
+   "base_slug": "mareep",
+   "form_slug": null,
+   "dex_no": 179,
+   "sprite_id": 179
+  },
+  {
+   "slug": "flaaffy",
+   "name": "Flaaffy",
+   "base_slug": "flaaffy",
+   "form_slug": null,
+   "dex_no": 180,
+   "sprite_id": 180
+  },
+  {
+   "slug": "ampharos",
+   "name": "Ampharos",
+   "base_slug": "ampharos",
+   "form_slug": null,
+   "dex_no": 181,
+   "sprite_id": 181
+  },
+  {
+   "slug": "ampharos-mega",
+   "name": "Ampharos-Mega",
+   "base_slug": "ampharos",
+   "form_slug": "mega",
+   "dex_no": 181,
+   "sprite_id": 10045
+  },
+  {
+   "slug": "bellossom",
+   "name": "Bellossom",
+   "base_slug": "bellossom",
+   "form_slug": null,
+   "dex_no": 182,
+   "sprite_id": 182
+  },
+  {
+   "slug": "marill",
+   "name": "Marill",
+   "base_slug": "marill",
+   "form_slug": null,
+   "dex_no": 183,
+   "sprite_id": 183
+  },
+  {
+   "slug": "azumarill",
+   "name": "Azumarill",
+   "base_slug": "azumarill",
+   "form_slug": null,
+   "dex_no": 184,
+   "sprite_id": 184
+  },
+  {
+   "slug": "sudowoodo",
+   "name": "Sudowoodo",
+   "base_slug": "sudowoodo",
+   "form_slug": null,
+   "dex_no": 185,
+   "sprite_id": 185
+  },
+  {
+   "slug": "politoed",
+   "name": "Politoed",
+   "base_slug": "politoed",
+   "form_slug": null,
+   "dex_no": 186,
+   "sprite_id": 186
+  },
+  {
+   "slug": "hoppip",
+   "name": "Hoppip",
+   "base_slug": "hoppip",
+   "form_slug": null,
+   "dex_no": 187,
+   "sprite_id": 187
+  },
+  {
+   "slug": "skiploom",
+   "name": "Skiploom",
+   "base_slug": "skiploom",
+   "form_slug": null,
+   "dex_no": 188,
+   "sprite_id": 188
+  },
+  {
+   "slug": "jumpluff",
+   "name": "Jumpluff",
+   "base_slug": "jumpluff",
+   "form_slug": null,
+   "dex_no": 189,
+   "sprite_id": 189
+  },
+  {
+   "slug": "aipom",
+   "name": "Aipom",
+   "base_slug": "aipom",
+   "form_slug": null,
+   "dex_no": 190,
+   "sprite_id": 190
+  },
+  {
+   "slug": "sunkern",
+   "name": "Sunkern",
+   "base_slug": "sunkern",
+   "form_slug": null,
+   "dex_no": 191,
+   "sprite_id": 191
+  },
+  {
+   "slug": "sunflora",
+   "name": "Sunflora",
+   "base_slug": "sunflora",
+   "form_slug": null,
+   "dex_no": 192,
+   "sprite_id": 192
+  },
+  {
+   "slug": "yanma",
+   "name": "Yanma",
+   "base_slug": "yanma",
+   "form_slug": null,
+   "dex_no": 193,
+   "sprite_id": 193
+  },
+  {
+   "slug": "wooper",
+   "name": "Wooper",
+   "base_slug": "wooper",
+   "form_slug": null,
+   "dex_no": 194,
+   "sprite_id": 194
+  },
+  {
+   "slug": "wooper-paldea",
+   "name": "Wooper-Paldea",
+   "base_slug": "wooper",
+   "form_slug": "paldea",
+   "dex_no": 194,
+   "sprite_id": 10253
+  },
+  {
+   "slug": "quagsire",
+   "name": "Quagsire",
+   "base_slug": "quagsire",
+   "form_slug": null,
+   "dex_no": 195,
+   "sprite_id": 195
+  },
+  {
+   "slug": "espeon",
+   "name": "Espeon",
+   "base_slug": "espeon",
+   "form_slug": null,
+   "dex_no": 196,
+   "sprite_id": 196
+  },
+  {
+   "slug": "umbreon",
+   "name": "Umbreon",
+   "base_slug": "umbreon",
+   "form_slug": null,
+   "dex_no": 197,
+   "sprite_id": 197
+  },
+  {
+   "slug": "murkrow",
+   "name": "Murkrow",
+   "base_slug": "murkrow",
+   "form_slug": null,
+   "dex_no": 198,
+   "sprite_id": 198
+  },
+  {
+   "slug": "slowking",
+   "name": "Slowking",
+   "base_slug": "slowking",
+   "form_slug": null,
+   "dex_no": 199,
+   "sprite_id": 199
+  },
+  {
+   "slug": "slowking-galar",
+   "name": "Slowking-Galar",
+   "base_slug": "slowking",
+   "form_slug": "galar",
+   "dex_no": 199,
+   "sprite_id": 10172
+  },
+  {
+   "slug": "misdreavus",
+   "name": "Misdreavus",
+   "base_slug": "misdreavus",
+   "form_slug": null,
+   "dex_no": 200,
+   "sprite_id": 200
+  },
+  {
+   "slug": "unown",
+   "name": "Unown",
+   "base_slug": "unown",
+   "form_slug": null,
+   "dex_no": 201,
+   "sprite_id": 201
+  },
+  {
+   "slug": "wobbuffet",
+   "name": "Wobbuffet",
+   "base_slug": "wobbuffet",
+   "form_slug": null,
+   "dex_no": 202,
+   "sprite_id": 202
+  },
+  {
+   "slug": "girafarig",
+   "name": "Girafarig",
+   "base_slug": "girafarig",
+   "form_slug": null,
+   "dex_no": 203,
+   "sprite_id": 203
+  },
+  {
+   "slug": "pineco",
+   "name": "Pineco",
+   "base_slug": "pineco",
+   "form_slug": null,
+   "dex_no": 204,
+   "sprite_id": 204
+  },
+  {
+   "slug": "forretress",
+   "name": "Forretress",
+   "base_slug": "forretress",
+   "form_slug": null,
+   "dex_no": 205,
+   "sprite_id": 205
+  },
+  {
+   "slug": "dunsparce",
+   "name": "Dunsparce",
+   "base_slug": "dunsparce",
+   "form_slug": null,
+   "dex_no": 206,
+   "sprite_id": 206
+  },
+  {
+   "slug": "gligar",
+   "name": "Gligar",
+   "base_slug": "gligar",
+   "form_slug": null,
+   "dex_no": 207,
+   "sprite_id": 207
+  },
+  {
+   "slug": "steelix",
+   "name": "Steelix",
+   "base_slug": "steelix",
+   "form_slug": null,
+   "dex_no": 208,
+   "sprite_id": 208
+  },
+  {
+   "slug": "steelix-mega",
+   "name": "Steelix-Mega",
+   "base_slug": "steelix",
+   "form_slug": "mega",
+   "dex_no": 208,
+   "sprite_id": 10072
+  },
+  {
+   "slug": "snubbull",
+   "name": "Snubbull",
+   "base_slug": "snubbull",
+   "form_slug": null,
+   "dex_no": 209,
+   "sprite_id": 209
+  },
+  {
+   "slug": "granbull",
+   "name": "Granbull",
+   "base_slug": "granbull",
+   "form_slug": null,
+   "dex_no": 210,
+   "sprite_id": 210
+  },
+  {
+   "slug": "qwilfish",
+   "name": "Qwilfish",
+   "base_slug": "qwilfish",
+   "form_slug": null,
+   "dex_no": 211,
+   "sprite_id": 211
+  },
+  {
+   "slug": "qwilfish-hisui",
+   "name": "Qwilfish-Hisui",
+   "base_slug": "qwilfish",
+   "form_slug": "hisui",
+   "dex_no": 211,
+   "sprite_id": 10234
+  },
+  {
+   "slug": "scizor",
+   "name": "Scizor",
+   "base_slug": "scizor",
+   "form_slug": null,
+   "dex_no": 212,
+   "sprite_id": 212
+  },
+  {
+   "slug": "scizor-mega",
+   "name": "Scizor-Mega",
+   "base_slug": "scizor",
+   "form_slug": "mega",
+   "dex_no": 212,
+   "sprite_id": 10046
+  },
+  {
+   "slug": "shuckle",
+   "name": "Shuckle",
+   "base_slug": "shuckle",
+   "form_slug": null,
+   "dex_no": 213,
+   "sprite_id": 213
+  },
+  {
+   "slug": "heracross",
+   "name": "Heracross",
+   "base_slug": "heracross",
+   "form_slug": null,
+   "dex_no": 214,
+   "sprite_id": 214
+  },
+  {
+   "slug": "heracross-mega",
+   "name": "Heracross-Mega",
+   "base_slug": "heracross",
+   "form_slug": "mega",
+   "dex_no": 214,
+   "sprite_id": 10047
+  },
+  {
+   "slug": "sneasel",
+   "name": "Sneasel",
+   "base_slug": "sneasel",
+   "form_slug": null,
+   "dex_no": 215,
+   "sprite_id": 215
+  },
+  {
+   "slug": "sneasel-hisui",
+   "name": "Sneasel-Hisui",
+   "base_slug": "sneasel",
+   "form_slug": "hisui",
+   "dex_no": 215,
+   "sprite_id": 10235
+  },
+  {
+   "slug": "teddiursa",
+   "name": "Teddiursa",
+   "base_slug": "teddiursa",
+   "form_slug": null,
+   "dex_no": 216,
+   "sprite_id": 216
+  },
+  {
+   "slug": "ursaring",
+   "name": "Ursaring",
+   "base_slug": "ursaring",
+   "form_slug": null,
+   "dex_no": 217,
+   "sprite_id": 217
+  },
+  {
+   "slug": "slugma",
+   "name": "Slugma",
+   "base_slug": "slugma",
+   "form_slug": null,
+   "dex_no": 218,
+   "sprite_id": 218
+  },
+  {
+   "slug": "magcargo",
+   "name": "Magcargo",
+   "base_slug": "magcargo",
+   "form_slug": null,
+   "dex_no": 219,
+   "sprite_id": 219
+  },
+  {
+   "slug": "swinub",
+   "name": "Swinub",
+   "base_slug": "swinub",
+   "form_slug": null,
+   "dex_no": 220,
+   "sprite_id": 220
+  },
+  {
+   "slug": "piloswine",
+   "name": "Piloswine",
+   "base_slug": "piloswine",
+   "form_slug": null,
+   "dex_no": 221,
+   "sprite_id": 221
+  },
+  {
+   "slug": "corsola",
+   "name": "Corsola",
+   "base_slug": "corsola",
+   "form_slug": null,
+   "dex_no": 222,
+   "sprite_id": 222
+  },
+  {
+   "slug": "corsola-galar",
+   "name": "Corsola-Galar",
+   "base_slug": "corsola",
+   "form_slug": "galar",
+   "dex_no": 222,
+   "sprite_id": 10173
+  },
+  {
+   "slug": "remoraid",
+   "name": "Remoraid",
+   "base_slug": "remoraid",
+   "form_slug": null,
+   "dex_no": 223,
+   "sprite_id": 223
+  },
+  {
+   "slug": "octillery",
+   "name": "Octillery",
+   "base_slug": "octillery",
+   "form_slug": null,
+   "dex_no": 224,
+   "sprite_id": 224
+  },
+  {
+   "slug": "delibird",
+   "name": "Delibird",
+   "base_slug": "delibird",
+   "form_slug": null,
+   "dex_no": 225,
+   "sprite_id": 225
+  },
+  {
+   "slug": "mantine",
+   "name": "Mantine",
+   "base_slug": "mantine",
+   "form_slug": null,
+   "dex_no": 226,
+   "sprite_id": 226
+  },
+  {
+   "slug": "skarmory",
+   "name": "Skarmory",
+   "base_slug": "skarmory",
+   "form_slug": null,
+   "dex_no": 227,
+   "sprite_id": 227
+  },
+  {
+   "slug": "skarmory-mega",
+   "name": "Skarmory-Mega",
+   "base_slug": "skarmory",
+   "form_slug": "mega",
+   "dex_no": 227,
+   "sprite_id": 10284
+  },
+  {
+   "slug": "houndour",
+   "name": "Houndour",
+   "base_slug": "houndour",
+   "form_slug": null,
+   "dex_no": 228,
+   "sprite_id": 228
+  },
+  {
+   "slug": "houndoom",
+   "name": "Houndoom",
+   "base_slug": "houndoom",
+   "form_slug": null,
+   "dex_no": 229,
+   "sprite_id": 229
+  },
+  {
+   "slug": "houndoom-mega",
+   "name": "Houndoom-Mega",
+   "base_slug": "houndoom",
+   "form_slug": "mega",
+   "dex_no": 229,
+   "sprite_id": 10048
+  },
+  {
+   "slug": "kingdra",
+   "name": "Kingdra",
+   "base_slug": "kingdra",
+   "form_slug": null,
+   "dex_no": 230,
+   "sprite_id": 230
+  },
+  {
+   "slug": "phanpy",
+   "name": "Phanpy",
+   "base_slug": "phanpy",
+   "form_slug": null,
+   "dex_no": 231,
+   "sprite_id": 231
+  },
+  {
+   "slug": "donphan",
+   "name": "Donphan",
+   "base_slug": "donphan",
+   "form_slug": null,
+   "dex_no": 232,
+   "sprite_id": 232
+  },
+  {
+   "slug": "porygon2",
+   "name": "Porygon2",
+   "base_slug": "porygon2",
+   "form_slug": null,
+   "dex_no": 233,
+   "sprite_id": 233
+  },
+  {
+   "slug": "stantler",
+   "name": "Stantler",
+   "base_slug": "stantler",
+   "form_slug": null,
+   "dex_no": 234,
+   "sprite_id": 234
+  },
+  {
+   "slug": "smeargle",
+   "name": "Smeargle",
+   "base_slug": "smeargle",
+   "form_slug": null,
+   "dex_no": 235,
+   "sprite_id": 235
+  },
+  {
+   "slug": "tyrogue",
+   "name": "Tyrogue",
+   "base_slug": "tyrogue",
+   "form_slug": null,
+   "dex_no": 236,
+   "sprite_id": 236
+  },
+  {
+   "slug": "hitmontop",
+   "name": "Hitmontop",
+   "base_slug": "hitmontop",
+   "form_slug": null,
+   "dex_no": 237,
+   "sprite_id": 237
+  },
+  {
+   "slug": "smoochum",
+   "name": "Smoochum",
+   "base_slug": "smoochum",
+   "form_slug": null,
+   "dex_no": 238,
+   "sprite_id": 238
+  },
+  {
+   "slug": "elekid",
+   "name": "Elekid",
+   "base_slug": "elekid",
+   "form_slug": null,
+   "dex_no": 239,
+   "sprite_id": 239
+  },
+  {
+   "slug": "magby",
+   "name": "Magby",
+   "base_slug": "magby",
+   "form_slug": null,
+   "dex_no": 240,
+   "sprite_id": 240
+  },
+  {
+   "slug": "miltank",
+   "name": "Miltank",
+   "base_slug": "miltank",
+   "form_slug": null,
+   "dex_no": 241,
+   "sprite_id": 241
+  },
+  {
+   "slug": "blissey",
+   "name": "Blissey",
+   "base_slug": "blissey",
+   "form_slug": null,
+   "dex_no": 242,
+   "sprite_id": 242
+  },
+  {
+   "slug": "raikou",
+   "name": "Raikou",
+   "base_slug": "raikou",
+   "form_slug": null,
+   "dex_no": 243,
+   "sprite_id": 243
+  },
+  {
+   "slug": "entei",
+   "name": "Entei",
+   "base_slug": "entei",
+   "form_slug": null,
+   "dex_no": 244,
+   "sprite_id": 244
+  },
+  {
+   "slug": "suicune",
+   "name": "Suicune",
+   "base_slug": "suicune",
+   "form_slug": null,
+   "dex_no": 245,
+   "sprite_id": 245
+  },
+  {
+   "slug": "larvitar",
+   "name": "Larvitar",
+   "base_slug": "larvitar",
+   "form_slug": null,
+   "dex_no": 246,
+   "sprite_id": 246
+  },
+  {
+   "slug": "pupitar",
+   "name": "Pupitar",
+   "base_slug": "pupitar",
+   "form_slug": null,
+   "dex_no": 247,
+   "sprite_id": 247
+  },
+  {
+   "slug": "tyranitar",
+   "name": "Tyranitar",
+   "base_slug": "tyranitar",
+   "form_slug": null,
+   "dex_no": 248,
+   "sprite_id": 248
+  },
+  {
+   "slug": "tyranitar-mega",
+   "name": "Tyranitar-Mega",
+   "base_slug": "tyranitar",
+   "form_slug": "mega",
+   "dex_no": 248,
+   "sprite_id": 10049
+  },
+  {
+   "slug": "lugia",
+   "name": "Lugia",
+   "base_slug": "lugia",
+   "form_slug": null,
+   "dex_no": 249,
+   "sprite_id": 249
+  },
+  {
+   "slug": "ho-oh",
+   "name": "Ho-Oh",
+   "base_slug": "ho-oh",
+   "form_slug": null,
+   "dex_no": 250,
+   "sprite_id": 250
+  },
+  {
+   "slug": "celebi",
+   "name": "Celebi",
+   "base_slug": "celebi",
+   "form_slug": null,
+   "dex_no": 251,
+   "sprite_id": 251
+  },
+  {
+   "slug": "treecko",
+   "name": "Treecko",
+   "base_slug": "treecko",
+   "form_slug": null,
+   "dex_no": 252,
+   "sprite_id": 252
+  },
+  {
+   "slug": "grovyle",
+   "name": "Grovyle",
+   "base_slug": "grovyle",
+   "form_slug": null,
+   "dex_no": 253,
+   "sprite_id": 253
+  },
+  {
+   "slug": "sceptile",
+   "name": "Sceptile",
+   "base_slug": "sceptile",
+   "form_slug": null,
+   "dex_no": 254,
+   "sprite_id": 254
+  },
+  {
+   "slug": "sceptile-mega",
+   "name": "Sceptile-Mega",
+   "base_slug": "sceptile",
+   "form_slug": "mega",
+   "dex_no": 254,
+   "sprite_id": 10065
+  },
+  {
+   "slug": "torchic",
+   "name": "Torchic",
+   "base_slug": "torchic",
+   "form_slug": null,
+   "dex_no": 255,
+   "sprite_id": 255
+  },
+  {
+   "slug": "combusken",
+   "name": "Combusken",
+   "base_slug": "combusken",
+   "form_slug": null,
+   "dex_no": 256,
+   "sprite_id": 256
+  },
+  {
+   "slug": "blaziken",
+   "name": "Blaziken",
+   "base_slug": "blaziken",
+   "form_slug": null,
+   "dex_no": 257,
+   "sprite_id": 257
+  },
+  {
+   "slug": "blaziken-mega",
+   "name": "Blaziken-Mega",
+   "base_slug": "blaziken",
+   "form_slug": "mega",
+   "dex_no": 257,
+   "sprite_id": 10050
+  },
+  {
+   "slug": "mudkip",
+   "name": "Mudkip",
+   "base_slug": "mudkip",
+   "form_slug": null,
+   "dex_no": 258,
+   "sprite_id": 258
+  },
+  {
+   "slug": "marshtomp",
+   "name": "Marshtomp",
+   "base_slug": "marshtomp",
+   "form_slug": null,
+   "dex_no": 259,
+   "sprite_id": 259
+  },
+  {
+   "slug": "swampert",
+   "name": "Swampert",
+   "base_slug": "swampert",
+   "form_slug": null,
+   "dex_no": 260,
+   "sprite_id": 260
+  },
+  {
+   "slug": "swampert-mega",
+   "name": "Swampert-Mega",
+   "base_slug": "swampert",
+   "form_slug": "mega",
+   "dex_no": 260,
+   "sprite_id": 10064
+  },
+  {
+   "slug": "poochyena",
+   "name": "Poochyena",
+   "base_slug": "poochyena",
+   "form_slug": null,
+   "dex_no": 261,
+   "sprite_id": 261
+  },
+  {
+   "slug": "mightyena",
+   "name": "Mightyena",
+   "base_slug": "mightyena",
+   "form_slug": null,
+   "dex_no": 262,
+   "sprite_id": 262
+  },
+  {
+   "slug": "zigzagoon",
+   "name": "Zigzagoon",
+   "base_slug": "zigzagoon",
+   "form_slug": null,
+   "dex_no": 263,
+   "sprite_id": 263
+  },
+  {
+   "slug": "zigzagoon-galar",
+   "name": "Zigzagoon-Galar",
+   "base_slug": "zigzagoon",
+   "form_slug": "galar",
+   "dex_no": 263,
+   "sprite_id": 10174
+  },
+  {
+   "slug": "linoone",
+   "name": "Linoone",
+   "base_slug": "linoone",
+   "form_slug": null,
+   "dex_no": 264,
+   "sprite_id": 264
+  },
+  {
+   "slug": "linoone-galar",
+   "name": "Linoone-Galar",
+   "base_slug": "linoone",
+   "form_slug": "galar",
+   "dex_no": 264,
+   "sprite_id": 10175
+  },
+  {
+   "slug": "wurmple",
+   "name": "Wurmple",
+   "base_slug": "wurmple",
+   "form_slug": null,
+   "dex_no": 265,
+   "sprite_id": 265
+  },
+  {
+   "slug": "silcoon",
+   "name": "Silcoon",
+   "base_slug": "silcoon",
+   "form_slug": null,
+   "dex_no": 266,
+   "sprite_id": 266
+  },
+  {
+   "slug": "beautifly",
+   "name": "Beautifly",
+   "base_slug": "beautifly",
+   "form_slug": null,
+   "dex_no": 267,
+   "sprite_id": 267
+  },
+  {
+   "slug": "cascoon",
+   "name": "Cascoon",
+   "base_slug": "cascoon",
+   "form_slug": null,
+   "dex_no": 268,
+   "sprite_id": 268
+  },
+  {
+   "slug": "dustox",
+   "name": "Dustox",
+   "base_slug": "dustox",
+   "form_slug": null,
+   "dex_no": 269,
+   "sprite_id": 269
+  },
+  {
+   "slug": "lotad",
+   "name": "Lotad",
+   "base_slug": "lotad",
+   "form_slug": null,
+   "dex_no": 270,
+   "sprite_id": 270
+  },
+  {
+   "slug": "lombre",
+   "name": "Lombre",
+   "base_slug": "lombre",
+   "form_slug": null,
+   "dex_no": 271,
+   "sprite_id": 271
+  },
+  {
+   "slug": "ludicolo",
+   "name": "Ludicolo",
+   "base_slug": "ludicolo",
+   "form_slug": null,
+   "dex_no": 272,
+   "sprite_id": 272
+  },
+  {
+   "slug": "seedot",
+   "name": "Seedot",
+   "base_slug": "seedot",
+   "form_slug": null,
+   "dex_no": 273,
+   "sprite_id": 273
+  },
+  {
+   "slug": "nuzleaf",
+   "name": "Nuzleaf",
+   "base_slug": "nuzleaf",
+   "form_slug": null,
+   "dex_no": 274,
+   "sprite_id": 274
+  },
+  {
+   "slug": "shiftry",
+   "name": "Shiftry",
+   "base_slug": "shiftry",
+   "form_slug": null,
+   "dex_no": 275,
+   "sprite_id": 275
+  },
+  {
+   "slug": "taillow",
+   "name": "Taillow",
+   "base_slug": "taillow",
+   "form_slug": null,
+   "dex_no": 276,
+   "sprite_id": 276
+  },
+  {
+   "slug": "swellow",
+   "name": "Swellow",
+   "base_slug": "swellow",
+   "form_slug": null,
+   "dex_no": 277,
+   "sprite_id": 277
+  },
+  {
+   "slug": "wingull",
+   "name": "Wingull",
+   "base_slug": "wingull",
+   "form_slug": null,
+   "dex_no": 278,
+   "sprite_id": 278
+  },
+  {
+   "slug": "pelipper",
+   "name": "Pelipper",
+   "base_slug": "pelipper",
+   "form_slug": null,
+   "dex_no": 279,
+   "sprite_id": 279
+  },
+  {
+   "slug": "ralts",
+   "name": "Ralts",
+   "base_slug": "ralts",
+   "form_slug": null,
+   "dex_no": 280,
+   "sprite_id": 280
+  },
+  {
+   "slug": "kirlia",
+   "name": "Kirlia",
+   "base_slug": "kirlia",
+   "form_slug": null,
+   "dex_no": 281,
+   "sprite_id": 281
+  },
+  {
+   "slug": "gardevoir",
+   "name": "Gardevoir",
+   "base_slug": "gardevoir",
+   "form_slug": null,
+   "dex_no": 282,
+   "sprite_id": 282
+  },
+  {
+   "slug": "gardevoir-mega",
+   "name": "Gardevoir-Mega",
+   "base_slug": "gardevoir",
+   "form_slug": "mega",
+   "dex_no": 282,
+   "sprite_id": 10051
+  },
+  {
+   "slug": "surskit",
+   "name": "Surskit",
+   "base_slug": "surskit",
+   "form_slug": null,
+   "dex_no": 283,
+   "sprite_id": 283
+  },
+  {
+   "slug": "masquerain",
+   "name": "Masquerain",
+   "base_slug": "masquerain",
+   "form_slug": null,
+   "dex_no": 284,
+   "sprite_id": 284
+  },
+  {
+   "slug": "shroomish",
+   "name": "Shroomish",
+   "base_slug": "shroomish",
+   "form_slug": null,
+   "dex_no": 285,
+   "sprite_id": 285
+  },
+  {
+   "slug": "breloom",
+   "name": "Breloom",
+   "base_slug": "breloom",
+   "form_slug": null,
+   "dex_no": 286,
+   "sprite_id": 286
+  },
+  {
+   "slug": "slakoth",
+   "name": "Slakoth",
+   "base_slug": "slakoth",
+   "form_slug": null,
+   "dex_no": 287,
+   "sprite_id": 287
+  },
+  {
+   "slug": "vigoroth",
+   "name": "Vigoroth",
+   "base_slug": "vigoroth",
+   "form_slug": null,
+   "dex_no": 288,
+   "sprite_id": 288
+  },
+  {
+   "slug": "slaking",
+   "name": "Slaking",
+   "base_slug": "slaking",
+   "form_slug": null,
+   "dex_no": 289,
+   "sprite_id": 289
+  },
+  {
+   "slug": "nincada",
+   "name": "Nincada",
+   "base_slug": "nincada",
+   "form_slug": null,
+   "dex_no": 290,
+   "sprite_id": 290
+  },
+  {
+   "slug": "ninjask",
+   "name": "Ninjask",
+   "base_slug": "ninjask",
+   "form_slug": null,
+   "dex_no": 291,
+   "sprite_id": 291
+  },
+  {
+   "slug": "shedinja",
+   "name": "Shedinja",
+   "base_slug": "shedinja",
+   "form_slug": null,
+   "dex_no": 292,
+   "sprite_id": 292
+  },
+  {
+   "slug": "whismur",
+   "name": "Whismur",
+   "base_slug": "whismur",
+   "form_slug": null,
+   "dex_no": 293,
+   "sprite_id": 293
+  },
+  {
+   "slug": "loudred",
+   "name": "Loudred",
+   "base_slug": "loudred",
+   "form_slug": null,
+   "dex_no": 294,
+   "sprite_id": 294
+  },
+  {
+   "slug": "exploud",
+   "name": "Exploud",
+   "base_slug": "exploud",
+   "form_slug": null,
+   "dex_no": 295,
+   "sprite_id": 295
+  },
+  {
+   "slug": "makuhita",
+   "name": "Makuhita",
+   "base_slug": "makuhita",
+   "form_slug": null,
+   "dex_no": 296,
+   "sprite_id": 296
+  },
+  {
+   "slug": "hariyama",
+   "name": "Hariyama",
+   "base_slug": "hariyama",
+   "form_slug": null,
+   "dex_no": 297,
+   "sprite_id": 297
+  },
+  {
+   "slug": "azurill",
+   "name": "Azurill",
+   "base_slug": "azurill",
+   "form_slug": null,
+   "dex_no": 298,
+   "sprite_id": 298
+  },
+  {
+   "slug": "nosepass",
+   "name": "Nosepass",
+   "base_slug": "nosepass",
+   "form_slug": null,
+   "dex_no": 299,
+   "sprite_id": 299
+  },
+  {
+   "slug": "skitty",
+   "name": "Skitty",
+   "base_slug": "skitty",
+   "form_slug": null,
+   "dex_no": 300,
+   "sprite_id": 300
+  },
+  {
+   "slug": "delcatty",
+   "name": "Delcatty",
+   "base_slug": "delcatty",
+   "form_slug": null,
+   "dex_no": 301,
+   "sprite_id": 301
+  },
+  {
+   "slug": "sableye",
+   "name": "Sableye",
+   "base_slug": "sableye",
+   "form_slug": null,
+   "dex_no": 302,
+   "sprite_id": 302
+  },
+  {
+   "slug": "sableye-mega",
+   "name": "Sableye-Mega",
+   "base_slug": "sableye",
+   "form_slug": "mega",
+   "dex_no": 302,
+   "sprite_id": 10066
+  },
+  {
+   "slug": "mawile",
+   "name": "Mawile",
+   "base_slug": "mawile",
+   "form_slug": null,
+   "dex_no": 303,
+   "sprite_id": 303
+  },
+  {
+   "slug": "mawile-mega",
+   "name": "Mawile-Mega",
+   "base_slug": "mawile",
+   "form_slug": "mega",
+   "dex_no": 303,
+   "sprite_id": 10052
+  },
+  {
+   "slug": "aron",
+   "name": "Aron",
+   "base_slug": "aron",
+   "form_slug": null,
+   "dex_no": 304,
+   "sprite_id": 304
+  },
+  {
+   "slug": "lairon",
+   "name": "Lairon",
+   "base_slug": "lairon",
+   "form_slug": null,
+   "dex_no": 305,
+   "sprite_id": 305
+  },
+  {
+   "slug": "aggron",
+   "name": "Aggron",
+   "base_slug": "aggron",
+   "form_slug": null,
+   "dex_no": 306,
+   "sprite_id": 306
+  },
+  {
+   "slug": "aggron-mega",
+   "name": "Aggron-Mega",
+   "base_slug": "aggron",
+   "form_slug": "mega",
+   "dex_no": 306,
+   "sprite_id": 10053
+  },
+  {
+   "slug": "meditite",
+   "name": "Meditite",
+   "base_slug": "meditite",
+   "form_slug": null,
+   "dex_no": 307,
+   "sprite_id": 307
+  },
+  {
+   "slug": "medicham",
+   "name": "Medicham",
+   "base_slug": "medicham",
+   "form_slug": null,
+   "dex_no": 308,
+   "sprite_id": 308
+  },
+  {
+   "slug": "medicham-mega",
+   "name": "Medicham-Mega",
+   "base_slug": "medicham",
+   "form_slug": "mega",
+   "dex_no": 308,
+   "sprite_id": 10054
+  },
+  {
+   "slug": "electrike",
+   "name": "Electrike",
+   "base_slug": "electrike",
+   "form_slug": null,
+   "dex_no": 309,
+   "sprite_id": 309
+  },
+  {
+   "slug": "manectric",
+   "name": "Manectric",
+   "base_slug": "manectric",
+   "form_slug": null,
+   "dex_no": 310,
+   "sprite_id": 310
+  },
+  {
+   "slug": "manectric-mega",
+   "name": "Manectric-Mega",
+   "base_slug": "manectric",
+   "form_slug": "mega",
+   "dex_no": 310,
+   "sprite_id": 10055
+  },
+  {
+   "slug": "plusle",
+   "name": "Plusle",
+   "base_slug": "plusle",
+   "form_slug": null,
+   "dex_no": 311,
+   "sprite_id": 311
+  },
+  {
+   "slug": "minun",
+   "name": "Minun",
+   "base_slug": "minun",
+   "form_slug": null,
+   "dex_no": 312,
+   "sprite_id": 312
+  },
+  {
+   "slug": "volbeat",
+   "name": "Volbeat",
+   "base_slug": "volbeat",
+   "form_slug": null,
+   "dex_no": 313,
+   "sprite_id": 313
+  },
+  {
+   "slug": "illumise",
+   "name": "Illumise",
+   "base_slug": "illumise",
+   "form_slug": null,
+   "dex_no": 314,
+   "sprite_id": 314
+  },
+  {
+   "slug": "roselia",
+   "name": "Roselia",
+   "base_slug": "roselia",
+   "form_slug": null,
+   "dex_no": 315,
+   "sprite_id": 315
+  },
+  {
+   "slug": "gulpin",
+   "name": "Gulpin",
+   "base_slug": "gulpin",
+   "form_slug": null,
+   "dex_no": 316,
+   "sprite_id": 316
+  },
+  {
+   "slug": "swalot",
+   "name": "Swalot",
+   "base_slug": "swalot",
+   "form_slug": null,
+   "dex_no": 317,
+   "sprite_id": 317
+  },
+  {
+   "slug": "carvanha",
+   "name": "Carvanha",
+   "base_slug": "carvanha",
+   "form_slug": null,
+   "dex_no": 318,
+   "sprite_id": 318
+  },
+  {
+   "slug": "sharpedo",
+   "name": "Sharpedo",
+   "base_slug": "sharpedo",
+   "form_slug": null,
+   "dex_no": 319,
+   "sprite_id": 319
+  },
+  {
+   "slug": "sharpedo-mega",
+   "name": "Sharpedo-Mega",
+   "base_slug": "sharpedo",
+   "form_slug": "mega",
+   "dex_no": 319,
+   "sprite_id": 10070
+  },
+  {
+   "slug": "wailmer",
+   "name": "Wailmer",
+   "base_slug": "wailmer",
+   "form_slug": null,
+   "dex_no": 320,
+   "sprite_id": 320
+  },
+  {
+   "slug": "wailord",
+   "name": "Wailord",
+   "base_slug": "wailord",
+   "form_slug": null,
+   "dex_no": 321,
+   "sprite_id": 321
+  },
+  {
+   "slug": "numel",
+   "name": "Numel",
+   "base_slug": "numel",
+   "form_slug": null,
+   "dex_no": 322,
+   "sprite_id": 322
+  },
+  {
+   "slug": "camerupt",
+   "name": "Camerupt",
+   "base_slug": "camerupt",
+   "form_slug": null,
+   "dex_no": 323,
+   "sprite_id": 323
+  },
+  {
+   "slug": "camerupt-mega",
+   "name": "Camerupt-Mega",
+   "base_slug": "camerupt",
+   "form_slug": "mega",
+   "dex_no": 323,
+   "sprite_id": 10087
+  },
+  {
+   "slug": "torkoal",
+   "name": "Torkoal",
+   "base_slug": "torkoal",
+   "form_slug": null,
+   "dex_no": 324,
+   "sprite_id": 324
+  },
+  {
+   "slug": "spoink",
+   "name": "Spoink",
+   "base_slug": "spoink",
+   "form_slug": null,
+   "dex_no": 325,
+   "sprite_id": 325
+  },
+  {
+   "slug": "grumpig",
+   "name": "Grumpig",
+   "base_slug": "grumpig",
+   "form_slug": null,
+   "dex_no": 326,
+   "sprite_id": 326
+  },
+  {
+   "slug": "spinda",
+   "name": "Spinda",
+   "base_slug": "spinda",
+   "form_slug": null,
+   "dex_no": 327,
+   "sprite_id": 327
+  },
+  {
+   "slug": "trapinch",
+   "name": "Trapinch",
+   "base_slug": "trapinch",
+   "form_slug": null,
+   "dex_no": 328,
+   "sprite_id": 328
+  },
+  {
+   "slug": "vibrava",
+   "name": "Vibrava",
+   "base_slug": "vibrava",
+   "form_slug": null,
+   "dex_no": 329,
+   "sprite_id": 329
+  },
+  {
+   "slug": "flygon",
+   "name": "Flygon",
+   "base_slug": "flygon",
+   "form_slug": null,
+   "dex_no": 330,
+   "sprite_id": 330
+  },
+  {
+   "slug": "cacnea",
+   "name": "Cacnea",
+   "base_slug": "cacnea",
+   "form_slug": null,
+   "dex_no": 331,
+   "sprite_id": 331
+  },
+  {
+   "slug": "cacturne",
+   "name": "Cacturne",
+   "base_slug": "cacturne",
+   "form_slug": null,
+   "dex_no": 332,
+   "sprite_id": 332
+  },
+  {
+   "slug": "swablu",
+   "name": "Swablu",
+   "base_slug": "swablu",
+   "form_slug": null,
+   "dex_no": 333,
+   "sprite_id": 333
+  },
+  {
+   "slug": "altaria",
+   "name": "Altaria",
+   "base_slug": "altaria",
+   "form_slug": null,
+   "dex_no": 334,
+   "sprite_id": 334
+  },
+  {
+   "slug": "altaria-mega",
+   "name": "Altaria-Mega",
+   "base_slug": "altaria",
+   "form_slug": "mega",
+   "dex_no": 334,
+   "sprite_id": 10067
+  },
+  {
+   "slug": "zangoose",
+   "name": "Zangoose",
+   "base_slug": "zangoose",
+   "form_slug": null,
+   "dex_no": 335,
+   "sprite_id": 335
+  },
+  {
+   "slug": "seviper",
+   "name": "Seviper",
+   "base_slug": "seviper",
+   "form_slug": null,
+   "dex_no": 336,
+   "sprite_id": 336
+  },
+  {
+   "slug": "lunatone",
+   "name": "Lunatone",
+   "base_slug": "lunatone",
+   "form_slug": null,
+   "dex_no": 337,
+   "sprite_id": 337
+  },
+  {
+   "slug": "solrock",
+   "name": "Solrock",
+   "base_slug": "solrock",
+   "form_slug": null,
+   "dex_no": 338,
+   "sprite_id": 338
+  },
+  {
+   "slug": "barboach",
+   "name": "Barboach",
+   "base_slug": "barboach",
+   "form_slug": null,
+   "dex_no": 339,
+   "sprite_id": 339
+  },
+  {
+   "slug": "whiscash",
+   "name": "Whiscash",
+   "base_slug": "whiscash",
+   "form_slug": null,
+   "dex_no": 340,
+   "sprite_id": 340
+  },
+  {
+   "slug": "corphish",
+   "name": "Corphish",
+   "base_slug": "corphish",
+   "form_slug": null,
+   "dex_no": 341,
+   "sprite_id": 341
+  },
+  {
+   "slug": "crawdaunt",
+   "name": "Crawdaunt",
+   "base_slug": "crawdaunt",
+   "form_slug": null,
+   "dex_no": 342,
+   "sprite_id": 342
+  },
+  {
+   "slug": "baltoy",
+   "name": "Baltoy",
+   "base_slug": "baltoy",
+   "form_slug": null,
+   "dex_no": 343,
+   "sprite_id": 343
+  },
+  {
+   "slug": "claydol",
+   "name": "Claydol",
+   "base_slug": "claydol",
+   "form_slug": null,
+   "dex_no": 344,
+   "sprite_id": 344
+  },
+  {
+   "slug": "lileep",
+   "name": "Lileep",
+   "base_slug": "lileep",
+   "form_slug": null,
+   "dex_no": 345,
+   "sprite_id": 345
+  },
+  {
+   "slug": "cradily",
+   "name": "Cradily",
+   "base_slug": "cradily",
+   "form_slug": null,
+   "dex_no": 346,
+   "sprite_id": 346
+  },
+  {
+   "slug": "anorith",
+   "name": "Anorith",
+   "base_slug": "anorith",
+   "form_slug": null,
+   "dex_no": 347,
+   "sprite_id": 347
+  },
+  {
+   "slug": "armaldo",
+   "name": "Armaldo",
+   "base_slug": "armaldo",
+   "form_slug": null,
+   "dex_no": 348,
+   "sprite_id": 348
+  },
+  {
+   "slug": "feebas",
+   "name": "Feebas",
+   "base_slug": "feebas",
+   "form_slug": null,
+   "dex_no": 349,
+   "sprite_id": 349
+  },
+  {
+   "slug": "milotic",
+   "name": "Milotic",
+   "base_slug": "milotic",
+   "form_slug": null,
+   "dex_no": 350,
+   "sprite_id": 350
+  },
+  {
+   "slug": "castform",
+   "name": "Castform",
+   "base_slug": "castform",
+   "form_slug": null,
+   "dex_no": 351,
+   "sprite_id": 351
+  },
+  {
+   "slug": "castform-sunny",
+   "name": "Castform-Sunny",
+   "base_slug": "castform",
+   "form_slug": "sunny",
+   "dex_no": 351,
+   "sprite_id": 10013
+  },
+  {
+   "slug": "castform-rainy",
+   "name": "Castform-Rainy",
+   "base_slug": "castform",
+   "form_slug": "rainy",
+   "dex_no": 351,
+   "sprite_id": 10014
+  },
+  {
+   "slug": "castform-snowy",
+   "name": "Castform-Snowy",
+   "base_slug": "castform",
+   "form_slug": "snowy",
+   "dex_no": 351,
+   "sprite_id": 10015
+  },
+  {
+   "slug": "kecleon",
+   "name": "Kecleon",
+   "base_slug": "kecleon",
+   "form_slug": null,
+   "dex_no": 352,
+   "sprite_id": 352
+  },
+  {
+   "slug": "shuppet",
+   "name": "Shuppet",
+   "base_slug": "shuppet",
+   "form_slug": null,
+   "dex_no": 353,
+   "sprite_id": 353
+  },
+  {
+   "slug": "banette",
+   "name": "Banette",
+   "base_slug": "banette",
+   "form_slug": null,
+   "dex_no": 354,
+   "sprite_id": 354
+  },
+  {
+   "slug": "banette-mega",
+   "name": "Banette-Mega",
+   "base_slug": "banette",
+   "form_slug": "mega",
+   "dex_no": 354,
+   "sprite_id": 10056
+  },
+  {
+   "slug": "duskull",
+   "name": "Duskull",
+   "base_slug": "duskull",
+   "form_slug": null,
+   "dex_no": 355,
+   "sprite_id": 355
+  },
+  {
+   "slug": "dusclops",
+   "name": "Dusclops",
+   "base_slug": "dusclops",
+   "form_slug": null,
+   "dex_no": 356,
+   "sprite_id": 356
+  },
+  {
+   "slug": "tropius",
+   "name": "Tropius",
+   "base_slug": "tropius",
+   "form_slug": null,
+   "dex_no": 357,
+   "sprite_id": 357
+  },
+  {
+   "slug": "chimecho",
+   "name": "Chimecho",
+   "base_slug": "chimecho",
+   "form_slug": null,
+   "dex_no": 358,
+   "sprite_id": 358
+  },
+  {
+   "slug": "chimecho-mega",
+   "name": "Chimecho-Mega",
+   "base_slug": "chimecho",
+   "form_slug": "mega",
+   "dex_no": 358,
+   "sprite_id": 10306
+  },
+  {
+   "slug": "absol",
+   "name": "Absol",
+   "base_slug": "absol",
+   "form_slug": null,
+   "dex_no": 359,
+   "sprite_id": 359
+  },
+  {
+   "slug": "absol-mega",
+   "name": "Absol-Mega",
+   "base_slug": "absol",
+   "form_slug": "mega",
+   "dex_no": 359,
+   "sprite_id": 10057
+  },
+  {
+   "slug": "absol-mega-z",
+   "name": "Absol-Mega-Z",
+   "base_slug": "absol",
+   "form_slug": "mega-z",
+   "dex_no": 359,
+   "sprite_id": 10307
+  },
+  {
+   "slug": "wynaut",
+   "name": "Wynaut",
+   "base_slug": "wynaut",
+   "form_slug": null,
+   "dex_no": 360,
+   "sprite_id": 360
+  },
+  {
+   "slug": "snorunt",
+   "name": "Snorunt",
+   "base_slug": "snorunt",
+   "form_slug": null,
+   "dex_no": 361,
+   "sprite_id": 361
+  },
+  {
+   "slug": "glalie",
+   "name": "Glalie",
+   "base_slug": "glalie",
+   "form_slug": null,
+   "dex_no": 362,
+   "sprite_id": 362
+  },
+  {
+   "slug": "glalie-mega",
+   "name": "Glalie-Mega",
+   "base_slug": "glalie",
+   "form_slug": "mega",
+   "dex_no": 362,
+   "sprite_id": 10074
+  },
+  {
+   "slug": "spheal",
+   "name": "Spheal",
+   "base_slug": "spheal",
+   "form_slug": null,
+   "dex_no": 363,
+   "sprite_id": 363
+  },
+  {
+   "slug": "sealeo",
+   "name": "Sealeo",
+   "base_slug": "sealeo",
+   "form_slug": null,
+   "dex_no": 364,
+   "sprite_id": 364
+  },
+  {
+   "slug": "walrein",
+   "name": "Walrein",
+   "base_slug": "walrein",
+   "form_slug": null,
+   "dex_no": 365,
+   "sprite_id": 365
+  },
+  {
+   "slug": "clamperl",
+   "name": "Clamperl",
+   "base_slug": "clamperl",
+   "form_slug": null,
+   "dex_no": 366,
+   "sprite_id": 366
+  },
+  {
+   "slug": "huntail",
+   "name": "Huntail",
+   "base_slug": "huntail",
+   "form_slug": null,
+   "dex_no": 367,
+   "sprite_id": 367
+  },
+  {
+   "slug": "gorebyss",
+   "name": "Gorebyss",
+   "base_slug": "gorebyss",
+   "form_slug": null,
+   "dex_no": 368,
+   "sprite_id": 368
+  },
+  {
+   "slug": "relicanth",
+   "name": "Relicanth",
+   "base_slug": "relicanth",
+   "form_slug": null,
+   "dex_no": 369,
+   "sprite_id": 369
+  },
+  {
+   "slug": "luvdisc",
+   "name": "Luvdisc",
+   "base_slug": "luvdisc",
+   "form_slug": null,
+   "dex_no": 370,
+   "sprite_id": 370
+  },
+  {
+   "slug": "bagon",
+   "name": "Bagon",
+   "base_slug": "bagon",
+   "form_slug": null,
+   "dex_no": 371,
+   "sprite_id": 371
+  },
+  {
+   "slug": "shelgon",
+   "name": "Shelgon",
+   "base_slug": "shelgon",
+   "form_slug": null,
+   "dex_no": 372,
+   "sprite_id": 372
+  },
+  {
+   "slug": "salamence",
+   "name": "Salamence",
+   "base_slug": "salamence",
+   "form_slug": null,
+   "dex_no": 373,
+   "sprite_id": 373
+  },
+  {
+   "slug": "salamence-mega",
+   "name": "Salamence-Mega",
+   "base_slug": "salamence",
+   "form_slug": "mega",
+   "dex_no": 373,
+   "sprite_id": 10089
+  },
+  {
+   "slug": "beldum",
+   "name": "Beldum",
+   "base_slug": "beldum",
+   "form_slug": null,
+   "dex_no": 374,
+   "sprite_id": 374
+  },
+  {
+   "slug": "metang",
+   "name": "Metang",
+   "base_slug": "metang",
+   "form_slug": null,
+   "dex_no": 375,
+   "sprite_id": 375
+  },
+  {
+   "slug": "metagross",
+   "name": "Metagross",
+   "base_slug": "metagross",
+   "form_slug": null,
+   "dex_no": 376,
+   "sprite_id": 376
+  },
+  {
+   "slug": "metagross-mega",
+   "name": "Metagross-Mega",
+   "base_slug": "metagross",
+   "form_slug": "mega",
+   "dex_no": 376,
+   "sprite_id": 10076
+  },
+  {
+   "slug": "regirock",
+   "name": "Regirock",
+   "base_slug": "regirock",
+   "form_slug": null,
+   "dex_no": 377,
+   "sprite_id": 377
+  },
+  {
+   "slug": "regice",
+   "name": "Regice",
+   "base_slug": "regice",
+   "form_slug": null,
+   "dex_no": 378,
+   "sprite_id": 378
+  },
+  {
+   "slug": "registeel",
+   "name": "Registeel",
+   "base_slug": "registeel",
+   "form_slug": null,
+   "dex_no": 379,
+   "sprite_id": 379
+  },
+  {
+   "slug": "latias",
+   "name": "Latias",
+   "base_slug": "latias",
+   "form_slug": null,
+   "dex_no": 380,
+   "sprite_id": 380
+  },
+  {
+   "slug": "latias-mega",
+   "name": "Latias-Mega",
+   "base_slug": "latias",
+   "form_slug": "mega",
+   "dex_no": 380,
+   "sprite_id": 10062
+  },
+  {
+   "slug": "latios",
+   "name": "Latios",
+   "base_slug": "latios",
+   "form_slug": null,
+   "dex_no": 381,
+   "sprite_id": 381
+  },
+  {
+   "slug": "latios-mega",
+   "name": "Latios-Mega",
+   "base_slug": "latios",
+   "form_slug": "mega",
+   "dex_no": 381,
+   "sprite_id": 10063
+  },
+  {
+   "slug": "kyogre",
+   "name": "Kyogre",
+   "base_slug": "kyogre",
+   "form_slug": null,
+   "dex_no": 382,
+   "sprite_id": 382
+  },
+  {
+   "slug": "kyogre-primal",
+   "name": "Kyogre-Primal",
+   "base_slug": "kyogre",
+   "form_slug": "primal",
+   "dex_no": 382,
+   "sprite_id": 10077
+  },
+  {
+   "slug": "groudon",
+   "name": "Groudon",
+   "base_slug": "groudon",
+   "form_slug": null,
+   "dex_no": 383,
+   "sprite_id": 383
+  },
+  {
+   "slug": "groudon-primal",
+   "name": "Groudon-Primal",
+   "base_slug": "groudon",
+   "form_slug": "primal",
+   "dex_no": 383,
+   "sprite_id": 10078
+  },
+  {
+   "slug": "rayquaza",
+   "name": "Rayquaza",
+   "base_slug": "rayquaza",
+   "form_slug": null,
+   "dex_no": 384,
+   "sprite_id": 384
+  },
+  {
+   "slug": "rayquaza-mega",
+   "name": "Rayquaza-Mega",
+   "base_slug": "rayquaza",
+   "form_slug": "mega",
+   "dex_no": 384,
+   "sprite_id": 10079
+  },
+  {
+   "slug": "jirachi",
+   "name": "Jirachi",
+   "base_slug": "jirachi",
+   "form_slug": null,
+   "dex_no": 385,
+   "sprite_id": 385
+  },
+  {
+   "slug": "deoxys",
+   "name": "Deoxys",
+   "base_slug": "deoxys",
+   "form_slug": null,
+   "dex_no": 386,
+   "sprite_id": 386
+  },
+  {
+   "slug": "deoxys-normal",
+   "name": "Deoxys-Normal",
+   "base_slug": "deoxys",
+   "form_slug": "normal",
+   "dex_no": 386,
+   "sprite_id": 386
+  },
+  {
+   "slug": "deoxys-attack",
+   "name": "Deoxys-Attack",
+   "base_slug": "deoxys",
+   "form_slug": "attack",
+   "dex_no": 386,
+   "sprite_id": 10001
+  },
+  {
+   "slug": "deoxys-defense",
+   "name": "Deoxys-Defense",
+   "base_slug": "deoxys",
+   "form_slug": "defense",
+   "dex_no": 386,
+   "sprite_id": 10002
+  },
+  {
+   "slug": "deoxys-speed",
+   "name": "Deoxys-Speed",
+   "base_slug": "deoxys",
+   "form_slug": "speed",
+   "dex_no": 386,
+   "sprite_id": 10003
+  },
+  {
+   "slug": "turtwig",
+   "name": "Turtwig",
+   "base_slug": "turtwig",
+   "form_slug": null,
+   "dex_no": 387,
+   "sprite_id": 387
+  },
+  {
+   "slug": "grotle",
+   "name": "Grotle",
+   "base_slug": "grotle",
+   "form_slug": null,
+   "dex_no": 388,
+   "sprite_id": 388
+  },
+  {
+   "slug": "torterra",
+   "name": "Torterra",
+   "base_slug": "torterra",
+   "form_slug": null,
+   "dex_no": 389,
+   "sprite_id": 389
+  },
+  {
+   "slug": "chimchar",
+   "name": "Chimchar",
+   "base_slug": "chimchar",
+   "form_slug": null,
+   "dex_no": 390,
+   "sprite_id": 390
+  },
+  {
+   "slug": "monferno",
+   "name": "Monferno",
+   "base_slug": "monferno",
+   "form_slug": null,
+   "dex_no": 391,
+   "sprite_id": 391
+  },
+  {
+   "slug": "infernape",
+   "name": "Infernape",
+   "base_slug": "infernape",
+   "form_slug": null,
+   "dex_no": 392,
+   "sprite_id": 392
+  },
+  {
+   "slug": "piplup",
+   "name": "Piplup",
+   "base_slug": "piplup",
+   "form_slug": null,
+   "dex_no": 393,
+   "sprite_id": 393
+  },
+  {
+   "slug": "prinplup",
+   "name": "Prinplup",
+   "base_slug": "prinplup",
+   "form_slug": null,
+   "dex_no": 394,
+   "sprite_id": 394
+  },
+  {
+   "slug": "empoleon",
+   "name": "Empoleon",
+   "base_slug": "empoleon",
+   "form_slug": null,
+   "dex_no": 395,
+   "sprite_id": 395
+  },
+  {
+   "slug": "starly",
+   "name": "Starly",
+   "base_slug": "starly",
+   "form_slug": null,
+   "dex_no": 396,
+   "sprite_id": 396
+  },
+  {
+   "slug": "staravia",
+   "name": "Staravia",
+   "base_slug": "staravia",
+   "form_slug": null,
+   "dex_no": 397,
+   "sprite_id": 397
+  },
+  {
+   "slug": "staraptor",
+   "name": "Staraptor",
+   "base_slug": "staraptor",
+   "form_slug": null,
+   "dex_no": 398,
+   "sprite_id": 398
+  },
+  {
+   "slug": "staraptor-mega",
+   "name": "Staraptor-Mega",
+   "base_slug": "staraptor",
+   "form_slug": "mega",
+   "dex_no": 398,
+   "sprite_id": 10308
+  },
+  {
+   "slug": "bidoof",
+   "name": "Bidoof",
+   "base_slug": "bidoof",
+   "form_slug": null,
+   "dex_no": 399,
+   "sprite_id": 399
+  },
+  {
+   "slug": "bibarel",
+   "name": "Bibarel",
+   "base_slug": "bibarel",
+   "form_slug": null,
+   "dex_no": 400,
+   "sprite_id": 400
+  },
+  {
+   "slug": "kricketot",
+   "name": "Kricketot",
+   "base_slug": "kricketot",
+   "form_slug": null,
+   "dex_no": 401,
+   "sprite_id": 401
+  },
+  {
+   "slug": "kricketune",
+   "name": "Kricketune",
+   "base_slug": "kricketune",
+   "form_slug": null,
+   "dex_no": 402,
+   "sprite_id": 402
+  },
+  {
+   "slug": "shinx",
+   "name": "Shinx",
+   "base_slug": "shinx",
+   "form_slug": null,
+   "dex_no": 403,
+   "sprite_id": 403
+  },
+  {
+   "slug": "luxio",
+   "name": "Luxio",
+   "base_slug": "luxio",
+   "form_slug": null,
+   "dex_no": 404,
+   "sprite_id": 404
+  },
+  {
+   "slug": "luxray",
+   "name": "Luxray",
+   "base_slug": "luxray",
+   "form_slug": null,
+   "dex_no": 405,
+   "sprite_id": 405
+  },
+  {
+   "slug": "budew",
+   "name": "Budew",
+   "base_slug": "budew",
+   "form_slug": null,
+   "dex_no": 406,
+   "sprite_id": 406
+  },
+  {
+   "slug": "roserade",
+   "name": "Roserade",
+   "base_slug": "roserade",
+   "form_slug": null,
+   "dex_no": 407,
+   "sprite_id": 407
+  },
+  {
+   "slug": "cranidos",
+   "name": "Cranidos",
+   "base_slug": "cranidos",
+   "form_slug": null,
+   "dex_no": 408,
+   "sprite_id": 408
+  },
+  {
+   "slug": "rampardos",
+   "name": "Rampardos",
+   "base_slug": "rampardos",
+   "form_slug": null,
+   "dex_no": 409,
+   "sprite_id": 409
+  },
+  {
+   "slug": "shieldon",
+   "name": "Shieldon",
+   "base_slug": "shieldon",
+   "form_slug": null,
+   "dex_no": 410,
+   "sprite_id": 410
+  },
+  {
+   "slug": "bastiodon",
+   "name": "Bastiodon",
+   "base_slug": "bastiodon",
+   "form_slug": null,
+   "dex_no": 411,
+   "sprite_id": 411
+  },
+  {
+   "slug": "burmy",
+   "name": "Burmy",
+   "base_slug": "burmy",
+   "form_slug": null,
+   "dex_no": 412,
+   "sprite_id": 412
+  },
+  {
+   "slug": "wormadam",
+   "name": "Wormadam",
+   "base_slug": "wormadam",
+   "form_slug": null,
+   "dex_no": 413,
+   "sprite_id": 413
+  },
+  {
+   "slug": "wormadam-plant",
+   "name": "Wormadam-Plant",
+   "base_slug": "wormadam",
+   "form_slug": "plant",
+   "dex_no": 413,
+   "sprite_id": 413
+  },
+  {
+   "slug": "wormadam-sandy",
+   "name": "Wormadam-Sandy",
+   "base_slug": "wormadam",
+   "form_slug": "sandy",
+   "dex_no": 413,
+   "sprite_id": 10004
+  },
+  {
+   "slug": "wormadam-trash",
+   "name": "Wormadam-Trash",
+   "base_slug": "wormadam",
+   "form_slug": "trash",
+   "dex_no": 413,
+   "sprite_id": 10005
+  },
+  {
+   "slug": "mothim",
+   "name": "Mothim",
+   "base_slug": "mothim",
+   "form_slug": null,
+   "dex_no": 414,
+   "sprite_id": 414
+  },
+  {
+   "slug": "combee",
+   "name": "Combee",
+   "base_slug": "combee",
+   "form_slug": null,
+   "dex_no": 415,
+   "sprite_id": 415
+  },
+  {
+   "slug": "vespiquen",
+   "name": "Vespiquen",
+   "base_slug": "vespiquen",
+   "form_slug": null,
+   "dex_no": 416,
+   "sprite_id": 416
+  },
+  {
+   "slug": "pachirisu",
+   "name": "Pachirisu",
+   "base_slug": "pachirisu",
+   "form_slug": null,
+   "dex_no": 417,
+   "sprite_id": 417
+  },
+  {
+   "slug": "buizel",
+   "name": "Buizel",
+   "base_slug": "buizel",
+   "form_slug": null,
+   "dex_no": 418,
+   "sprite_id": 418
+  },
+  {
+   "slug": "floatzel",
+   "name": "Floatzel",
+   "base_slug": "floatzel",
+   "form_slug": null,
+   "dex_no": 419,
+   "sprite_id": 419
+  },
+  {
+   "slug": "cherubi",
+   "name": "Cherubi",
+   "base_slug": "cherubi",
+   "form_slug": null,
+   "dex_no": 420,
+   "sprite_id": 420
+  },
+  {
+   "slug": "cherrim",
+   "name": "Cherrim",
+   "base_slug": "cherrim",
+   "form_slug": null,
+   "dex_no": 421,
+   "sprite_id": 421
+  },
+  {
+   "slug": "shellos",
+   "name": "Shellos",
+   "base_slug": "shellos",
+   "form_slug": null,
+   "dex_no": 422,
+   "sprite_id": 422
+  },
+  {
+   "slug": "gastrodon",
+   "name": "Gastrodon",
+   "base_slug": "gastrodon",
+   "form_slug": null,
+   "dex_no": 423,
+   "sprite_id": 423
+  },
+  {
+   "slug": "ambipom",
+   "name": "Ambipom",
+   "base_slug": "ambipom",
+   "form_slug": null,
+   "dex_no": 424,
+   "sprite_id": 424
+  },
+  {
+   "slug": "drifloon",
+   "name": "Drifloon",
+   "base_slug": "drifloon",
+   "form_slug": null,
+   "dex_no": 425,
+   "sprite_id": 425
+  },
+  {
+   "slug": "drifblim",
+   "name": "Drifblim",
+   "base_slug": "drifblim",
+   "form_slug": null,
+   "dex_no": 426,
+   "sprite_id": 426
+  },
+  {
+   "slug": "buneary",
+   "name": "Buneary",
+   "base_slug": "buneary",
+   "form_slug": null,
+   "dex_no": 427,
+   "sprite_id": 427
+  },
+  {
+   "slug": "lopunny",
+   "name": "Lopunny",
+   "base_slug": "lopunny",
+   "form_slug": null,
+   "dex_no": 428,
+   "sprite_id": 428
+  },
+  {
+   "slug": "lopunny-mega",
+   "name": "Lopunny-Mega",
+   "base_slug": "lopunny",
+   "form_slug": "mega",
+   "dex_no": 428,
+   "sprite_id": 10088
+  },
+  {
+   "slug": "mismagius",
+   "name": "Mismagius",
+   "base_slug": "mismagius",
+   "form_slug": null,
+   "dex_no": 429,
+   "sprite_id": 429
+  },
+  {
+   "slug": "honchkrow",
+   "name": "Honchkrow",
+   "base_slug": "honchkrow",
+   "form_slug": null,
+   "dex_no": 430,
+   "sprite_id": 430
+  },
+  {
+   "slug": "glameow",
+   "name": "Glameow",
+   "base_slug": "glameow",
+   "form_slug": null,
+   "dex_no": 431,
+   "sprite_id": 431
+  },
+  {
+   "slug": "purugly",
+   "name": "Purugly",
+   "base_slug": "purugly",
+   "form_slug": null,
+   "dex_no": 432,
+   "sprite_id": 432
+  },
+  {
+   "slug": "chingling",
+   "name": "Chingling",
+   "base_slug": "chingling",
+   "form_slug": null,
+   "dex_no": 433,
+   "sprite_id": 433
+  },
+  {
+   "slug": "stunky",
+   "name": "Stunky",
+   "base_slug": "stunky",
+   "form_slug": null,
+   "dex_no": 434,
+   "sprite_id": 434
+  },
+  {
+   "slug": "skuntank",
+   "name": "Skuntank",
+   "base_slug": "skuntank",
+   "form_slug": null,
+   "dex_no": 435,
+   "sprite_id": 435
+  },
+  {
+   "slug": "bronzor",
+   "name": "Bronzor",
+   "base_slug": "bronzor",
+   "form_slug": null,
+   "dex_no": 436,
+   "sprite_id": 436
+  },
+  {
+   "slug": "bronzong",
+   "name": "Bronzong",
+   "base_slug": "bronzong",
+   "form_slug": null,
+   "dex_no": 437,
+   "sprite_id": 437
+  },
+  {
+   "slug": "bonsly",
+   "name": "Bonsly",
+   "base_slug": "bonsly",
+   "form_slug": null,
+   "dex_no": 438,
+   "sprite_id": 438
+  },
+  {
+   "slug": "mime-jr",
+   "name": "Mime-Jr",
+   "base_slug": "mime-jr",
+   "form_slug": null,
+   "dex_no": 439,
+   "sprite_id": 439
+  },
+  {
+   "slug": "happiny",
+   "name": "Happiny",
+   "base_slug": "happiny",
+   "form_slug": null,
+   "dex_no": 440,
+   "sprite_id": 440
+  },
+  {
+   "slug": "chatot",
+   "name": "Chatot",
+   "base_slug": "chatot",
+   "form_slug": null,
+   "dex_no": 441,
+   "sprite_id": 441
+  },
+  {
+   "slug": "spiritomb",
+   "name": "Spiritomb",
+   "base_slug": "spiritomb",
+   "form_slug": null,
+   "dex_no": 442,
+   "sprite_id": 442
+  },
+  {
+   "slug": "gible",
+   "name": "Gible",
+   "base_slug": "gible",
+   "form_slug": null,
+   "dex_no": 443,
+   "sprite_id": 443
+  },
+  {
+   "slug": "gabite",
+   "name": "Gabite",
+   "base_slug": "gabite",
+   "form_slug": null,
+   "dex_no": 444,
+   "sprite_id": 444
+  },
+  {
+   "slug": "garchomp",
+   "name": "Garchomp",
+   "base_slug": "garchomp",
+   "form_slug": null,
+   "dex_no": 445,
+   "sprite_id": 445
+  },
+  {
+   "slug": "garchomp-mega",
+   "name": "Garchomp-Mega",
+   "base_slug": "garchomp",
+   "form_slug": "mega",
+   "dex_no": 445,
+   "sprite_id": 10058
+  },
+  {
+   "slug": "garchomp-mega-z",
+   "name": "Garchomp-Mega-Z",
+   "base_slug": "garchomp",
+   "form_slug": "mega-z",
+   "dex_no": 445,
+   "sprite_id": 10309
+  },
+  {
+   "slug": "munchlax",
+   "name": "Munchlax",
+   "base_slug": "munchlax",
+   "form_slug": null,
+   "dex_no": 446,
+   "sprite_id": 446
+  },
+  {
+   "slug": "riolu",
+   "name": "Riolu",
+   "base_slug": "riolu",
+   "form_slug": null,
+   "dex_no": 447,
+   "sprite_id": 447
+  },
+  {
+   "slug": "lucario",
+   "name": "Lucario",
+   "base_slug": "lucario",
+   "form_slug": null,
+   "dex_no": 448,
+   "sprite_id": 448
+  },
+  {
+   "slug": "lucario-mega",
+   "name": "Lucario-Mega",
+   "base_slug": "lucario",
+   "form_slug": "mega",
+   "dex_no": 448,
+   "sprite_id": 10059
+  },
+  {
+   "slug": "lucario-mega-z",
+   "name": "Lucario-Mega-Z",
+   "base_slug": "lucario",
+   "form_slug": "mega-z",
+   "dex_no": 448,
+   "sprite_id": 10310
+  },
+  {
+   "slug": "hippopotas",
+   "name": "Hippopotas",
+   "base_slug": "hippopotas",
+   "form_slug": null,
+   "dex_no": 449,
+   "sprite_id": 449
+  },
+  {
+   "slug": "hippowdon",
+   "name": "Hippowdon",
+   "base_slug": "hippowdon",
+   "form_slug": null,
+   "dex_no": 450,
+   "sprite_id": 450
+  },
+  {
+   "slug": "skorupi",
+   "name": "Skorupi",
+   "base_slug": "skorupi",
+   "form_slug": null,
+   "dex_no": 451,
+   "sprite_id": 451
+  },
+  {
+   "slug": "drapion",
+   "name": "Drapion",
+   "base_slug": "drapion",
+   "form_slug": null,
+   "dex_no": 452,
+   "sprite_id": 452
+  },
+  {
+   "slug": "croagunk",
+   "name": "Croagunk",
+   "base_slug": "croagunk",
+   "form_slug": null,
+   "dex_no": 453,
+   "sprite_id": 453
+  },
+  {
+   "slug": "toxicroak",
+   "name": "Toxicroak",
+   "base_slug": "toxicroak",
+   "form_slug": null,
+   "dex_no": 454,
+   "sprite_id": 454
+  },
+  {
+   "slug": "carnivine",
+   "name": "Carnivine",
+   "base_slug": "carnivine",
+   "form_slug": null,
+   "dex_no": 455,
+   "sprite_id": 455
+  },
+  {
+   "slug": "finneon",
+   "name": "Finneon",
+   "base_slug": "finneon",
+   "form_slug": null,
+   "dex_no": 456,
+   "sprite_id": 456
+  },
+  {
+   "slug": "lumineon",
+   "name": "Lumineon",
+   "base_slug": "lumineon",
+   "form_slug": null,
+   "dex_no": 457,
+   "sprite_id": 457
+  },
+  {
+   "slug": "mantyke",
+   "name": "Mantyke",
+   "base_slug": "mantyke",
+   "form_slug": null,
+   "dex_no": 458,
+   "sprite_id": 458
+  },
+  {
+   "slug": "snover",
+   "name": "Snover",
+   "base_slug": "snover",
+   "form_slug": null,
+   "dex_no": 459,
+   "sprite_id": 459
+  },
+  {
+   "slug": "abomasnow",
+   "name": "Abomasnow",
+   "base_slug": "abomasnow",
+   "form_slug": null,
+   "dex_no": 460,
+   "sprite_id": 460
+  },
+  {
+   "slug": "abomasnow-mega",
+   "name": "Abomasnow-Mega",
+   "base_slug": "abomasnow",
+   "form_slug": "mega",
+   "dex_no": 460,
+   "sprite_id": 10060
+  },
+  {
+   "slug": "weavile",
+   "name": "Weavile",
+   "base_slug": "weavile",
+   "form_slug": null,
+   "dex_no": 461,
+   "sprite_id": 461
+  },
+  {
+   "slug": "magnezone",
+   "name": "Magnezone",
+   "base_slug": "magnezone",
+   "form_slug": null,
+   "dex_no": 462,
+   "sprite_id": 462
+  },
+  {
+   "slug": "lickilicky",
+   "name": "Lickilicky",
+   "base_slug": "lickilicky",
+   "form_slug": null,
+   "dex_no": 463,
+   "sprite_id": 463
+  },
+  {
+   "slug": "rhyperior",
+   "name": "Rhyperior",
+   "base_slug": "rhyperior",
+   "form_slug": null,
+   "dex_no": 464,
+   "sprite_id": 464
+  },
+  {
+   "slug": "tangrowth",
+   "name": "Tangrowth",
+   "base_slug": "tangrowth",
+   "form_slug": null,
+   "dex_no": 465,
+   "sprite_id": 465
+  },
+  {
+   "slug": "electivire",
+   "name": "Electivire",
+   "base_slug": "electivire",
+   "form_slug": null,
+   "dex_no": 466,
+   "sprite_id": 466
+  },
+  {
+   "slug": "magmortar",
+   "name": "Magmortar",
+   "base_slug": "magmortar",
+   "form_slug": null,
+   "dex_no": 467,
+   "sprite_id": 467
+  },
+  {
+   "slug": "togekiss",
+   "name": "Togekiss",
+   "base_slug": "togekiss",
+   "form_slug": null,
+   "dex_no": 468,
+   "sprite_id": 468
+  },
+  {
+   "slug": "yanmega",
+   "name": "Yanmega",
+   "base_slug": "yanmega",
+   "form_slug": null,
+   "dex_no": 469,
+   "sprite_id": 469
+  },
+  {
+   "slug": "leafeon",
+   "name": "Leafeon",
+   "base_slug": "leafeon",
+   "form_slug": null,
+   "dex_no": 470,
+   "sprite_id": 470
+  },
+  {
+   "slug": "glaceon",
+   "name": "Glaceon",
+   "base_slug": "glaceon",
+   "form_slug": null,
+   "dex_no": 471,
+   "sprite_id": 471
+  },
+  {
+   "slug": "gliscor",
+   "name": "Gliscor",
+   "base_slug": "gliscor",
+   "form_slug": null,
+   "dex_no": 472,
+   "sprite_id": 472
+  },
+  {
+   "slug": "mamoswine",
+   "name": "Mamoswine",
+   "base_slug": "mamoswine",
+   "form_slug": null,
+   "dex_no": 473,
+   "sprite_id": 473
+  },
+  {
+   "slug": "porygon-z",
+   "name": "Porygon-Z",
+   "base_slug": "porygon-z",
+   "form_slug": null,
+   "dex_no": 474,
+   "sprite_id": 474
+  },
+  {
+   "slug": "gallade",
+   "name": "Gallade",
+   "base_slug": "gallade",
+   "form_slug": null,
+   "dex_no": 475,
+   "sprite_id": 475
+  },
+  {
+   "slug": "gallade-mega",
+   "name": "Gallade-Mega",
+   "base_slug": "gallade",
+   "form_slug": "mega",
+   "dex_no": 475,
+   "sprite_id": 10068
+  },
+  {
+   "slug": "probopass",
+   "name": "Probopass",
+   "base_slug": "probopass",
+   "form_slug": null,
+   "dex_no": 476,
+   "sprite_id": 476
+  },
+  {
+   "slug": "dusknoir",
+   "name": "Dusknoir",
+   "base_slug": "dusknoir",
+   "form_slug": null,
+   "dex_no": 477,
+   "sprite_id": 477
+  },
+  {
+   "slug": "froslass",
+   "name": "Froslass",
+   "base_slug": "froslass",
+   "form_slug": null,
+   "dex_no": 478,
+   "sprite_id": 478
+  },
+  {
+   "slug": "froslass-mega",
+   "name": "Froslass-Mega",
+   "base_slug": "froslass",
+   "form_slug": "mega",
+   "dex_no": 478,
+   "sprite_id": 10285
+  },
+  {
+   "slug": "rotom",
+   "name": "Rotom",
+   "base_slug": "rotom",
+   "form_slug": null,
+   "dex_no": 479,
+   "sprite_id": 479
+  },
+  {
+   "slug": "rotom-heat",
+   "name": "Rotom-Heat",
+   "base_slug": "rotom",
+   "form_slug": "heat",
+   "dex_no": 479,
+   "sprite_id": 10008
+  },
+  {
+   "slug": "rotom-wash",
+   "name": "Rotom-Wash",
+   "base_slug": "rotom",
+   "form_slug": "wash",
+   "dex_no": 479,
+   "sprite_id": 10009
+  },
+  {
+   "slug": "rotom-frost",
+   "name": "Rotom-Frost",
+   "base_slug": "rotom",
+   "form_slug": "frost",
+   "dex_no": 479,
+   "sprite_id": 10010
+  },
+  {
+   "slug": "rotom-fan",
+   "name": "Rotom-Fan",
+   "base_slug": "rotom",
+   "form_slug": "fan",
+   "dex_no": 479,
+   "sprite_id": 10011
+  },
+  {
+   "slug": "rotom-mow",
+   "name": "Rotom-Mow",
+   "base_slug": "rotom",
+   "form_slug": "mow",
+   "dex_no": 479,
+   "sprite_id": 10012
+  },
+  {
+   "slug": "uxie",
+   "name": "Uxie",
+   "base_slug": "uxie",
+   "form_slug": null,
+   "dex_no": 480,
+   "sprite_id": 480
+  },
+  {
+   "slug": "mesprit",
+   "name": "Mesprit",
+   "base_slug": "mesprit",
+   "form_slug": null,
+   "dex_no": 481,
+   "sprite_id": 481
+  },
+  {
+   "slug": "azelf",
+   "name": "Azelf",
+   "base_slug": "azelf",
+   "form_slug": null,
+   "dex_no": 482,
+   "sprite_id": 482
+  },
+  {
+   "slug": "dialga",
+   "name": "Dialga",
+   "base_slug": "dialga",
+   "form_slug": null,
+   "dex_no": 483,
+   "sprite_id": 483
+  },
+  {
+   "slug": "dialga-origin",
+   "name": "Dialga-Origin",
+   "base_slug": "dialga",
+   "form_slug": "origin",
+   "dex_no": 483,
+   "sprite_id": 10245
+  },
+  {
+   "slug": "palkia",
+   "name": "Palkia",
+   "base_slug": "palkia",
+   "form_slug": null,
+   "dex_no": 484,
+   "sprite_id": 484
+  },
+  {
+   "slug": "palkia-origin",
+   "name": "Palkia-Origin",
+   "base_slug": "palkia",
+   "form_slug": "origin",
+   "dex_no": 484,
+   "sprite_id": 10246
+  },
+  {
+   "slug": "heatran",
+   "name": "Heatran",
+   "base_slug": "heatran",
+   "form_slug": null,
+   "dex_no": 485,
+   "sprite_id": 485
+  },
+  {
+   "slug": "heatran-mega",
+   "name": "Heatran-Mega",
+   "base_slug": "heatran",
+   "form_slug": "mega",
+   "dex_no": 485,
+   "sprite_id": 10311
+  },
+  {
+   "slug": "regigigas",
+   "name": "Regigigas",
+   "base_slug": "regigigas",
+   "form_slug": null,
+   "dex_no": 486,
+   "sprite_id": 486
+  },
+  {
+   "slug": "giratina",
+   "name": "Giratina",
+   "base_slug": "giratina",
+   "form_slug": null,
+   "dex_no": 487,
+   "sprite_id": 487
+  },
+  {
+   "slug": "giratina-altered",
+   "name": "Giratina-Altered",
+   "base_slug": "giratina",
+   "form_slug": "altered",
+   "dex_no": 487,
+   "sprite_id": 487
+  },
+  {
+   "slug": "giratina-origin",
+   "name": "Giratina-Origin",
+   "base_slug": "giratina",
+   "form_slug": "origin",
+   "dex_no": 487,
+   "sprite_id": 10007
+  },
+  {
+   "slug": "cresselia",
+   "name": "Cresselia",
+   "base_slug": "cresselia",
+   "form_slug": null,
+   "dex_no": 488,
+   "sprite_id": 488
+  },
+  {
+   "slug": "phione",
+   "name": "Phione",
+   "base_slug": "phione",
+   "form_slug": null,
+   "dex_no": 489,
+   "sprite_id": 489
+  },
+  {
+   "slug": "manaphy",
+   "name": "Manaphy",
+   "base_slug": "manaphy",
+   "form_slug": null,
+   "dex_no": 490,
+   "sprite_id": 490
+  },
+  {
+   "slug": "darkrai",
+   "name": "Darkrai",
+   "base_slug": "darkrai",
+   "form_slug": null,
+   "dex_no": 491,
+   "sprite_id": 491
+  },
+  {
+   "slug": "darkrai-mega",
+   "name": "Darkrai-Mega",
+   "base_slug": "darkrai",
+   "form_slug": "mega",
+   "dex_no": 491,
+   "sprite_id": 10312
+  },
+  {
+   "slug": "shaymin",
+   "name": "Shaymin",
+   "base_slug": "shaymin",
+   "form_slug": null,
+   "dex_no": 492,
+   "sprite_id": 492
+  },
+  {
+   "slug": "shaymin-land",
+   "name": "Shaymin-Land",
+   "base_slug": "shaymin",
+   "form_slug": "land",
+   "dex_no": 492,
+   "sprite_id": 492
+  },
+  {
+   "slug": "shaymin-sky",
+   "name": "Shaymin-Sky",
+   "base_slug": "shaymin",
+   "form_slug": "sky",
+   "dex_no": 492,
+   "sprite_id": 10006
+  },
+  {
+   "slug": "arceus",
+   "name": "Arceus",
+   "base_slug": "arceus",
+   "form_slug": null,
+   "dex_no": 493,
+   "sprite_id": 493
+  },
+  {
+   "slug": "victini",
+   "name": "Victini",
+   "base_slug": "victini",
+   "form_slug": null,
+   "dex_no": 494,
+   "sprite_id": 494
+  },
+  {
+   "slug": "snivy",
+   "name": "Snivy",
+   "base_slug": "snivy",
+   "form_slug": null,
+   "dex_no": 495,
+   "sprite_id": 495
+  },
+  {
+   "slug": "servine",
+   "name": "Servine",
+   "base_slug": "servine",
+   "form_slug": null,
+   "dex_no": 496,
+   "sprite_id": 496
+  },
+  {
+   "slug": "serperior",
+   "name": "Serperior",
+   "base_slug": "serperior",
+   "form_slug": null,
+   "dex_no": 497,
+   "sprite_id": 497
+  },
+  {
+   "slug": "tepig",
+   "name": "Tepig",
+   "base_slug": "tepig",
+   "form_slug": null,
+   "dex_no": 498,
+   "sprite_id": 498
+  },
+  {
+   "slug": "pignite",
+   "name": "Pignite",
+   "base_slug": "pignite",
+   "form_slug": null,
+   "dex_no": 499,
+   "sprite_id": 499
+  },
+  {
+   "slug": "emboar",
+   "name": "Emboar",
+   "base_slug": "emboar",
+   "form_slug": null,
+   "dex_no": 500,
+   "sprite_id": 500
+  },
+  {
+   "slug": "emboar-mega",
+   "name": "Emboar-Mega",
+   "base_slug": "emboar",
+   "form_slug": "mega",
+   "dex_no": 500,
+   "sprite_id": 10286
+  },
+  {
+   "slug": "oshawott",
+   "name": "Oshawott",
+   "base_slug": "oshawott",
+   "form_slug": null,
+   "dex_no": 501,
+   "sprite_id": 501
+  },
+  {
+   "slug": "dewott",
+   "name": "Dewott",
+   "base_slug": "dewott",
+   "form_slug": null,
+   "dex_no": 502,
+   "sprite_id": 502
+  },
+  {
+   "slug": "samurott",
+   "name": "Samurott",
+   "base_slug": "samurott",
+   "form_slug": null,
+   "dex_no": 503,
+   "sprite_id": 503
+  },
+  {
+   "slug": "samurott-hisui",
+   "name": "Samurott-Hisui",
+   "base_slug": "samurott",
+   "form_slug": "hisui",
+   "dex_no": 503,
+   "sprite_id": 10236
+  },
+  {
+   "slug": "patrat",
+   "name": "Patrat",
+   "base_slug": "patrat",
+   "form_slug": null,
+   "dex_no": 504,
+   "sprite_id": 504
+  },
+  {
+   "slug": "watchog",
+   "name": "Watchog",
+   "base_slug": "watchog",
+   "form_slug": null,
+   "dex_no": 505,
+   "sprite_id": 505
+  },
+  {
+   "slug": "lillipup",
+   "name": "Lillipup",
+   "base_slug": "lillipup",
+   "form_slug": null,
+   "dex_no": 506,
+   "sprite_id": 506
+  },
+  {
+   "slug": "herdier",
+   "name": "Herdier",
+   "base_slug": "herdier",
+   "form_slug": null,
+   "dex_no": 507,
+   "sprite_id": 507
+  },
+  {
+   "slug": "stoutland",
+   "name": "Stoutland",
+   "base_slug": "stoutland",
+   "form_slug": null,
+   "dex_no": 508,
+   "sprite_id": 508
+  },
+  {
+   "slug": "purrloin",
+   "name": "Purrloin",
+   "base_slug": "purrloin",
+   "form_slug": null,
+   "dex_no": 509,
+   "sprite_id": 509
+  },
+  {
+   "slug": "liepard",
+   "name": "Liepard",
+   "base_slug": "liepard",
+   "form_slug": null,
+   "dex_no": 510,
+   "sprite_id": 510
+  },
+  {
+   "slug": "pansage",
+   "name": "Pansage",
+   "base_slug": "pansage",
+   "form_slug": null,
+   "dex_no": 511,
+   "sprite_id": 511
+  },
+  {
+   "slug": "simisage",
+   "name": "Simisage",
+   "base_slug": "simisage",
+   "form_slug": null,
+   "dex_no": 512,
+   "sprite_id": 512
+  },
+  {
+   "slug": "pansear",
+   "name": "Pansear",
+   "base_slug": "pansear",
+   "form_slug": null,
+   "dex_no": 513,
+   "sprite_id": 513
+  },
+  {
+   "slug": "simisear",
+   "name": "Simisear",
+   "base_slug": "simisear",
+   "form_slug": null,
+   "dex_no": 514,
+   "sprite_id": 514
+  },
+  {
+   "slug": "panpour",
+   "name": "Panpour",
+   "base_slug": "panpour",
+   "form_slug": null,
+   "dex_no": 515,
+   "sprite_id": 515
+  },
+  {
+   "slug": "simipour",
+   "name": "Simipour",
+   "base_slug": "simipour",
+   "form_slug": null,
+   "dex_no": 516,
+   "sprite_id": 516
+  },
+  {
+   "slug": "munna",
+   "name": "Munna",
+   "base_slug": "munna",
+   "form_slug": null,
+   "dex_no": 517,
+   "sprite_id": 517
+  },
+  {
+   "slug": "musharna",
+   "name": "Musharna",
+   "base_slug": "musharna",
+   "form_slug": null,
+   "dex_no": 518,
+   "sprite_id": 518
+  },
+  {
+   "slug": "pidove",
+   "name": "Pidove",
+   "base_slug": "pidove",
+   "form_slug": null,
+   "dex_no": 519,
+   "sprite_id": 519
+  },
+  {
+   "slug": "tranquill",
+   "name": "Tranquill",
+   "base_slug": "tranquill",
+   "form_slug": null,
+   "dex_no": 520,
+   "sprite_id": 520
+  },
+  {
+   "slug": "unfezant",
+   "name": "Unfezant",
+   "base_slug": "unfezant",
+   "form_slug": null,
+   "dex_no": 521,
+   "sprite_id": 521
+  },
+  {
+   "slug": "blitzle",
+   "name": "Blitzle",
+   "base_slug": "blitzle",
+   "form_slug": null,
+   "dex_no": 522,
+   "sprite_id": 522
+  },
+  {
+   "slug": "zebstrika",
+   "name": "Zebstrika",
+   "base_slug": "zebstrika",
+   "form_slug": null,
+   "dex_no": 523,
+   "sprite_id": 523
+  },
+  {
+   "slug": "roggenrola",
+   "name": "Roggenrola",
+   "base_slug": "roggenrola",
+   "form_slug": null,
+   "dex_no": 524,
+   "sprite_id": 524
+  },
+  {
+   "slug": "boldore",
+   "name": "Boldore",
+   "base_slug": "boldore",
+   "form_slug": null,
+   "dex_no": 525,
+   "sprite_id": 525
+  },
+  {
+   "slug": "gigalith",
+   "name": "Gigalith",
+   "base_slug": "gigalith",
+   "form_slug": null,
+   "dex_no": 526,
+   "sprite_id": 526
+  },
+  {
+   "slug": "woobat",
+   "name": "Woobat",
+   "base_slug": "woobat",
+   "form_slug": null,
+   "dex_no": 527,
+   "sprite_id": 527
+  },
+  {
+   "slug": "swoobat",
+   "name": "Swoobat",
+   "base_slug": "swoobat",
+   "form_slug": null,
+   "dex_no": 528,
+   "sprite_id": 528
+  },
+  {
+   "slug": "drilbur",
+   "name": "Drilbur",
+   "base_slug": "drilbur",
+   "form_slug": null,
+   "dex_no": 529,
+   "sprite_id": 529
+  },
+  {
+   "slug": "excadrill",
+   "name": "Excadrill",
+   "base_slug": "excadrill",
+   "form_slug": null,
+   "dex_no": 530,
+   "sprite_id": 530
+  },
+  {
+   "slug": "excadrill-mega",
+   "name": "Excadrill-Mega",
+   "base_slug": "excadrill",
+   "form_slug": "mega",
+   "dex_no": 530,
+   "sprite_id": 10287
+  },
+  {
+   "slug": "audino",
+   "name": "Audino",
+   "base_slug": "audino",
+   "form_slug": null,
+   "dex_no": 531,
+   "sprite_id": 531
+  },
+  {
+   "slug": "audino-mega",
+   "name": "Audino-Mega",
+   "base_slug": "audino",
+   "form_slug": "mega",
+   "dex_no": 531,
+   "sprite_id": 10069
+  },
+  {
+   "slug": "timburr",
+   "name": "Timburr",
+   "base_slug": "timburr",
+   "form_slug": null,
+   "dex_no": 532,
+   "sprite_id": 532
+  },
+  {
+   "slug": "gurdurr",
+   "name": "Gurdurr",
+   "base_slug": "gurdurr",
+   "form_slug": null,
+   "dex_no": 533,
+   "sprite_id": 533
+  },
+  {
+   "slug": "conkeldurr",
+   "name": "Conkeldurr",
+   "base_slug": "conkeldurr",
+   "form_slug": null,
+   "dex_no": 534,
+   "sprite_id": 534
+  },
+  {
+   "slug": "tympole",
+   "name": "Tympole",
+   "base_slug": "tympole",
+   "form_slug": null,
+   "dex_no": 535,
+   "sprite_id": 535
+  },
+  {
+   "slug": "palpitoad",
+   "name": "Palpitoad",
+   "base_slug": "palpitoad",
+   "form_slug": null,
+   "dex_no": 536,
+   "sprite_id": 536
+  },
+  {
+   "slug": "seismitoad",
+   "name": "Seismitoad",
+   "base_slug": "seismitoad",
+   "form_slug": null,
+   "dex_no": 537,
+   "sprite_id": 537
+  },
+  {
+   "slug": "throh",
+   "name": "Throh",
+   "base_slug": "throh",
+   "form_slug": null,
+   "dex_no": 538,
+   "sprite_id": 538
+  },
+  {
+   "slug": "sawk",
+   "name": "Sawk",
+   "base_slug": "sawk",
+   "form_slug": null,
+   "dex_no": 539,
+   "sprite_id": 539
+  },
+  {
+   "slug": "sewaddle",
+   "name": "Sewaddle",
+   "base_slug": "sewaddle",
+   "form_slug": null,
+   "dex_no": 540,
+   "sprite_id": 540
+  },
+  {
+   "slug": "swadloon",
+   "name": "Swadloon",
+   "base_slug": "swadloon",
+   "form_slug": null,
+   "dex_no": 541,
+   "sprite_id": 541
+  },
+  {
+   "slug": "leavanny",
+   "name": "Leavanny",
+   "base_slug": "leavanny",
+   "form_slug": null,
+   "dex_no": 542,
+   "sprite_id": 542
+  },
+  {
+   "slug": "venipede",
+   "name": "Venipede",
+   "base_slug": "venipede",
+   "form_slug": null,
+   "dex_no": 543,
+   "sprite_id": 543
+  },
+  {
+   "slug": "whirlipede",
+   "name": "Whirlipede",
+   "base_slug": "whirlipede",
+   "form_slug": null,
+   "dex_no": 544,
+   "sprite_id": 544
+  },
+  {
+   "slug": "scolipede",
+   "name": "Scolipede",
+   "base_slug": "scolipede",
+   "form_slug": null,
+   "dex_no": 545,
+   "sprite_id": 545
+  },
+  {
+   "slug": "scolipede-mega",
+   "name": "Scolipede-Mega",
+   "base_slug": "scolipede",
+   "form_slug": "mega",
+   "dex_no": 545,
+   "sprite_id": 10288
+  },
+  {
+   "slug": "cottonee",
+   "name": "Cottonee",
+   "base_slug": "cottonee",
+   "form_slug": null,
+   "dex_no": 546,
+   "sprite_id": 546
+  },
+  {
+   "slug": "whimsicott",
+   "name": "Whimsicott",
+   "base_slug": "whimsicott",
+   "form_slug": null,
+   "dex_no": 547,
+   "sprite_id": 547
+  },
+  {
+   "slug": "petilil",
+   "name": "Petilil",
+   "base_slug": "petilil",
+   "form_slug": null,
+   "dex_no": 548,
+   "sprite_id": 548
+  },
+  {
+   "slug": "lilligant",
+   "name": "Lilligant",
+   "base_slug": "lilligant",
+   "form_slug": null,
+   "dex_no": 549,
+   "sprite_id": 549
+  },
+  {
+   "slug": "lilligant-hisui",
+   "name": "Lilligant-Hisui",
+   "base_slug": "lilligant",
+   "form_slug": "hisui",
+   "dex_no": 549,
+   "sprite_id": 10237
+  },
+  {
+   "slug": "basculin",
+   "name": "Basculin",
+   "base_slug": "basculin",
+   "form_slug": null,
+   "dex_no": 550,
+   "sprite_id": 550
+  },
+  {
+   "slug": "basculin-red-striped",
+   "name": "Basculin-Red-Striped",
+   "base_slug": "basculin",
+   "form_slug": "red-striped",
+   "dex_no": 550,
+   "sprite_id": 550
+  },
+  {
+   "slug": "basculin-blue-striped",
+   "name": "Basculin-Blue-Striped",
+   "base_slug": "basculin",
+   "form_slug": "blue-striped",
+   "dex_no": 550,
+   "sprite_id": 10016
+  },
+  {
+   "slug": "basculin-white-striped",
+   "name": "Basculin-White-Striped",
+   "base_slug": "basculin",
+   "form_slug": "white-striped",
+   "dex_no": 550,
+   "sprite_id": 10247
+  },
+  {
+   "slug": "sandile",
+   "name": "Sandile",
+   "base_slug": "sandile",
+   "form_slug": null,
+   "dex_no": 551,
+   "sprite_id": 551
+  },
+  {
+   "slug": "krokorok",
+   "name": "Krokorok",
+   "base_slug": "krokorok",
+   "form_slug": null,
+   "dex_no": 552,
+   "sprite_id": 552
+  },
+  {
+   "slug": "krookodile",
+   "name": "Krookodile",
+   "base_slug": "krookodile",
+   "form_slug": null,
+   "dex_no": 553,
+   "sprite_id": 553
+  },
+  {
+   "slug": "darumaka",
+   "name": "Darumaka",
+   "base_slug": "darumaka",
+   "form_slug": null,
+   "dex_no": 554,
+   "sprite_id": 554
+  },
+  {
+   "slug": "darumaka-galar",
+   "name": "Darumaka-Galar",
+   "base_slug": "darumaka",
+   "form_slug": "galar",
+   "dex_no": 554,
+   "sprite_id": 10176
+  },
+  {
+   "slug": "darmanitan",
+   "name": "Darmanitan",
+   "base_slug": "darmanitan",
+   "form_slug": null,
+   "dex_no": 555,
+   "sprite_id": 555
+  },
+  {
+   "slug": "darmanitan-standard",
+   "name": "Darmanitan-Standard",
+   "base_slug": "darmanitan",
+   "form_slug": "standard",
+   "dex_no": 555,
+   "sprite_id": 555
+  },
+  {
+   "slug": "darmanitan-galar-standard",
+   "name": "Darmanitan-Galar-Standard",
+   "base_slug": "darmanitan",
+   "form_slug": "galar-standard",
+   "dex_no": 555,
+   "sprite_id": 10177
+  },
+  {
+   "slug": "maractus",
+   "name": "Maractus",
+   "base_slug": "maractus",
+   "form_slug": null,
+   "dex_no": 556,
+   "sprite_id": 556
+  },
+  {
+   "slug": "dwebble",
+   "name": "Dwebble",
+   "base_slug": "dwebble",
+   "form_slug": null,
+   "dex_no": 557,
+   "sprite_id": 557
+  },
+  {
+   "slug": "crustle",
+   "name": "Crustle",
+   "base_slug": "crustle",
+   "form_slug": null,
+   "dex_no": 558,
+   "sprite_id": 558
+  },
+  {
+   "slug": "scraggy",
+   "name": "Scraggy",
+   "base_slug": "scraggy",
+   "form_slug": null,
+   "dex_no": 559,
+   "sprite_id": 559
+  },
+  {
+   "slug": "scrafty",
+   "name": "Scrafty",
+   "base_slug": "scrafty",
+   "form_slug": null,
+   "dex_no": 560,
+   "sprite_id": 560
+  },
+  {
+   "slug": "scrafty-mega",
+   "name": "Scrafty-Mega",
+   "base_slug": "scrafty",
+   "form_slug": "mega",
+   "dex_no": 560,
+   "sprite_id": 10289
+  },
+  {
+   "slug": "sigilyph",
+   "name": "Sigilyph",
+   "base_slug": "sigilyph",
+   "form_slug": null,
+   "dex_no": 561,
+   "sprite_id": 561
+  },
+  {
+   "slug": "yamask",
+   "name": "Yamask",
+   "base_slug": "yamask",
+   "form_slug": null,
+   "dex_no": 562,
+   "sprite_id": 562
+  },
+  {
+   "slug": "yamask-galar",
+   "name": "Yamask-Galar",
+   "base_slug": "yamask",
+   "form_slug": "galar",
+   "dex_no": 562,
+   "sprite_id": 10179
+  },
+  {
+   "slug": "cofagrigus",
+   "name": "Cofagrigus",
+   "base_slug": "cofagrigus",
+   "form_slug": null,
+   "dex_no": 563,
+   "sprite_id": 563
+  },
+  {
+   "slug": "tirtouga",
+   "name": "Tirtouga",
+   "base_slug": "tirtouga",
+   "form_slug": null,
+   "dex_no": 564,
+   "sprite_id": 564
+  },
+  {
+   "slug": "carracosta",
+   "name": "Carracosta",
+   "base_slug": "carracosta",
+   "form_slug": null,
+   "dex_no": 565,
+   "sprite_id": 565
+  },
+  {
+   "slug": "archen",
+   "name": "Archen",
+   "base_slug": "archen",
+   "form_slug": null,
+   "dex_no": 566,
+   "sprite_id": 566
+  },
+  {
+   "slug": "archeops",
+   "name": "Archeops",
+   "base_slug": "archeops",
+   "form_slug": null,
+   "dex_no": 567,
+   "sprite_id": 567
+  },
+  {
+   "slug": "trubbish",
+   "name": "Trubbish",
+   "base_slug": "trubbish",
+   "form_slug": null,
+   "dex_no": 568,
+   "sprite_id": 568
+  },
+  {
+   "slug": "garbodor",
+   "name": "Garbodor",
+   "base_slug": "garbodor",
+   "form_slug": null,
+   "dex_no": 569,
+   "sprite_id": 569
+  },
+  {
+   "slug": "zorua",
+   "name": "Zorua",
+   "base_slug": "zorua",
+   "form_slug": null,
+   "dex_no": 570,
+   "sprite_id": 570
+  },
+  {
+   "slug": "zorua-hisui",
+   "name": "Zorua-Hisui",
+   "base_slug": "zorua",
+   "form_slug": "hisui",
+   "dex_no": 570,
+   "sprite_id": 10238
+  },
+  {
+   "slug": "zoroark",
+   "name": "Zoroark",
+   "base_slug": "zoroark",
+   "form_slug": null,
+   "dex_no": 571,
+   "sprite_id": 571
+  },
+  {
+   "slug": "zoroark-hisui",
+   "name": "Zoroark-Hisui",
+   "base_slug": "zoroark",
+   "form_slug": "hisui",
+   "dex_no": 571,
+   "sprite_id": 10239
+  },
+  {
+   "slug": "minccino",
+   "name": "Minccino",
+   "base_slug": "minccino",
+   "form_slug": null,
+   "dex_no": 572,
+   "sprite_id": 572
+  },
+  {
+   "slug": "cinccino",
+   "name": "Cinccino",
+   "base_slug": "cinccino",
+   "form_slug": null,
+   "dex_no": 573,
+   "sprite_id": 573
+  },
+  {
+   "slug": "gothita",
+   "name": "Gothita",
+   "base_slug": "gothita",
+   "form_slug": null,
+   "dex_no": 574,
+   "sprite_id": 574
+  },
+  {
+   "slug": "gothorita",
+   "name": "Gothorita",
+   "base_slug": "gothorita",
+   "form_slug": null,
+   "dex_no": 575,
+   "sprite_id": 575
+  },
+  {
+   "slug": "gothitelle",
+   "name": "Gothitelle",
+   "base_slug": "gothitelle",
+   "form_slug": null,
+   "dex_no": 576,
+   "sprite_id": 576
+  },
+  {
+   "slug": "solosis",
+   "name": "Solosis",
+   "base_slug": "solosis",
+   "form_slug": null,
+   "dex_no": 577,
+   "sprite_id": 577
+  },
+  {
+   "slug": "duosion",
+   "name": "Duosion",
+   "base_slug": "duosion",
+   "form_slug": null,
+   "dex_no": 578,
+   "sprite_id": 578
+  },
+  {
+   "slug": "reuniclus",
+   "name": "Reuniclus",
+   "base_slug": "reuniclus",
+   "form_slug": null,
+   "dex_no": 579,
+   "sprite_id": 579
+  },
+  {
+   "slug": "ducklett",
+   "name": "Ducklett",
+   "base_slug": "ducklett",
+   "form_slug": null,
+   "dex_no": 580,
+   "sprite_id": 580
+  },
+  {
+   "slug": "swanna",
+   "name": "Swanna",
+   "base_slug": "swanna",
+   "form_slug": null,
+   "dex_no": 581,
+   "sprite_id": 581
+  },
+  {
+   "slug": "vanillite",
+   "name": "Vanillite",
+   "base_slug": "vanillite",
+   "form_slug": null,
+   "dex_no": 582,
+   "sprite_id": 582
+  },
+  {
+   "slug": "vanillish",
+   "name": "Vanillish",
+   "base_slug": "vanillish",
+   "form_slug": null,
+   "dex_no": 583,
+   "sprite_id": 583
+  },
+  {
+   "slug": "vanilluxe",
+   "name": "Vanilluxe",
+   "base_slug": "vanilluxe",
+   "form_slug": null,
+   "dex_no": 584,
+   "sprite_id": 584
+  },
+  {
+   "slug": "deerling",
+   "name": "Deerling",
+   "base_slug": "deerling",
+   "form_slug": null,
+   "dex_no": 585,
+   "sprite_id": 585
+  },
+  {
+   "slug": "sawsbuck",
+   "name": "Sawsbuck",
+   "base_slug": "sawsbuck",
+   "form_slug": null,
+   "dex_no": 586,
+   "sprite_id": 586
+  },
+  {
+   "slug": "emolga",
+   "name": "Emolga",
+   "base_slug": "emolga",
+   "form_slug": null,
+   "dex_no": 587,
+   "sprite_id": 587
+  },
+  {
+   "slug": "karrablast",
+   "name": "Karrablast",
+   "base_slug": "karrablast",
+   "form_slug": null,
+   "dex_no": 588,
+   "sprite_id": 588
+  },
+  {
+   "slug": "escavalier",
+   "name": "Escavalier",
+   "base_slug": "escavalier",
+   "form_slug": null,
+   "dex_no": 589,
+   "sprite_id": 589
+  },
+  {
+   "slug": "foongus",
+   "name": "Foongus",
+   "base_slug": "foongus",
+   "form_slug": null,
+   "dex_no": 590,
+   "sprite_id": 590
+  },
+  {
+   "slug": "amoonguss",
+   "name": "Amoonguss",
+   "base_slug": "amoonguss",
+   "form_slug": null,
+   "dex_no": 591,
+   "sprite_id": 591
+  },
+  {
+   "slug": "frillish",
+   "name": "Frillish",
+   "base_slug": "frillish",
+   "form_slug": null,
+   "dex_no": 592,
+   "sprite_id": 592
+  },
+  {
+   "slug": "frillish-male",
+   "name": "Frillish-Male",
+   "base_slug": "frillish",
+   "form_slug": "male",
+   "dex_no": 592,
+   "sprite_id": 592
+  },
+  {
+   "slug": "jellicent",
+   "name": "Jellicent",
+   "base_slug": "jellicent",
+   "form_slug": null,
+   "dex_no": 593,
+   "sprite_id": 593
+  },
+  {
+   "slug": "jellicent-male",
+   "name": "Jellicent-Male",
+   "base_slug": "jellicent",
+   "form_slug": "male",
+   "dex_no": 593,
+   "sprite_id": 593
+  },
+  {
+   "slug": "alomomola",
+   "name": "Alomomola",
+   "base_slug": "alomomola",
+   "form_slug": null,
+   "dex_no": 594,
+   "sprite_id": 594
+  },
+  {
+   "slug": "joltik",
+   "name": "Joltik",
+   "base_slug": "joltik",
+   "form_slug": null,
+   "dex_no": 595,
+   "sprite_id": 595
+  },
+  {
+   "slug": "galvantula",
+   "name": "Galvantula",
+   "base_slug": "galvantula",
+   "form_slug": null,
+   "dex_no": 596,
+   "sprite_id": 596
+  },
+  {
+   "slug": "ferroseed",
+   "name": "Ferroseed",
+   "base_slug": "ferroseed",
+   "form_slug": null,
+   "dex_no": 597,
+   "sprite_id": 597
+  },
+  {
+   "slug": "ferrothorn",
+   "name": "Ferrothorn",
+   "base_slug": "ferrothorn",
+   "form_slug": null,
+   "dex_no": 598,
+   "sprite_id": 598
+  },
+  {
+   "slug": "klink",
+   "name": "Klink",
+   "base_slug": "klink",
+   "form_slug": null,
+   "dex_no": 599,
+   "sprite_id": 599
+  },
+  {
+   "slug": "klang",
+   "name": "Klang",
+   "base_slug": "klang",
+   "form_slug": null,
+   "dex_no": 600,
+   "sprite_id": 600
+  },
+  {
+   "slug": "klinklang",
+   "name": "Klinklang",
+   "base_slug": "klinklang",
+   "form_slug": null,
+   "dex_no": 601,
+   "sprite_id": 601
+  },
+  {
+   "slug": "tynamo",
+   "name": "Tynamo",
+   "base_slug": "tynamo",
+   "form_slug": null,
+   "dex_no": 602,
+   "sprite_id": 602
+  },
+  {
+   "slug": "eelektrik",
+   "name": "Eelektrik",
+   "base_slug": "eelektrik",
+   "form_slug": null,
+   "dex_no": 603,
+   "sprite_id": 603
+  },
+  {
+   "slug": "eelektross",
+   "name": "Eelektross",
+   "base_slug": "eelektross",
+   "form_slug": null,
+   "dex_no": 604,
+   "sprite_id": 604
+  },
+  {
+   "slug": "eelektross-mega",
+   "name": "Eelektross-Mega",
+   "base_slug": "eelektross",
+   "form_slug": "mega",
+   "dex_no": 604,
+   "sprite_id": 10290
+  },
+  {
+   "slug": "elgyem",
+   "name": "Elgyem",
+   "base_slug": "elgyem",
+   "form_slug": null,
+   "dex_no": 605,
+   "sprite_id": 605
+  },
+  {
+   "slug": "beheeyem",
+   "name": "Beheeyem",
+   "base_slug": "beheeyem",
+   "form_slug": null,
+   "dex_no": 606,
+   "sprite_id": 606
+  },
+  {
+   "slug": "litwick",
+   "name": "Litwick",
+   "base_slug": "litwick",
+   "form_slug": null,
+   "dex_no": 607,
+   "sprite_id": 607
+  },
+  {
+   "slug": "lampent",
+   "name": "Lampent",
+   "base_slug": "lampent",
+   "form_slug": null,
+   "dex_no": 608,
+   "sprite_id": 608
+  },
+  {
+   "slug": "chandelure",
+   "name": "Chandelure",
+   "base_slug": "chandelure",
+   "form_slug": null,
+   "dex_no": 609,
+   "sprite_id": 609
+  },
+  {
+   "slug": "chandelure-mega",
+   "name": "Chandelure-Mega",
+   "base_slug": "chandelure",
+   "form_slug": "mega",
+   "dex_no": 609,
+   "sprite_id": 10291
+  },
+  {
+   "slug": "axew",
+   "name": "Axew",
+   "base_slug": "axew",
+   "form_slug": null,
+   "dex_no": 610,
+   "sprite_id": 610
+  },
+  {
+   "slug": "fraxure",
+   "name": "Fraxure",
+   "base_slug": "fraxure",
+   "form_slug": null,
+   "dex_no": 611,
+   "sprite_id": 611
+  },
+  {
+   "slug": "haxorus",
+   "name": "Haxorus",
+   "base_slug": "haxorus",
+   "form_slug": null,
+   "dex_no": 612,
+   "sprite_id": 612
+  },
+  {
+   "slug": "cubchoo",
+   "name": "Cubchoo",
+   "base_slug": "cubchoo",
+   "form_slug": null,
+   "dex_no": 613,
+   "sprite_id": 613
+  },
+  {
+   "slug": "beartic",
+   "name": "Beartic",
+   "base_slug": "beartic",
+   "form_slug": null,
+   "dex_no": 614,
+   "sprite_id": 614
+  },
+  {
+   "slug": "cryogonal",
+   "name": "Cryogonal",
+   "base_slug": "cryogonal",
+   "form_slug": null,
+   "dex_no": 615,
+   "sprite_id": 615
+  },
+  {
+   "slug": "shelmet",
+   "name": "Shelmet",
+   "base_slug": "shelmet",
+   "form_slug": null,
+   "dex_no": 616,
+   "sprite_id": 616
+  },
+  {
+   "slug": "accelgor",
+   "name": "Accelgor",
+   "base_slug": "accelgor",
+   "form_slug": null,
+   "dex_no": 617,
+   "sprite_id": 617
+  },
+  {
+   "slug": "stunfisk",
+   "name": "Stunfisk",
+   "base_slug": "stunfisk",
+   "form_slug": null,
+   "dex_no": 618,
+   "sprite_id": 618
+  },
+  {
+   "slug": "stunfisk-galar",
+   "name": "Stunfisk-Galar",
+   "base_slug": "stunfisk",
+   "form_slug": "galar",
+   "dex_no": 618,
+   "sprite_id": 10180
+  },
+  {
+   "slug": "mienfoo",
+   "name": "Mienfoo",
+   "base_slug": "mienfoo",
+   "form_slug": null,
+   "dex_no": 619,
+   "sprite_id": 619
+  },
+  {
+   "slug": "mienshao",
+   "name": "Mienshao",
+   "base_slug": "mienshao",
+   "form_slug": null,
+   "dex_no": 620,
+   "sprite_id": 620
+  },
+  {
+   "slug": "druddigon",
+   "name": "Druddigon",
+   "base_slug": "druddigon",
+   "form_slug": null,
+   "dex_no": 621,
+   "sprite_id": 621
+  },
+  {
+   "slug": "golett",
+   "name": "Golett",
+   "base_slug": "golett",
+   "form_slug": null,
+   "dex_no": 622,
+   "sprite_id": 622
+  },
+  {
+   "slug": "golurk",
+   "name": "Golurk",
+   "base_slug": "golurk",
+   "form_slug": null,
+   "dex_no": 623,
+   "sprite_id": 623
+  },
+  {
+   "slug": "golurk-mega",
+   "name": "Golurk-Mega",
+   "base_slug": "golurk",
+   "form_slug": "mega",
+   "dex_no": 623,
+   "sprite_id": 10313
+  },
+  {
+   "slug": "pawniard",
+   "name": "Pawniard",
+   "base_slug": "pawniard",
+   "form_slug": null,
+   "dex_no": 624,
+   "sprite_id": 624
+  },
+  {
+   "slug": "bisharp",
+   "name": "Bisharp",
+   "base_slug": "bisharp",
+   "form_slug": null,
+   "dex_no": 625,
+   "sprite_id": 625
+  },
+  {
+   "slug": "bouffalant",
+   "name": "Bouffalant",
+   "base_slug": "bouffalant",
+   "form_slug": null,
+   "dex_no": 626,
+   "sprite_id": 626
+  },
+  {
+   "slug": "rufflet",
+   "name": "Rufflet",
+   "base_slug": "rufflet",
+   "form_slug": null,
+   "dex_no": 627,
+   "sprite_id": 627
+  },
+  {
+   "slug": "braviary",
+   "name": "Braviary",
+   "base_slug": "braviary",
+   "form_slug": null,
+   "dex_no": 628,
+   "sprite_id": 628
+  },
+  {
+   "slug": "braviary-hisui",
+   "name": "Braviary-Hisui",
+   "base_slug": "braviary",
+   "form_slug": "hisui",
+   "dex_no": 628,
+   "sprite_id": 10240
+  },
+  {
+   "slug": "vullaby",
+   "name": "Vullaby",
+   "base_slug": "vullaby",
+   "form_slug": null,
+   "dex_no": 629,
+   "sprite_id": 629
+  },
+  {
+   "slug": "mandibuzz",
+   "name": "Mandibuzz",
+   "base_slug": "mandibuzz",
+   "form_slug": null,
+   "dex_no": 630,
+   "sprite_id": 630
+  },
+  {
+   "slug": "heatmor",
+   "name": "Heatmor",
+   "base_slug": "heatmor",
+   "form_slug": null,
+   "dex_no": 631,
+   "sprite_id": 631
+  },
+  {
+   "slug": "durant",
+   "name": "Durant",
+   "base_slug": "durant",
+   "form_slug": null,
+   "dex_no": 632,
+   "sprite_id": 632
+  },
+  {
+   "slug": "deino",
+   "name": "Deino",
+   "base_slug": "deino",
+   "form_slug": null,
+   "dex_no": 633,
+   "sprite_id": 633
+  },
+  {
+   "slug": "zweilous",
+   "name": "Zweilous",
+   "base_slug": "zweilous",
+   "form_slug": null,
+   "dex_no": 634,
+   "sprite_id": 634
+  },
+  {
+   "slug": "hydreigon",
+   "name": "Hydreigon",
+   "base_slug": "hydreigon",
+   "form_slug": null,
+   "dex_no": 635,
+   "sprite_id": 635
+  },
+  {
+   "slug": "larvesta",
+   "name": "Larvesta",
+   "base_slug": "larvesta",
+   "form_slug": null,
+   "dex_no": 636,
+   "sprite_id": 636
+  },
+  {
+   "slug": "volcarona",
+   "name": "Volcarona",
+   "base_slug": "volcarona",
+   "form_slug": null,
+   "dex_no": 637,
+   "sprite_id": 637
+  },
+  {
+   "slug": "cobalion",
+   "name": "Cobalion",
+   "base_slug": "cobalion",
+   "form_slug": null,
+   "dex_no": 638,
+   "sprite_id": 638
+  },
+  {
+   "slug": "terrakion",
+   "name": "Terrakion",
+   "base_slug": "terrakion",
+   "form_slug": null,
+   "dex_no": 639,
+   "sprite_id": 639
+  },
+  {
+   "slug": "virizion",
+   "name": "Virizion",
+   "base_slug": "virizion",
+   "form_slug": null,
+   "dex_no": 640,
+   "sprite_id": 640
+  },
+  {
+   "slug": "tornadus",
+   "name": "Tornadus",
+   "base_slug": "tornadus",
+   "form_slug": null,
+   "dex_no": 641,
+   "sprite_id": 641
+  },
+  {
+   "slug": "tornadus-incarnate",
+   "name": "Tornadus-Incarnate",
+   "base_slug": "tornadus",
+   "form_slug": "incarnate",
+   "dex_no": 641,
+   "sprite_id": 641
+  },
+  {
+   "slug": "tornadus-therian",
+   "name": "Tornadus-Therian",
+   "base_slug": "tornadus",
+   "form_slug": "therian",
+   "dex_no": 641,
+   "sprite_id": 10019
+  },
+  {
+   "slug": "thundurus",
+   "name": "Thundurus",
+   "base_slug": "thundurus",
+   "form_slug": null,
+   "dex_no": 642,
+   "sprite_id": 642
+  },
+  {
+   "slug": "thundurus-incarnate",
+   "name": "Thundurus-Incarnate",
+   "base_slug": "thundurus",
+   "form_slug": "incarnate",
+   "dex_no": 642,
+   "sprite_id": 642
+  },
+  {
+   "slug": "thundurus-therian",
+   "name": "Thundurus-Therian",
+   "base_slug": "thundurus",
+   "form_slug": "therian",
+   "dex_no": 642,
+   "sprite_id": 10020
+  },
+  {
+   "slug": "reshiram",
+   "name": "Reshiram",
+   "base_slug": "reshiram",
+   "form_slug": null,
+   "dex_no": 643,
+   "sprite_id": 643
+  },
+  {
+   "slug": "zekrom",
+   "name": "Zekrom",
+   "base_slug": "zekrom",
+   "form_slug": null,
+   "dex_no": 644,
+   "sprite_id": 644
+  },
+  {
+   "slug": "landorus",
+   "name": "Landorus",
+   "base_slug": "landorus",
+   "form_slug": null,
+   "dex_no": 645,
+   "sprite_id": 645
+  },
+  {
+   "slug": "landorus-incarnate",
+   "name": "Landorus-Incarnate",
+   "base_slug": "landorus",
+   "form_slug": "incarnate",
+   "dex_no": 645,
+   "sprite_id": 645
+  },
+  {
+   "slug": "landorus-therian",
+   "name": "Landorus-Therian",
+   "base_slug": "landorus",
+   "form_slug": "therian",
+   "dex_no": 645,
+   "sprite_id": 10021
+  },
+  {
+   "slug": "kyurem",
+   "name": "Kyurem",
+   "base_slug": "kyurem",
+   "form_slug": null,
+   "dex_no": 646,
+   "sprite_id": 646
+  },
+  {
+   "slug": "kyurem-black",
+   "name": "Kyurem-Black",
+   "base_slug": "kyurem",
+   "form_slug": "black",
+   "dex_no": 646,
+   "sprite_id": 10022
+  },
+  {
+   "slug": "kyurem-white",
+   "name": "Kyurem-White",
+   "base_slug": "kyurem",
+   "form_slug": "white",
+   "dex_no": 646,
+   "sprite_id": 10023
+  },
+  {
+   "slug": "keldeo",
+   "name": "Keldeo",
+   "base_slug": "keldeo",
+   "form_slug": null,
+   "dex_no": 647,
+   "sprite_id": 647
+  },
+  {
+   "slug": "keldeo-ordinary",
+   "name": "Keldeo-Ordinary",
+   "base_slug": "keldeo",
+   "form_slug": "ordinary",
+   "dex_no": 647,
+   "sprite_id": 647
+  },
+  {
+   "slug": "keldeo-resolute",
+   "name": "Keldeo-Resolute",
+   "base_slug": "keldeo",
+   "form_slug": "resolute",
+   "dex_no": 647,
+   "sprite_id": 10024
+  },
+  {
+   "slug": "meloetta",
+   "name": "Meloetta",
+   "base_slug": "meloetta",
+   "form_slug": null,
+   "dex_no": 648,
+   "sprite_id": 648
+  },
+  {
+   "slug": "meloetta-aria",
+   "name": "Meloetta-Aria",
+   "base_slug": "meloetta",
+   "form_slug": "aria",
+   "dex_no": 648,
+   "sprite_id": 648
+  },
+  {
+   "slug": "meloetta-pirouette",
+   "name": "Meloetta-Pirouette",
+   "base_slug": "meloetta",
+   "form_slug": "pirouette",
+   "dex_no": 648,
+   "sprite_id": 10018
+  },
+  {
+   "slug": "genesect",
+   "name": "Genesect",
+   "base_slug": "genesect",
+   "form_slug": null,
+   "dex_no": 649,
+   "sprite_id": 649
+  },
+  {
+   "slug": "chespin",
+   "name": "Chespin",
+   "base_slug": "chespin",
+   "form_slug": null,
+   "dex_no": 650,
+   "sprite_id": 650
+  },
+  {
+   "slug": "quilladin",
+   "name": "Quilladin",
+   "base_slug": "quilladin",
+   "form_slug": null,
+   "dex_no": 651,
+   "sprite_id": 651
+  },
+  {
+   "slug": "chesnaught",
+   "name": "Chesnaught",
+   "base_slug": "chesnaught",
+   "form_slug": null,
+   "dex_no": 652,
+   "sprite_id": 652
+  },
+  {
+   "slug": "chesnaught-mega",
+   "name": "Chesnaught-Mega",
+   "base_slug": "chesnaught",
+   "form_slug": "mega",
+   "dex_no": 652,
+   "sprite_id": 10292
+  },
+  {
+   "slug": "fennekin",
+   "name": "Fennekin",
+   "base_slug": "fennekin",
+   "form_slug": null,
+   "dex_no": 653,
+   "sprite_id": 653
+  },
+  {
+   "slug": "braixen",
+   "name": "Braixen",
+   "base_slug": "braixen",
+   "form_slug": null,
+   "dex_no": 654,
+   "sprite_id": 654
+  },
+  {
+   "slug": "delphox",
+   "name": "Delphox",
+   "base_slug": "delphox",
+   "form_slug": null,
+   "dex_no": 655,
+   "sprite_id": 655
+  },
+  {
+   "slug": "delphox-mega",
+   "name": "Delphox-Mega",
+   "base_slug": "delphox",
+   "form_slug": "mega",
+   "dex_no": 655,
+   "sprite_id": 10293
+  },
+  {
+   "slug": "froakie",
+   "name": "Froakie",
+   "base_slug": "froakie",
+   "form_slug": null,
+   "dex_no": 656,
+   "sprite_id": 656
+  },
+  {
+   "slug": "frogadier",
+   "name": "Frogadier",
+   "base_slug": "frogadier",
+   "form_slug": null,
+   "dex_no": 657,
+   "sprite_id": 657
+  },
+  {
+   "slug": "greninja",
+   "name": "Greninja",
+   "base_slug": "greninja",
+   "form_slug": null,
+   "dex_no": 658,
+   "sprite_id": 658
+  },
+  {
+   "slug": "greninja-mega",
+   "name": "Greninja-Mega",
+   "base_slug": "greninja",
+   "form_slug": "mega",
+   "dex_no": 658,
+   "sprite_id": 10294
+  },
+  {
+   "slug": "bunnelby",
+   "name": "Bunnelby",
+   "base_slug": "bunnelby",
+   "form_slug": null,
+   "dex_no": 659,
+   "sprite_id": 659
+  },
+  {
+   "slug": "diggersby",
+   "name": "Diggersby",
+   "base_slug": "diggersby",
+   "form_slug": null,
+   "dex_no": 660,
+   "sprite_id": 660
+  },
+  {
+   "slug": "fletchling",
+   "name": "Fletchling",
+   "base_slug": "fletchling",
+   "form_slug": null,
+   "dex_no": 661,
+   "sprite_id": 661
+  },
+  {
+   "slug": "fletchinder",
+   "name": "Fletchinder",
+   "base_slug": "fletchinder",
+   "form_slug": null,
+   "dex_no": 662,
+   "sprite_id": 662
+  },
+  {
+   "slug": "talonflame",
+   "name": "Talonflame",
+   "base_slug": "talonflame",
+   "form_slug": null,
+   "dex_no": 663,
+   "sprite_id": 663
+  },
+  {
+   "slug": "scatterbug",
+   "name": "Scatterbug",
+   "base_slug": "scatterbug",
+   "form_slug": null,
+   "dex_no": 664,
+   "sprite_id": 664
+  },
+  {
+   "slug": "spewpa",
+   "name": "Spewpa",
+   "base_slug": "spewpa",
+   "form_slug": null,
+   "dex_no": 665,
+   "sprite_id": 665
+  },
+  {
+   "slug": "vivillon",
+   "name": "Vivillon",
+   "base_slug": "vivillon",
+   "form_slug": null,
+   "dex_no": 666,
+   "sprite_id": 666
+  },
+  {
+   "slug": "litleo",
+   "name": "Litleo",
+   "base_slug": "litleo",
+   "form_slug": null,
+   "dex_no": 667,
+   "sprite_id": 667
+  },
+  {
+   "slug": "pyroar",
+   "name": "Pyroar",
+   "base_slug": "pyroar",
+   "form_slug": null,
+   "dex_no": 668,
+   "sprite_id": 668
+  },
+  {
+   "slug": "pyroar-male",
+   "name": "Pyroar-Male",
+   "base_slug": "pyroar",
+   "form_slug": "male",
+   "dex_no": 668,
+   "sprite_id": 668
+  },
+  {
+   "slug": "pyroar-mega",
+   "name": "Pyroar-Mega",
+   "base_slug": "pyroar",
+   "form_slug": "mega",
+   "dex_no": 668,
+   "sprite_id": 10295
+  },
+  {
+   "slug": "flabebe",
+   "name": "Flabebe",
+   "base_slug": "flabebe",
+   "form_slug": null,
+   "dex_no": 669,
+   "sprite_id": 669
+  },
+  {
+   "slug": "floette",
+   "name": "Floette",
+   "base_slug": "floette",
+   "form_slug": null,
+   "dex_no": 670,
+   "sprite_id": 670
+  },
+  {
+   "slug": "floette-eternal",
+   "name": "Floette-Eternal",
+   "base_slug": "floette",
+   "form_slug": "eternal",
+   "dex_no": 670,
+   "sprite_id": 10061
+  },
+  {
+   "slug": "floette-mega",
+   "name": "Floette-Mega",
+   "base_slug": "floette",
+   "form_slug": "mega",
+   "dex_no": 670,
+   "sprite_id": 10296
+  },
+  {
+   "slug": "florges",
+   "name": "Florges",
+   "base_slug": "florges",
+   "form_slug": null,
+   "dex_no": 671,
+   "sprite_id": 671
+  },
+  {
+   "slug": "skiddo",
+   "name": "Skiddo",
+   "base_slug": "skiddo",
+   "form_slug": null,
+   "dex_no": 672,
+   "sprite_id": 672
+  },
+  {
+   "slug": "gogoat",
+   "name": "Gogoat",
+   "base_slug": "gogoat",
+   "form_slug": null,
+   "dex_no": 673,
+   "sprite_id": 673
+  },
+  {
+   "slug": "pancham",
+   "name": "Pancham",
+   "base_slug": "pancham",
+   "form_slug": null,
+   "dex_no": 674,
+   "sprite_id": 674
+  },
+  {
+   "slug": "pangoro",
+   "name": "Pangoro",
+   "base_slug": "pangoro",
+   "form_slug": null,
+   "dex_no": 675,
+   "sprite_id": 675
+  },
+  {
+   "slug": "furfrou",
+   "name": "Furfrou",
+   "base_slug": "furfrou",
+   "form_slug": null,
+   "dex_no": 676,
+   "sprite_id": 676
+  },
+  {
+   "slug": "espurr",
+   "name": "Espurr",
+   "base_slug": "espurr",
+   "form_slug": null,
+   "dex_no": 677,
+   "sprite_id": 677
+  },
+  {
+   "slug": "meowstic",
+   "name": "Meowstic",
+   "base_slug": "meowstic",
+   "form_slug": null,
+   "dex_no": 678,
+   "sprite_id": 678
+  },
+  {
+   "slug": "meowstic-male",
+   "name": "Meowstic-Male",
+   "base_slug": "meowstic",
+   "form_slug": "male",
+   "dex_no": 678,
+   "sprite_id": 678
+  },
+  {
+   "slug": "meowstic-female",
+   "name": "Meowstic-Female",
+   "base_slug": "meowstic",
+   "form_slug": "female",
+   "dex_no": 678,
+   "sprite_id": 10025
+  },
+  {
+   "slug": "meowstic-male-mega",
+   "name": "Meowstic-Male-Mega",
+   "base_slug": "meowstic",
+   "form_slug": "male-mega",
+   "dex_no": 678,
+   "sprite_id": 10314
+  },
+  {
+   "slug": "meowstic-female-mega",
+   "name": "Meowstic-Female-Mega",
+   "base_slug": "meowstic",
+   "form_slug": "female-mega",
+   "dex_no": 678,
+   "sprite_id": 10326
+  },
+  {
+   "slug": "honedge",
+   "name": "Honedge",
+   "base_slug": "honedge",
+   "form_slug": null,
+   "dex_no": 679,
+   "sprite_id": 679
+  },
+  {
+   "slug": "doublade",
+   "name": "Doublade",
+   "base_slug": "doublade",
+   "form_slug": null,
+   "dex_no": 680,
+   "sprite_id": 680
+  },
+  {
+   "slug": "aegislash",
+   "name": "Aegislash",
+   "base_slug": "aegislash",
+   "form_slug": null,
+   "dex_no": 681,
+   "sprite_id": 681
+  },
+  {
+   "slug": "aegislash-shield",
+   "name": "Aegislash-Shield",
+   "base_slug": "aegislash",
+   "form_slug": "shield",
+   "dex_no": 681,
+   "sprite_id": 681
+  },
+  {
+   "slug": "spritzee",
+   "name": "Spritzee",
+   "base_slug": "spritzee",
+   "form_slug": null,
+   "dex_no": 682,
+   "sprite_id": 682
+  },
+  {
+   "slug": "aromatisse",
+   "name": "Aromatisse",
+   "base_slug": "aromatisse",
+   "form_slug": null,
+   "dex_no": 683,
+   "sprite_id": 683
+  },
+  {
+   "slug": "swirlix",
+   "name": "Swirlix",
+   "base_slug": "swirlix",
+   "form_slug": null,
+   "dex_no": 684,
+   "sprite_id": 684
+  },
+  {
+   "slug": "slurpuff",
+   "name": "Slurpuff",
+   "base_slug": "slurpuff",
+   "form_slug": null,
+   "dex_no": 685,
+   "sprite_id": 685
+  },
+  {
+   "slug": "inkay",
+   "name": "Inkay",
+   "base_slug": "inkay",
+   "form_slug": null,
+   "dex_no": 686,
+   "sprite_id": 686
+  },
+  {
+   "slug": "malamar",
+   "name": "Malamar",
+   "base_slug": "malamar",
+   "form_slug": null,
+   "dex_no": 687,
+   "sprite_id": 687
+  },
+  {
+   "slug": "malamar-mega",
+   "name": "Malamar-Mega",
+   "base_slug": "malamar",
+   "form_slug": "mega",
+   "dex_no": 687,
+   "sprite_id": 10297
+  },
+  {
+   "slug": "binacle",
+   "name": "Binacle",
+   "base_slug": "binacle",
+   "form_slug": null,
+   "dex_no": 688,
+   "sprite_id": 688
+  },
+  {
+   "slug": "barbaracle",
+   "name": "Barbaracle",
+   "base_slug": "barbaracle",
+   "form_slug": null,
+   "dex_no": 689,
+   "sprite_id": 689
+  },
+  {
+   "slug": "barbaracle-mega",
+   "name": "Barbaracle-Mega",
+   "base_slug": "barbaracle",
+   "form_slug": "mega",
+   "dex_no": 689,
+   "sprite_id": 10298
+  },
+  {
+   "slug": "skrelp",
+   "name": "Skrelp",
+   "base_slug": "skrelp",
+   "form_slug": null,
+   "dex_no": 690,
+   "sprite_id": 690
+  },
+  {
+   "slug": "dragalge",
+   "name": "Dragalge",
+   "base_slug": "dragalge",
+   "form_slug": null,
+   "dex_no": 691,
+   "sprite_id": 691
+  },
+  {
+   "slug": "dragalge-mega",
+   "name": "Dragalge-Mega",
+   "base_slug": "dragalge",
+   "form_slug": "mega",
+   "dex_no": 691,
+   "sprite_id": 10299
+  },
+  {
+   "slug": "clauncher",
+   "name": "Clauncher",
+   "base_slug": "clauncher",
+   "form_slug": null,
+   "dex_no": 692,
+   "sprite_id": 692
+  },
+  {
+   "slug": "clawitzer",
+   "name": "Clawitzer",
+   "base_slug": "clawitzer",
+   "form_slug": null,
+   "dex_no": 693,
+   "sprite_id": 693
+  },
+  {
+   "slug": "helioptile",
+   "name": "Helioptile",
+   "base_slug": "helioptile",
+   "form_slug": null,
+   "dex_no": 694,
+   "sprite_id": 694
+  },
+  {
+   "slug": "heliolisk",
+   "name": "Heliolisk",
+   "base_slug": "heliolisk",
+   "form_slug": null,
+   "dex_no": 695,
+   "sprite_id": 695
+  },
+  {
+   "slug": "tyrunt",
+   "name": "Tyrunt",
+   "base_slug": "tyrunt",
+   "form_slug": null,
+   "dex_no": 696,
+   "sprite_id": 696
+  },
+  {
+   "slug": "tyrantrum",
+   "name": "Tyrantrum",
+   "base_slug": "tyrantrum",
+   "form_slug": null,
+   "dex_no": 697,
+   "sprite_id": 697
+  },
+  {
+   "slug": "amaura",
+   "name": "Amaura",
+   "base_slug": "amaura",
+   "form_slug": null,
+   "dex_no": 698,
+   "sprite_id": 698
+  },
+  {
+   "slug": "aurorus",
+   "name": "Aurorus",
+   "base_slug": "aurorus",
+   "form_slug": null,
+   "dex_no": 699,
+   "sprite_id": 699
+  },
+  {
+   "slug": "sylveon",
+   "name": "Sylveon",
+   "base_slug": "sylveon",
+   "form_slug": null,
+   "dex_no": 700,
+   "sprite_id": 700
+  },
+  {
+   "slug": "hawlucha",
+   "name": "Hawlucha",
+   "base_slug": "hawlucha",
+   "form_slug": null,
+   "dex_no": 701,
+   "sprite_id": 701
+  },
+  {
+   "slug": "hawlucha-mega",
+   "name": "Hawlucha-Mega",
+   "base_slug": "hawlucha",
+   "form_slug": "mega",
+   "dex_no": 701,
+   "sprite_id": 10300
+  },
+  {
+   "slug": "dedenne",
+   "name": "Dedenne",
+   "base_slug": "dedenne",
+   "form_slug": null,
+   "dex_no": 702,
+   "sprite_id": 702
+  },
+  {
+   "slug": "carbink",
+   "name": "Carbink",
+   "base_slug": "carbink",
+   "form_slug": null,
+   "dex_no": 703,
+   "sprite_id": 703
+  },
+  {
+   "slug": "goomy",
+   "name": "Goomy",
+   "base_slug": "goomy",
+   "form_slug": null,
+   "dex_no": 704,
+   "sprite_id": 704
+  },
+  {
+   "slug": "sliggoo",
+   "name": "Sliggoo",
+   "base_slug": "sliggoo",
+   "form_slug": null,
+   "dex_no": 705,
+   "sprite_id": 705
+  },
+  {
+   "slug": "sliggoo-hisui",
+   "name": "Sliggoo-Hisui",
+   "base_slug": "sliggoo",
+   "form_slug": "hisui",
+   "dex_no": 705,
+   "sprite_id": 10241
+  },
+  {
+   "slug": "goodra",
+   "name": "Goodra",
+   "base_slug": "goodra",
+   "form_slug": null,
+   "dex_no": 706,
+   "sprite_id": 706
+  },
+  {
+   "slug": "goodra-hisui",
+   "name": "Goodra-Hisui",
+   "base_slug": "goodra",
+   "form_slug": "hisui",
+   "dex_no": 706,
+   "sprite_id": 10242
+  },
+  {
+   "slug": "klefki",
+   "name": "Klefki",
+   "base_slug": "klefki",
+   "form_slug": null,
+   "dex_no": 707,
+   "sprite_id": 707
+  },
+  {
+   "slug": "phantump",
+   "name": "Phantump",
+   "base_slug": "phantump",
+   "form_slug": null,
+   "dex_no": 708,
+   "sprite_id": 708
+  },
+  {
+   "slug": "trevenant",
+   "name": "Trevenant",
+   "base_slug": "trevenant",
+   "form_slug": null,
+   "dex_no": 709,
+   "sprite_id": 709
+  },
+  {
+   "slug": "pumpkaboo",
+   "name": "Pumpkaboo",
+   "base_slug": "pumpkaboo",
+   "form_slug": null,
+   "dex_no": 710,
+   "sprite_id": 710
+  },
+  {
+   "slug": "pumpkaboo-average",
+   "name": "Pumpkaboo-Average",
+   "base_slug": "pumpkaboo",
+   "form_slug": "average",
+   "dex_no": 710,
+   "sprite_id": 710
+  },
+  {
+   "slug": "pumpkaboo-small",
+   "name": "Pumpkaboo-Small",
+   "base_slug": "pumpkaboo",
+   "form_slug": "small",
+   "dex_no": 710,
+   "sprite_id": 10027
+  },
+  {
+   "slug": "pumpkaboo-large",
+   "name": "Pumpkaboo-Large",
+   "base_slug": "pumpkaboo",
+   "form_slug": "large",
+   "dex_no": 710,
+   "sprite_id": 10028
+  },
+  {
+   "slug": "pumpkaboo-super",
+   "name": "Pumpkaboo-Super",
+   "base_slug": "pumpkaboo",
+   "form_slug": "super",
+   "dex_no": 710,
+   "sprite_id": 10029
+  },
+  {
+   "slug": "gourgeist",
+   "name": "Gourgeist",
+   "base_slug": "gourgeist",
+   "form_slug": null,
+   "dex_no": 711,
+   "sprite_id": 711
+  },
+  {
+   "slug": "gourgeist-average",
+   "name": "Gourgeist-Average",
+   "base_slug": "gourgeist",
+   "form_slug": "average",
+   "dex_no": 711,
+   "sprite_id": 711
+  },
+  {
+   "slug": "gourgeist-small",
+   "name": "Gourgeist-Small",
+   "base_slug": "gourgeist",
+   "form_slug": "small",
+   "dex_no": 711,
+   "sprite_id": 10030
+  },
+  {
+   "slug": "gourgeist-large",
+   "name": "Gourgeist-Large",
+   "base_slug": "gourgeist",
+   "form_slug": "large",
+   "dex_no": 711,
+   "sprite_id": 10031
+  },
+  {
+   "slug": "gourgeist-super",
+   "name": "Gourgeist-Super",
+   "base_slug": "gourgeist",
+   "form_slug": "super",
+   "dex_no": 711,
+   "sprite_id": 10032
+  },
+  {
+   "slug": "bergmite",
+   "name": "Bergmite",
+   "base_slug": "bergmite",
+   "form_slug": null,
+   "dex_no": 712,
+   "sprite_id": 712
+  },
+  {
+   "slug": "avalugg",
+   "name": "Avalugg",
+   "base_slug": "avalugg",
+   "form_slug": null,
+   "dex_no": 713,
+   "sprite_id": 713
+  },
+  {
+   "slug": "avalugg-hisui",
+   "name": "Avalugg-Hisui",
+   "base_slug": "avalugg",
+   "form_slug": "hisui",
+   "dex_no": 713,
+   "sprite_id": 10243
+  },
+  {
+   "slug": "noibat",
+   "name": "Noibat",
+   "base_slug": "noibat",
+   "form_slug": null,
+   "dex_no": 714,
+   "sprite_id": 714
+  },
+  {
+   "slug": "noivern",
+   "name": "Noivern",
+   "base_slug": "noivern",
+   "form_slug": null,
+   "dex_no": 715,
+   "sprite_id": 715
+  },
+  {
+   "slug": "xerneas",
+   "name": "Xerneas",
+   "base_slug": "xerneas",
+   "form_slug": null,
+   "dex_no": 716,
+   "sprite_id": 716
+  },
+  {
+   "slug": "yveltal",
+   "name": "Yveltal",
+   "base_slug": "yveltal",
+   "form_slug": null,
+   "dex_no": 717,
+   "sprite_id": 717
+  },
+  {
+   "slug": "zygarde",
+   "name": "Zygarde",
+   "base_slug": "zygarde",
+   "form_slug": null,
+   "dex_no": 718,
+   "sprite_id": 718
+  },
+  {
+   "slug": "zygarde-50",
+   "name": "Zygarde-50",
+   "base_slug": "zygarde",
+   "form_slug": "50",
+   "dex_no": 718,
+   "sprite_id": 718
+  },
+  {
+   "slug": "zygarde-10",
+   "name": "Zygarde-10",
+   "base_slug": "zygarde",
+   "form_slug": "10",
+   "dex_no": 718,
+   "sprite_id": 10181
+  },
+  {
+   "slug": "zygarde-mega",
+   "name": "Zygarde-Mega",
+   "base_slug": "zygarde",
+   "form_slug": "mega",
+   "dex_no": 718,
+   "sprite_id": 10301
+  },
+  {
+   "slug": "diancie",
+   "name": "Diancie",
+   "base_slug": "diancie",
+   "form_slug": null,
+   "dex_no": 719,
+   "sprite_id": 719
+  },
+  {
+   "slug": "diancie-mega",
+   "name": "Diancie-Mega",
+   "base_slug": "diancie",
+   "form_slug": "mega",
+   "dex_no": 719,
+   "sprite_id": 10075
+  },
+  {
+   "slug": "hoopa",
+   "name": "Hoopa",
+   "base_slug": "hoopa",
+   "form_slug": null,
+   "dex_no": 720,
+   "sprite_id": 720
+  },
+  {
+   "slug": "volcanion",
+   "name": "Volcanion",
+   "base_slug": "volcanion",
+   "form_slug": null,
+   "dex_no": 721,
+   "sprite_id": 721
+  },
+  {
+   "slug": "rowlet",
+   "name": "Rowlet",
+   "base_slug": "rowlet",
+   "form_slug": null,
+   "dex_no": 722,
+   "sprite_id": 722
+  },
+  {
+   "slug": "dartrix",
+   "name": "Dartrix",
+   "base_slug": "dartrix",
+   "form_slug": null,
+   "dex_no": 723,
+   "sprite_id": 723
+  },
+  {
+   "slug": "decidueye",
+   "name": "Decidueye",
+   "base_slug": "decidueye",
+   "form_slug": null,
+   "dex_no": 724,
+   "sprite_id": 724
+  },
+  {
+   "slug": "decidueye-hisui",
+   "name": "Decidueye-Hisui",
+   "base_slug": "decidueye",
+   "form_slug": "hisui",
+   "dex_no": 724,
+   "sprite_id": 10244
+  },
+  {
+   "slug": "litten",
+   "name": "Litten",
+   "base_slug": "litten",
+   "form_slug": null,
+   "dex_no": 725,
+   "sprite_id": 725
+  },
+  {
+   "slug": "torracat",
+   "name": "Torracat",
+   "base_slug": "torracat",
+   "form_slug": null,
+   "dex_no": 726,
+   "sprite_id": 726
+  },
+  {
+   "slug": "incineroar",
+   "name": "Incineroar",
+   "base_slug": "incineroar",
+   "form_slug": null,
+   "dex_no": 727,
+   "sprite_id": 727
+  },
+  {
+   "slug": "popplio",
+   "name": "Popplio",
+   "base_slug": "popplio",
+   "form_slug": null,
+   "dex_no": 728,
+   "sprite_id": 728
+  },
+  {
+   "slug": "brionne",
+   "name": "Brionne",
+   "base_slug": "brionne",
+   "form_slug": null,
+   "dex_no": 729,
+   "sprite_id": 729
+  },
+  {
+   "slug": "primarina",
+   "name": "Primarina",
+   "base_slug": "primarina",
+   "form_slug": null,
+   "dex_no": 730,
+   "sprite_id": 730
+  },
+  {
+   "slug": "pikipek",
+   "name": "Pikipek",
+   "base_slug": "pikipek",
+   "form_slug": null,
+   "dex_no": 731,
+   "sprite_id": 731
+  },
+  {
+   "slug": "trumbeak",
+   "name": "Trumbeak",
+   "base_slug": "trumbeak",
+   "form_slug": null,
+   "dex_no": 732,
+   "sprite_id": 732
+  },
+  {
+   "slug": "toucannon",
+   "name": "Toucannon",
+   "base_slug": "toucannon",
+   "form_slug": null,
+   "dex_no": 733,
+   "sprite_id": 733
+  },
+  {
+   "slug": "yungoos",
+   "name": "Yungoos",
+   "base_slug": "yungoos",
+   "form_slug": null,
+   "dex_no": 734,
+   "sprite_id": 734
+  },
+  {
+   "slug": "gumshoos",
+   "name": "Gumshoos",
+   "base_slug": "gumshoos",
+   "form_slug": null,
+   "dex_no": 735,
+   "sprite_id": 735
+  },
+  {
+   "slug": "grubbin",
+   "name": "Grubbin",
+   "base_slug": "grubbin",
+   "form_slug": null,
+   "dex_no": 736,
+   "sprite_id": 736
+  },
+  {
+   "slug": "charjabug",
+   "name": "Charjabug",
+   "base_slug": "charjabug",
+   "form_slug": null,
+   "dex_no": 737,
+   "sprite_id": 737
+  },
+  {
+   "slug": "vikavolt",
+   "name": "Vikavolt",
+   "base_slug": "vikavolt",
+   "form_slug": null,
+   "dex_no": 738,
+   "sprite_id": 738
+  },
+  {
+   "slug": "crabrawler",
+   "name": "Crabrawler",
+   "base_slug": "crabrawler",
+   "form_slug": null,
+   "dex_no": 739,
+   "sprite_id": 739
+  },
+  {
+   "slug": "crabominable",
+   "name": "Crabominable",
+   "base_slug": "crabominable",
+   "form_slug": null,
+   "dex_no": 740,
+   "sprite_id": 740
+  },
+  {
+   "slug": "crabominable-mega",
+   "name": "Crabominable-Mega",
+   "base_slug": "crabominable",
+   "form_slug": "mega",
+   "dex_no": 740,
+   "sprite_id": 10315
+  },
+  {
+   "slug": "oricorio",
+   "name": "Oricorio",
+   "base_slug": "oricorio",
+   "form_slug": null,
+   "dex_no": 741,
+   "sprite_id": 741
+  },
+  {
+   "slug": "oricorio-baile",
+   "name": "Oricorio-Baile",
+   "base_slug": "oricorio",
+   "form_slug": "baile",
+   "dex_no": 741,
+   "sprite_id": 741
+  },
+  {
+   "slug": "oricorio-pom-pom",
+   "name": "Oricorio-Pom-Pom",
+   "base_slug": "oricorio",
+   "form_slug": "pom-pom",
+   "dex_no": 741,
+   "sprite_id": 10123
+  },
+  {
+   "slug": "oricorio-pau",
+   "name": "Oricorio-Pau",
+   "base_slug": "oricorio",
+   "form_slug": "pau",
+   "dex_no": 741,
+   "sprite_id": 10124
+  },
+  {
+   "slug": "oricorio-sensu",
+   "name": "Oricorio-Sensu",
+   "base_slug": "oricorio",
+   "form_slug": "sensu",
+   "dex_no": 741,
+   "sprite_id": 10125
+  },
+  {
+   "slug": "cutiefly",
+   "name": "Cutiefly",
+   "base_slug": "cutiefly",
+   "form_slug": null,
+   "dex_no": 742,
+   "sprite_id": 742
+  },
+  {
+   "slug": "ribombee",
+   "name": "Ribombee",
+   "base_slug": "ribombee",
+   "form_slug": null,
+   "dex_no": 743,
+   "sprite_id": 743
+  },
+  {
+   "slug": "rockruff",
+   "name": "Rockruff",
+   "base_slug": "rockruff",
+   "form_slug": null,
+   "dex_no": 744,
+   "sprite_id": 744
+  },
+  {
+   "slug": "rockruff-own-tempo",
+   "name": "Rockruff-Own-Tempo",
+   "base_slug": "rockruff",
+   "form_slug": "own-tempo",
+   "dex_no": 744,
+   "sprite_id": 10151
+  },
+  {
+   "slug": "lycanroc",
+   "name": "Lycanroc",
+   "base_slug": "lycanroc",
+   "form_slug": null,
+   "dex_no": 745,
+   "sprite_id": 745
+  },
+  {
+   "slug": "lycanroc-midday",
+   "name": "Lycanroc-Midday",
+   "base_slug": "lycanroc",
+   "form_slug": "midday",
+   "dex_no": 745,
+   "sprite_id": 745
+  },
+  {
+   "slug": "lycanroc-midnight",
+   "name": "Lycanroc-Midnight",
+   "base_slug": "lycanroc",
+   "form_slug": "midnight",
+   "dex_no": 745,
+   "sprite_id": 10126
+  },
+  {
+   "slug": "lycanroc-dusk",
+   "name": "Lycanroc-Dusk",
+   "base_slug": "lycanroc",
+   "form_slug": "dusk",
+   "dex_no": 745,
+   "sprite_id": 10152
+  },
+  {
+   "slug": "wishiwashi",
+   "name": "Wishiwashi",
+   "base_slug": "wishiwashi",
+   "form_slug": null,
+   "dex_no": 746,
+   "sprite_id": 746
+  },
+  {
+   "slug": "wishiwashi-solo",
+   "name": "Wishiwashi-Solo",
+   "base_slug": "wishiwashi",
+   "form_slug": "solo",
+   "dex_no": 746,
+   "sprite_id": 746
+  },
+  {
+   "slug": "mareanie",
+   "name": "Mareanie",
+   "base_slug": "mareanie",
+   "form_slug": null,
+   "dex_no": 747,
+   "sprite_id": 747
+  },
+  {
+   "slug": "toxapex",
+   "name": "Toxapex",
+   "base_slug": "toxapex",
+   "form_slug": null,
+   "dex_no": 748,
+   "sprite_id": 748
+  },
+  {
+   "slug": "mudbray",
+   "name": "Mudbray",
+   "base_slug": "mudbray",
+   "form_slug": null,
+   "dex_no": 749,
+   "sprite_id": 749
+  },
+  {
+   "slug": "mudsdale",
+   "name": "Mudsdale",
+   "base_slug": "mudsdale",
+   "form_slug": null,
+   "dex_no": 750,
+   "sprite_id": 750
+  },
+  {
+   "slug": "dewpider",
+   "name": "Dewpider",
+   "base_slug": "dewpider",
+   "form_slug": null,
+   "dex_no": 751,
+   "sprite_id": 751
+  },
+  {
+   "slug": "araquanid",
+   "name": "Araquanid",
+   "base_slug": "araquanid",
+   "form_slug": null,
+   "dex_no": 752,
+   "sprite_id": 752
+  },
+  {
+   "slug": "fomantis",
+   "name": "Fomantis",
+   "base_slug": "fomantis",
+   "form_slug": null,
+   "dex_no": 753,
+   "sprite_id": 753
+  },
+  {
+   "slug": "lurantis",
+   "name": "Lurantis",
+   "base_slug": "lurantis",
+   "form_slug": null,
+   "dex_no": 754,
+   "sprite_id": 754
+  },
+  {
+   "slug": "morelull",
+   "name": "Morelull",
+   "base_slug": "morelull",
+   "form_slug": null,
+   "dex_no": 755,
+   "sprite_id": 755
+  },
+  {
+   "slug": "shiinotic",
+   "name": "Shiinotic",
+   "base_slug": "shiinotic",
+   "form_slug": null,
+   "dex_no": 756,
+   "sprite_id": 756
+  },
+  {
+   "slug": "salandit",
+   "name": "Salandit",
+   "base_slug": "salandit",
+   "form_slug": null,
+   "dex_no": 757,
+   "sprite_id": 757
+  },
+  {
+   "slug": "salazzle",
+   "name": "Salazzle",
+   "base_slug": "salazzle",
+   "form_slug": null,
+   "dex_no": 758,
+   "sprite_id": 758
+  },
+  {
+   "slug": "stufful",
+   "name": "Stufful",
+   "base_slug": "stufful",
+   "form_slug": null,
+   "dex_no": 759,
+   "sprite_id": 759
+  },
+  {
+   "slug": "bewear",
+   "name": "Bewear",
+   "base_slug": "bewear",
+   "form_slug": null,
+   "dex_no": 760,
+   "sprite_id": 760
+  },
+  {
+   "slug": "bounsweet",
+   "name": "Bounsweet",
+   "base_slug": "bounsweet",
+   "form_slug": null,
+   "dex_no": 761,
+   "sprite_id": 761
+  },
+  {
+   "slug": "steenee",
+   "name": "Steenee",
+   "base_slug": "steenee",
+   "form_slug": null,
+   "dex_no": 762,
+   "sprite_id": 762
+  },
+  {
+   "slug": "tsareena",
+   "name": "Tsareena",
+   "base_slug": "tsareena",
+   "form_slug": null,
+   "dex_no": 763,
+   "sprite_id": 763
+  },
+  {
+   "slug": "comfey",
+   "name": "Comfey",
+   "base_slug": "comfey",
+   "form_slug": null,
+   "dex_no": 764,
+   "sprite_id": 764
+  },
+  {
+   "slug": "oranguru",
+   "name": "Oranguru",
+   "base_slug": "oranguru",
+   "form_slug": null,
+   "dex_no": 765,
+   "sprite_id": 765
+  },
+  {
+   "slug": "passimian",
+   "name": "Passimian",
+   "base_slug": "passimian",
+   "form_slug": null,
+   "dex_no": 766,
+   "sprite_id": 766
+  },
+  {
+   "slug": "wimpod",
+   "name": "Wimpod",
+   "base_slug": "wimpod",
+   "form_slug": null,
+   "dex_no": 767,
+   "sprite_id": 767
+  },
+  {
+   "slug": "golisopod",
+   "name": "Golisopod",
+   "base_slug": "golisopod",
+   "form_slug": null,
+   "dex_no": 768,
+   "sprite_id": 768
+  },
+  {
+   "slug": "golisopod-mega",
+   "name": "Golisopod-Mega",
+   "base_slug": "golisopod",
+   "form_slug": "mega",
+   "dex_no": 768,
+   "sprite_id": 10316
+  },
+  {
+   "slug": "sandygast",
+   "name": "Sandygast",
+   "base_slug": "sandygast",
+   "form_slug": null,
+   "dex_no": 769,
+   "sprite_id": 769
+  },
+  {
+   "slug": "palossand",
+   "name": "Palossand",
+   "base_slug": "palossand",
+   "form_slug": null,
+   "dex_no": 770,
+   "sprite_id": 770
+  },
+  {
+   "slug": "pyukumuku",
+   "name": "Pyukumuku",
+   "base_slug": "pyukumuku",
+   "form_slug": null,
+   "dex_no": 771,
+   "sprite_id": 771
+  },
+  {
+   "slug": "type-null",
+   "name": "Type-Null",
+   "base_slug": "type-null",
+   "form_slug": null,
+   "dex_no": 772,
+   "sprite_id": 772
+  },
+  {
+   "slug": "silvally",
+   "name": "Silvally",
+   "base_slug": "silvally",
+   "form_slug": null,
+   "dex_no": 773,
+   "sprite_id": 773
+  },
+  {
+   "slug": "minior",
+   "name": "Minior",
+   "base_slug": "minior",
+   "form_slug": null,
+   "dex_no": 774,
+   "sprite_id": 10136
+  },
+  {
+   "slug": "minior-red",
+   "name": "Minior-Red",
+   "base_slug": "minior",
+   "form_slug": "red",
+   "dex_no": 774,
+   "sprite_id": 10136
+  },
+  {
+   "slug": "minior-orange",
+   "name": "Minior-Orange",
+   "base_slug": "minior",
+   "form_slug": "orange",
+   "dex_no": 774,
+   "sprite_id": 10137
+  },
+  {
+   "slug": "minior-yellow",
+   "name": "Minior-Yellow",
+   "base_slug": "minior",
+   "form_slug": "yellow",
+   "dex_no": 774,
+   "sprite_id": 10138
+  },
+  {
+   "slug": "minior-green",
+   "name": "Minior-Green",
+   "base_slug": "minior",
+   "form_slug": "green",
+   "dex_no": 774,
+   "sprite_id": 10139
+  },
+  {
+   "slug": "minior-blue",
+   "name": "Minior-Blue",
+   "base_slug": "minior",
+   "form_slug": "blue",
+   "dex_no": 774,
+   "sprite_id": 10140
+  },
+  {
+   "slug": "minior-indigo",
+   "name": "Minior-Indigo",
+   "base_slug": "minior",
+   "form_slug": "indigo",
+   "dex_no": 774,
+   "sprite_id": 10141
+  },
+  {
+   "slug": "minior-violet",
+   "name": "Minior-Violet",
+   "base_slug": "minior",
+   "form_slug": "violet",
+   "dex_no": 774,
+   "sprite_id": 10142
+  },
+  {
+   "slug": "komala",
+   "name": "Komala",
+   "base_slug": "komala",
+   "form_slug": null,
+   "dex_no": 775,
+   "sprite_id": 775
+  },
+  {
+   "slug": "turtonator",
+   "name": "Turtonator",
+   "base_slug": "turtonator",
+   "form_slug": null,
+   "dex_no": 776,
+   "sprite_id": 776
+  },
+  {
+   "slug": "togedemaru",
+   "name": "Togedemaru",
+   "base_slug": "togedemaru",
+   "form_slug": null,
+   "dex_no": 777,
+   "sprite_id": 777
+  },
+  {
+   "slug": "mimikyu",
+   "name": "Mimikyu",
+   "base_slug": "mimikyu",
+   "form_slug": null,
+   "dex_no": 778,
+   "sprite_id": 778
+  },
+  {
+   "slug": "mimikyu-disguised",
+   "name": "Mimikyu-Disguised",
+   "base_slug": "mimikyu",
+   "form_slug": "disguised",
+   "dex_no": 778,
+   "sprite_id": 778
+  },
+  {
+   "slug": "bruxish",
+   "name": "Bruxish",
+   "base_slug": "bruxish",
+   "form_slug": null,
+   "dex_no": 779,
+   "sprite_id": 779
+  },
+  {
+   "slug": "drampa",
+   "name": "Drampa",
+   "base_slug": "drampa",
+   "form_slug": null,
+   "dex_no": 780,
+   "sprite_id": 780
+  },
+  {
+   "slug": "drampa-mega",
+   "name": "Drampa-Mega",
+   "base_slug": "drampa",
+   "form_slug": "mega",
+   "dex_no": 780,
+   "sprite_id": 10302
+  },
+  {
+   "slug": "dhelmise",
+   "name": "Dhelmise",
+   "base_slug": "dhelmise",
+   "form_slug": null,
+   "dex_no": 781,
+   "sprite_id": 781
+  },
+  {
+   "slug": "jangmo-o",
+   "name": "Jangmo-O",
+   "base_slug": "jangmo-o",
+   "form_slug": null,
+   "dex_no": 782,
+   "sprite_id": 782
+  },
+  {
+   "slug": "hakamo-o",
+   "name": "Hakamo-O",
+   "base_slug": "hakamo-o",
+   "form_slug": null,
+   "dex_no": 783,
+   "sprite_id": 783
+  },
+  {
+   "slug": "kommo-o",
+   "name": "Kommo-O",
+   "base_slug": "kommo-o",
+   "form_slug": null,
+   "dex_no": 784,
+   "sprite_id": 784
+  },
+  {
+   "slug": "tapu-koko",
+   "name": "Tapu-Koko",
+   "base_slug": "tapu-koko",
+   "form_slug": null,
+   "dex_no": 785,
+   "sprite_id": 785
+  },
+  {
+   "slug": "tapu-lele",
+   "name": "Tapu-Lele",
+   "base_slug": "tapu-lele",
+   "form_slug": null,
+   "dex_no": 786,
+   "sprite_id": 786
+  },
+  {
+   "slug": "tapu-bulu",
+   "name": "Tapu-Bulu",
+   "base_slug": "tapu-bulu",
+   "form_slug": null,
+   "dex_no": 787,
+   "sprite_id": 787
+  },
+  {
+   "slug": "tapu-fini",
+   "name": "Tapu-Fini",
+   "base_slug": "tapu-fini",
+   "form_slug": null,
+   "dex_no": 788,
+   "sprite_id": 788
+  },
+  {
+   "slug": "cosmog",
+   "name": "Cosmog",
+   "base_slug": "cosmog",
+   "form_slug": null,
+   "dex_no": 789,
+   "sprite_id": 789
+  },
+  {
+   "slug": "cosmoem",
+   "name": "Cosmoem",
+   "base_slug": "cosmoem",
+   "form_slug": null,
+   "dex_no": 790,
+   "sprite_id": 790
+  },
+  {
+   "slug": "solgaleo",
+   "name": "Solgaleo",
+   "base_slug": "solgaleo",
+   "form_slug": null,
+   "dex_no": 791,
+   "sprite_id": 791
+  },
+  {
+   "slug": "lunala",
+   "name": "Lunala",
+   "base_slug": "lunala",
+   "form_slug": null,
+   "dex_no": 792,
+   "sprite_id": 792
+  },
+  {
+   "slug": "nihilego",
+   "name": "Nihilego",
+   "base_slug": "nihilego",
+   "form_slug": null,
+   "dex_no": 793,
+   "sprite_id": 793
+  },
+  {
+   "slug": "buzzwole",
+   "name": "Buzzwole",
+   "base_slug": "buzzwole",
+   "form_slug": null,
+   "dex_no": 794,
+   "sprite_id": 794
+  },
+  {
+   "slug": "pheromosa",
+   "name": "Pheromosa",
+   "base_slug": "pheromosa",
+   "form_slug": null,
+   "dex_no": 795,
+   "sprite_id": 795
+  },
+  {
+   "slug": "xurkitree",
+   "name": "Xurkitree",
+   "base_slug": "xurkitree",
+   "form_slug": null,
+   "dex_no": 796,
+   "sprite_id": 796
+  },
+  {
+   "slug": "celesteela",
+   "name": "Celesteela",
+   "base_slug": "celesteela",
+   "form_slug": null,
+   "dex_no": 797,
+   "sprite_id": 797
+  },
+  {
+   "slug": "kartana",
+   "name": "Kartana",
+   "base_slug": "kartana",
+   "form_slug": null,
+   "dex_no": 798,
+   "sprite_id": 798
+  },
+  {
+   "slug": "guzzlord",
+   "name": "Guzzlord",
+   "base_slug": "guzzlord",
+   "form_slug": null,
+   "dex_no": 799,
+   "sprite_id": 799
+  },
+  {
+   "slug": "necrozma",
+   "name": "Necrozma",
+   "base_slug": "necrozma",
+   "form_slug": null,
+   "dex_no": 800,
+   "sprite_id": 800
+  },
+  {
+   "slug": "necrozma-dusk",
+   "name": "Necrozma-Dusk",
+   "base_slug": "necrozma",
+   "form_slug": "dusk",
+   "dex_no": 800,
+   "sprite_id": 10155
+  },
+  {
+   "slug": "necrozma-dawn",
+   "name": "Necrozma-Dawn",
+   "base_slug": "necrozma",
+   "form_slug": "dawn",
+   "dex_no": 800,
+   "sprite_id": 10156
+  },
+  {
+   "slug": "magearna",
+   "name": "Magearna",
+   "base_slug": "magearna",
+   "form_slug": null,
+   "dex_no": 801,
+   "sprite_id": 801
+  },
+  {
+   "slug": "magearna-mega",
+   "name": "Magearna-Mega",
+   "base_slug": "magearna",
+   "form_slug": "mega",
+   "dex_no": 801,
+   "sprite_id": 10317
+  },
+  {
+   "slug": "magearna-original-mega",
+   "name": "Magearna-Original-Mega",
+   "base_slug": "magearna",
+   "form_slug": "original-mega",
+   "dex_no": 801,
+   "sprite_id": 10318
+  },
+  {
+   "slug": "marshadow",
+   "name": "Marshadow",
+   "base_slug": "marshadow",
+   "form_slug": null,
+   "dex_no": 802,
+   "sprite_id": 802
+  },
+  {
+   "slug": "poipole",
+   "name": "Poipole",
+   "base_slug": "poipole",
+   "form_slug": null,
+   "dex_no": 803,
+   "sprite_id": 803
+  },
+  {
+   "slug": "naganadel",
+   "name": "Naganadel",
+   "base_slug": "naganadel",
+   "form_slug": null,
+   "dex_no": 804,
+   "sprite_id": 804
+  },
+  {
+   "slug": "stakataka",
+   "name": "Stakataka",
+   "base_slug": "stakataka",
+   "form_slug": null,
+   "dex_no": 805,
+   "sprite_id": 805
+  },
+  {
+   "slug": "blacephalon",
+   "name": "Blacephalon",
+   "base_slug": "blacephalon",
+   "form_slug": null,
+   "dex_no": 806,
+   "sprite_id": 806
+  },
+  {
+   "slug": "zeraora",
+   "name": "Zeraora",
+   "base_slug": "zeraora",
+   "form_slug": null,
+   "dex_no": 807,
+   "sprite_id": 807
+  },
+  {
+   "slug": "zeraora-mega",
+   "name": "Zeraora-Mega",
+   "base_slug": "zeraora",
+   "form_slug": "mega",
+   "dex_no": 807,
+   "sprite_id": 10319
+  },
+  {
+   "slug": "meltan",
+   "name": "Meltan",
+   "base_slug": "meltan",
+   "form_slug": null,
+   "dex_no": 808,
+   "sprite_id": 808
+  },
+  {
+   "slug": "melmetal",
+   "name": "Melmetal",
+   "base_slug": "melmetal",
+   "form_slug": null,
+   "dex_no": 809,
+   "sprite_id": 809
+  },
+  {
+   "slug": "grookey",
+   "name": "Grookey",
+   "base_slug": "grookey",
+   "form_slug": null,
+   "dex_no": 810,
+   "sprite_id": 810
+  },
+  {
+   "slug": "thwackey",
+   "name": "Thwackey",
+   "base_slug": "thwackey",
+   "form_slug": null,
+   "dex_no": 811,
+   "sprite_id": 811
+  },
+  {
+   "slug": "rillaboom",
+   "name": "Rillaboom",
+   "base_slug": "rillaboom",
+   "form_slug": null,
+   "dex_no": 812,
+   "sprite_id": 812
+  },
+  {
+   "slug": "scorbunny",
+   "name": "Scorbunny",
+   "base_slug": "scorbunny",
+   "form_slug": null,
+   "dex_no": 813,
+   "sprite_id": 813
+  },
+  {
+   "slug": "raboot",
+   "name": "Raboot",
+   "base_slug": "raboot",
+   "form_slug": null,
+   "dex_no": 814,
+   "sprite_id": 814
+  },
+  {
+   "slug": "cinderace",
+   "name": "Cinderace",
+   "base_slug": "cinderace",
+   "form_slug": null,
+   "dex_no": 815,
+   "sprite_id": 815
+  },
+  {
+   "slug": "sobble",
+   "name": "Sobble",
+   "base_slug": "sobble",
+   "form_slug": null,
+   "dex_no": 816,
+   "sprite_id": 816
+  },
+  {
+   "slug": "drizzile",
+   "name": "Drizzile",
+   "base_slug": "drizzile",
+   "form_slug": null,
+   "dex_no": 817,
+   "sprite_id": 817
+  },
+  {
+   "slug": "inteleon",
+   "name": "Inteleon",
+   "base_slug": "inteleon",
+   "form_slug": null,
+   "dex_no": 818,
+   "sprite_id": 818
+  },
+  {
+   "slug": "skwovet",
+   "name": "Skwovet",
+   "base_slug": "skwovet",
+   "form_slug": null,
+   "dex_no": 819,
+   "sprite_id": 819
+  },
+  {
+   "slug": "greedent",
+   "name": "Greedent",
+   "base_slug": "greedent",
+   "form_slug": null,
+   "dex_no": 820,
+   "sprite_id": 820
+  },
+  {
+   "slug": "rookidee",
+   "name": "Rookidee",
+   "base_slug": "rookidee",
+   "form_slug": null,
+   "dex_no": 821,
+   "sprite_id": 821
+  },
+  {
+   "slug": "corvisquire",
+   "name": "Corvisquire",
+   "base_slug": "corvisquire",
+   "form_slug": null,
+   "dex_no": 822,
+   "sprite_id": 822
+  },
+  {
+   "slug": "corviknight",
+   "name": "Corviknight",
+   "base_slug": "corviknight",
+   "form_slug": null,
+   "dex_no": 823,
+   "sprite_id": 823
+  },
+  {
+   "slug": "blipbug",
+   "name": "Blipbug",
+   "base_slug": "blipbug",
+   "form_slug": null,
+   "dex_no": 824,
+   "sprite_id": 824
+  },
+  {
+   "slug": "dottler",
+   "name": "Dottler",
+   "base_slug": "dottler",
+   "form_slug": null,
+   "dex_no": 825,
+   "sprite_id": 825
+  },
+  {
+   "slug": "orbeetle",
+   "name": "Orbeetle",
+   "base_slug": "orbeetle",
+   "form_slug": null,
+   "dex_no": 826,
+   "sprite_id": 826
+  },
+  {
+   "slug": "nickit",
+   "name": "Nickit",
+   "base_slug": "nickit",
+   "form_slug": null,
+   "dex_no": 827,
+   "sprite_id": 827
+  },
+  {
+   "slug": "thievul",
+   "name": "Thievul",
+   "base_slug": "thievul",
+   "form_slug": null,
+   "dex_no": 828,
+   "sprite_id": 828
+  },
+  {
+   "slug": "gossifleur",
+   "name": "Gossifleur",
+   "base_slug": "gossifleur",
+   "form_slug": null,
+   "dex_no": 829,
+   "sprite_id": 829
+  },
+  {
+   "slug": "eldegoss",
+   "name": "Eldegoss",
+   "base_slug": "eldegoss",
+   "form_slug": null,
+   "dex_no": 830,
+   "sprite_id": 830
+  },
+  {
+   "slug": "wooloo",
+   "name": "Wooloo",
+   "base_slug": "wooloo",
+   "form_slug": null,
+   "dex_no": 831,
+   "sprite_id": 831
+  },
+  {
+   "slug": "dubwool",
+   "name": "Dubwool",
+   "base_slug": "dubwool",
+   "form_slug": null,
+   "dex_no": 832,
+   "sprite_id": 832
+  },
+  {
+   "slug": "chewtle",
+   "name": "Chewtle",
+   "base_slug": "chewtle",
+   "form_slug": null,
+   "dex_no": 833,
+   "sprite_id": 833
+  },
+  {
+   "slug": "drednaw",
+   "name": "Drednaw",
+   "base_slug": "drednaw",
+   "form_slug": null,
+   "dex_no": 834,
+   "sprite_id": 834
+  },
+  {
+   "slug": "yamper",
+   "name": "Yamper",
+   "base_slug": "yamper",
+   "form_slug": null,
+   "dex_no": 835,
+   "sprite_id": 835
+  },
+  {
+   "slug": "boltund",
+   "name": "Boltund",
+   "base_slug": "boltund",
+   "form_slug": null,
+   "dex_no": 836,
+   "sprite_id": 836
+  },
+  {
+   "slug": "rolycoly",
+   "name": "Rolycoly",
+   "base_slug": "rolycoly",
+   "form_slug": null,
+   "dex_no": 837,
+   "sprite_id": 837
+  },
+  {
+   "slug": "carkol",
+   "name": "Carkol",
+   "base_slug": "carkol",
+   "form_slug": null,
+   "dex_no": 838,
+   "sprite_id": 838
+  },
+  {
+   "slug": "coalossal",
+   "name": "Coalossal",
+   "base_slug": "coalossal",
+   "form_slug": null,
+   "dex_no": 839,
+   "sprite_id": 839
+  },
+  {
+   "slug": "applin",
+   "name": "Applin",
+   "base_slug": "applin",
+   "form_slug": null,
+   "dex_no": 840,
+   "sprite_id": 840
+  },
+  {
+   "slug": "flapple",
+   "name": "Flapple",
+   "base_slug": "flapple",
+   "form_slug": null,
+   "dex_no": 841,
+   "sprite_id": 841
+  },
+  {
+   "slug": "appletun",
+   "name": "Appletun",
+   "base_slug": "appletun",
+   "form_slug": null,
+   "dex_no": 842,
+   "sprite_id": 842
+  },
+  {
+   "slug": "silicobra",
+   "name": "Silicobra",
+   "base_slug": "silicobra",
+   "form_slug": null,
+   "dex_no": 843,
+   "sprite_id": 843
+  },
+  {
+   "slug": "sandaconda",
+   "name": "Sandaconda",
+   "base_slug": "sandaconda",
+   "form_slug": null,
+   "dex_no": 844,
+   "sprite_id": 844
+  },
+  {
+   "slug": "cramorant",
+   "name": "Cramorant",
+   "base_slug": "cramorant",
+   "form_slug": null,
+   "dex_no": 845,
+   "sprite_id": 845
+  },
+  {
+   "slug": "arrokuda",
+   "name": "Arrokuda",
+   "base_slug": "arrokuda",
+   "form_slug": null,
+   "dex_no": 846,
+   "sprite_id": 846
+  },
+  {
+   "slug": "barraskewda",
+   "name": "Barraskewda",
+   "base_slug": "barraskewda",
+   "form_slug": null,
+   "dex_no": 847,
+   "sprite_id": 847
+  },
+  {
+   "slug": "toxel",
+   "name": "Toxel",
+   "base_slug": "toxel",
+   "form_slug": null,
+   "dex_no": 848,
+   "sprite_id": 848
+  },
+  {
+   "slug": "toxtricity",
+   "name": "Toxtricity",
+   "base_slug": "toxtricity",
+   "form_slug": null,
+   "dex_no": 849,
+   "sprite_id": 849
+  },
+  {
+   "slug": "toxtricity-amped",
+   "name": "Toxtricity-Amped",
+   "base_slug": "toxtricity",
+   "form_slug": "amped",
+   "dex_no": 849,
+   "sprite_id": 849
+  },
+  {
+   "slug": "toxtricity-low-key",
+   "name": "Toxtricity-Low-Key",
+   "base_slug": "toxtricity",
+   "form_slug": "low-key",
+   "dex_no": 849,
+   "sprite_id": 10184
+  },
+  {
+   "slug": "sizzlipede",
+   "name": "Sizzlipede",
+   "base_slug": "sizzlipede",
+   "form_slug": null,
+   "dex_no": 850,
+   "sprite_id": 850
+  },
+  {
+   "slug": "centiskorch",
+   "name": "Centiskorch",
+   "base_slug": "centiskorch",
+   "form_slug": null,
+   "dex_no": 851,
+   "sprite_id": 851
+  },
+  {
+   "slug": "clobbopus",
+   "name": "Clobbopus",
+   "base_slug": "clobbopus",
+   "form_slug": null,
+   "dex_no": 852,
+   "sprite_id": 852
+  },
+  {
+   "slug": "grapploct",
+   "name": "Grapploct",
+   "base_slug": "grapploct",
+   "form_slug": null,
+   "dex_no": 853,
+   "sprite_id": 853
+  },
+  {
+   "slug": "sinistea",
+   "name": "Sinistea",
+   "base_slug": "sinistea",
+   "form_slug": null,
+   "dex_no": 854,
+   "sprite_id": 854
+  },
+  {
+   "slug": "polteageist",
+   "name": "Polteageist",
+   "base_slug": "polteageist",
+   "form_slug": null,
+   "dex_no": 855,
+   "sprite_id": 855
+  },
+  {
+   "slug": "hatenna",
+   "name": "Hatenna",
+   "base_slug": "hatenna",
+   "form_slug": null,
+   "dex_no": 856,
+   "sprite_id": 856
+  },
+  {
+   "slug": "hattrem",
+   "name": "Hattrem",
+   "base_slug": "hattrem",
+   "form_slug": null,
+   "dex_no": 857,
+   "sprite_id": 857
+  },
+  {
+   "slug": "hatterene",
+   "name": "Hatterene",
+   "base_slug": "hatterene",
+   "form_slug": null,
+   "dex_no": 858,
+   "sprite_id": 858
+  },
+  {
+   "slug": "impidimp",
+   "name": "Impidimp",
+   "base_slug": "impidimp",
+   "form_slug": null,
+   "dex_no": 859,
+   "sprite_id": 859
+  },
+  {
+   "slug": "morgrem",
+   "name": "Morgrem",
+   "base_slug": "morgrem",
+   "form_slug": null,
+   "dex_no": 860,
+   "sprite_id": 860
+  },
+  {
+   "slug": "grimmsnarl",
+   "name": "Grimmsnarl",
+   "base_slug": "grimmsnarl",
+   "form_slug": null,
+   "dex_no": 861,
+   "sprite_id": 861
+  },
+  {
+   "slug": "obstagoon",
+   "name": "Obstagoon",
+   "base_slug": "obstagoon",
+   "form_slug": null,
+   "dex_no": 862,
+   "sprite_id": 862
+  },
+  {
+   "slug": "perrserker",
+   "name": "Perrserker",
+   "base_slug": "perrserker",
+   "form_slug": null,
+   "dex_no": 863,
+   "sprite_id": 863
+  },
+  {
+   "slug": "cursola",
+   "name": "Cursola",
+   "base_slug": "cursola",
+   "form_slug": null,
+   "dex_no": 864,
+   "sprite_id": 864
+  },
+  {
+   "slug": "sirfetchd",
+   "name": "Sirfetchd",
+   "base_slug": "sirfetchd",
+   "form_slug": null,
+   "dex_no": 865,
+   "sprite_id": 865
+  },
+  {
+   "slug": "mr-rime",
+   "name": "Mr-Rime",
+   "base_slug": "mr-rime",
+   "form_slug": null,
+   "dex_no": 866,
+   "sprite_id": 866
+  },
+  {
+   "slug": "runerigus",
+   "name": "Runerigus",
+   "base_slug": "runerigus",
+   "form_slug": null,
+   "dex_no": 867,
+   "sprite_id": 867
+  },
+  {
+   "slug": "milcery",
+   "name": "Milcery",
+   "base_slug": "milcery",
+   "form_slug": null,
+   "dex_no": 868,
+   "sprite_id": 868
+  },
+  {
+   "slug": "alcremie",
+   "name": "Alcremie",
+   "base_slug": "alcremie",
+   "form_slug": null,
+   "dex_no": 869,
+   "sprite_id": 869
+  },
+  {
+   "slug": "falinks",
+   "name": "Falinks",
+   "base_slug": "falinks",
+   "form_slug": null,
+   "dex_no": 870,
+   "sprite_id": 870
+  },
+  {
+   "slug": "falinks-mega",
+   "name": "Falinks-Mega",
+   "base_slug": "falinks",
+   "form_slug": "mega",
+   "dex_no": 870,
+   "sprite_id": 10303
+  },
+  {
+   "slug": "pincurchin",
+   "name": "Pincurchin",
+   "base_slug": "pincurchin",
+   "form_slug": null,
+   "dex_no": 871,
+   "sprite_id": 871
+  },
+  {
+   "slug": "snom",
+   "name": "Snom",
+   "base_slug": "snom",
+   "form_slug": null,
+   "dex_no": 872,
+   "sprite_id": 872
+  },
+  {
+   "slug": "frosmoth",
+   "name": "Frosmoth",
+   "base_slug": "frosmoth",
+   "form_slug": null,
+   "dex_no": 873,
+   "sprite_id": 873
+  },
+  {
+   "slug": "stonjourner",
+   "name": "Stonjourner",
+   "base_slug": "stonjourner",
+   "form_slug": null,
+   "dex_no": 874,
+   "sprite_id": 874
+  },
+  {
+   "slug": "eiscue",
+   "name": "Eiscue",
+   "base_slug": "eiscue",
+   "form_slug": null,
+   "dex_no": 875,
+   "sprite_id": 875
+  },
+  {
+   "slug": "eiscue-ice",
+   "name": "Eiscue-Ice",
+   "base_slug": "eiscue",
+   "form_slug": "ice",
+   "dex_no": 875,
+   "sprite_id": 875
+  },
+  {
+   "slug": "indeedee",
+   "name": "Indeedee",
+   "base_slug": "indeedee",
+   "form_slug": null,
+   "dex_no": 876,
+   "sprite_id": 876
+  },
+  {
+   "slug": "indeedee-male",
+   "name": "Indeedee-Male",
+   "base_slug": "indeedee",
+   "form_slug": "male",
+   "dex_no": 876,
+   "sprite_id": 876
+  },
+  {
+   "slug": "indeedee-female",
+   "name": "Indeedee-Female",
+   "base_slug": "indeedee",
+   "form_slug": "female",
+   "dex_no": 876,
+   "sprite_id": 10186
+  },
+  {
+   "slug": "morpeko",
+   "name": "Morpeko",
+   "base_slug": "morpeko",
+   "form_slug": null,
+   "dex_no": 877,
+   "sprite_id": 877
+  },
+  {
+   "slug": "morpeko-full-belly",
+   "name": "Morpeko-Full-Belly",
+   "base_slug": "morpeko",
+   "form_slug": "full-belly",
+   "dex_no": 877,
+   "sprite_id": 877
+  },
+  {
+   "slug": "cufant",
+   "name": "Cufant",
+   "base_slug": "cufant",
+   "form_slug": null,
+   "dex_no": 878,
+   "sprite_id": 878
+  },
+  {
+   "slug": "copperajah",
+   "name": "Copperajah",
+   "base_slug": "copperajah",
+   "form_slug": null,
+   "dex_no": 879,
+   "sprite_id": 879
+  },
+  {
+   "slug": "dracozolt",
+   "name": "Dracozolt",
+   "base_slug": "dracozolt",
+   "form_slug": null,
+   "dex_no": 880,
+   "sprite_id": 880
+  },
+  {
+   "slug": "arctozolt",
+   "name": "Arctozolt",
+   "base_slug": "arctozolt",
+   "form_slug": null,
+   "dex_no": 881,
+   "sprite_id": 881
+  },
+  {
+   "slug": "dracovish",
+   "name": "Dracovish",
+   "base_slug": "dracovish",
+   "form_slug": null,
+   "dex_no": 882,
+   "sprite_id": 882
+  },
+  {
+   "slug": "arctovish",
+   "name": "Arctovish",
+   "base_slug": "arctovish",
+   "form_slug": null,
+   "dex_no": 883,
+   "sprite_id": 883
+  },
+  {
+   "slug": "duraludon",
+   "name": "Duraludon",
+   "base_slug": "duraludon",
+   "form_slug": null,
+   "dex_no": 884,
+   "sprite_id": 884
+  },
+  {
+   "slug": "dreepy",
+   "name": "Dreepy",
+   "base_slug": "dreepy",
+   "form_slug": null,
+   "dex_no": 885,
+   "sprite_id": 885
+  },
+  {
+   "slug": "drakloak",
+   "name": "Drakloak",
+   "base_slug": "drakloak",
+   "form_slug": null,
+   "dex_no": 886,
+   "sprite_id": 886
+  },
+  {
+   "slug": "dragapult",
+   "name": "Dragapult",
+   "base_slug": "dragapult",
+   "form_slug": null,
+   "dex_no": 887,
+   "sprite_id": 887
+  },
+  {
+   "slug": "zacian",
+   "name": "Zacian",
+   "base_slug": "zacian",
+   "form_slug": null,
+   "dex_no": 888,
+   "sprite_id": 888
+  },
+  {
+   "slug": "zamazenta",
+   "name": "Zamazenta",
+   "base_slug": "zamazenta",
+   "form_slug": null,
+   "dex_no": 889,
+   "sprite_id": 889
+  },
+  {
+   "slug": "eternatus",
+   "name": "Eternatus",
+   "base_slug": "eternatus",
+   "form_slug": null,
+   "dex_no": 890,
+   "sprite_id": 890
+  },
+  {
+   "slug": "kubfu",
+   "name": "Kubfu",
+   "base_slug": "kubfu",
+   "form_slug": null,
+   "dex_no": 891,
+   "sprite_id": 891
+  },
+  {
+   "slug": "urshifu",
+   "name": "Urshifu",
+   "base_slug": "urshifu",
+   "form_slug": null,
+   "dex_no": 892,
+   "sprite_id": 892
+  },
+  {
+   "slug": "urshifu-single-strike",
+   "name": "Urshifu-Single-Strike",
+   "base_slug": "urshifu",
+   "form_slug": "single-strike",
+   "dex_no": 892,
+   "sprite_id": 892
+  },
+  {
+   "slug": "urshifu-rapid-strike",
+   "name": "Urshifu-Rapid-Strike",
+   "base_slug": "urshifu",
+   "form_slug": "rapid-strike",
+   "dex_no": 892,
+   "sprite_id": 10191
+  },
+  {
+   "slug": "zarude",
+   "name": "Zarude",
+   "base_slug": "zarude",
+   "form_slug": null,
+   "dex_no": 893,
+   "sprite_id": 893
+  },
+  {
+   "slug": "regieleki",
+   "name": "Regieleki",
+   "base_slug": "regieleki",
+   "form_slug": null,
+   "dex_no": 894,
+   "sprite_id": 894
+  },
+  {
+   "slug": "regidrago",
+   "name": "Regidrago",
+   "base_slug": "regidrago",
+   "form_slug": null,
+   "dex_no": 895,
+   "sprite_id": 895
+  },
+  {
+   "slug": "glastrier",
+   "name": "Glastrier",
+   "base_slug": "glastrier",
+   "form_slug": null,
+   "dex_no": 896,
+   "sprite_id": 896
+  },
+  {
+   "slug": "spectrier",
+   "name": "Spectrier",
+   "base_slug": "spectrier",
+   "form_slug": null,
+   "dex_no": 897,
+   "sprite_id": 897
+  },
+  {
+   "slug": "calyrex",
+   "name": "Calyrex",
+   "base_slug": "calyrex",
+   "form_slug": null,
+   "dex_no": 898,
+   "sprite_id": 898
+  },
+  {
+   "slug": "calyrex-ice",
+   "name": "Calyrex-Ice",
+   "base_slug": "calyrex",
+   "form_slug": "ice",
+   "dex_no": 898,
+   "sprite_id": 10193
+  },
+  {
+   "slug": "calyrex-shadow",
+   "name": "Calyrex-Shadow",
+   "base_slug": "calyrex",
+   "form_slug": "shadow",
+   "dex_no": 898,
+   "sprite_id": 10194
+  },
+  {
+   "slug": "wyrdeer",
+   "name": "Wyrdeer",
+   "base_slug": "wyrdeer",
+   "form_slug": null,
+   "dex_no": 899,
+   "sprite_id": 899
+  },
+  {
+   "slug": "kleavor",
+   "name": "Kleavor",
+   "base_slug": "kleavor",
+   "form_slug": null,
+   "dex_no": 900,
+   "sprite_id": 900
+  },
+  {
+   "slug": "ursaluna",
+   "name": "Ursaluna",
+   "base_slug": "ursaluna",
+   "form_slug": null,
+   "dex_no": 901,
+   "sprite_id": 901
+  },
+  {
+   "slug": "ursaluna-bloodmoon",
+   "name": "Ursaluna-Bloodmoon",
+   "base_slug": "ursaluna",
+   "form_slug": "bloodmoon",
+   "dex_no": 901,
+   "sprite_id": 10272
+  },
+  {
+   "slug": "basculegion",
+   "name": "Basculegion",
+   "base_slug": "basculegion",
+   "form_slug": null,
+   "dex_no": 902,
+   "sprite_id": 902
+  },
+  {
+   "slug": "basculegion-male",
+   "name": "Basculegion-Male",
+   "base_slug": "basculegion",
+   "form_slug": "male",
+   "dex_no": 902,
+   "sprite_id": 902
+  },
+  {
+   "slug": "basculegion-female",
+   "name": "Basculegion-Female",
+   "base_slug": "basculegion",
+   "form_slug": "female",
+   "dex_no": 902,
+   "sprite_id": 10248
+  },
+  {
+   "slug": "sneasler",
+   "name": "Sneasler",
+   "base_slug": "sneasler",
+   "form_slug": null,
+   "dex_no": 903,
+   "sprite_id": 903
+  },
+  {
+   "slug": "overqwil",
+   "name": "Overqwil",
+   "base_slug": "overqwil",
+   "form_slug": null,
+   "dex_no": 904,
+   "sprite_id": 904
+  },
+  {
+   "slug": "enamorus",
+   "name": "Enamorus",
+   "base_slug": "enamorus",
+   "form_slug": null,
+   "dex_no": 905,
+   "sprite_id": 905
+  },
+  {
+   "slug": "enamorus-incarnate",
+   "name": "Enamorus-Incarnate",
+   "base_slug": "enamorus",
+   "form_slug": "incarnate",
+   "dex_no": 905,
+   "sprite_id": 905
+  },
+  {
+   "slug": "enamorus-therian",
+   "name": "Enamorus-Therian",
+   "base_slug": "enamorus",
+   "form_slug": "therian",
+   "dex_no": 905,
+   "sprite_id": 10249
+  },
+  {
+   "slug": "sprigatito",
+   "name": "Sprigatito",
+   "base_slug": "sprigatito",
+   "form_slug": null,
+   "dex_no": 906,
+   "sprite_id": 906
+  },
+  {
+   "slug": "floragato",
+   "name": "Floragato",
+   "base_slug": "floragato",
+   "form_slug": null,
+   "dex_no": 907,
+   "sprite_id": 907
+  },
+  {
+   "slug": "meowscarada",
+   "name": "Meowscarada",
+   "base_slug": "meowscarada",
+   "form_slug": null,
+   "dex_no": 908,
+   "sprite_id": 908
+  },
+  {
+   "slug": "fuecoco",
+   "name": "Fuecoco",
+   "base_slug": "fuecoco",
+   "form_slug": null,
+   "dex_no": 909,
+   "sprite_id": 909
+  },
+  {
+   "slug": "crocalor",
+   "name": "Crocalor",
+   "base_slug": "crocalor",
+   "form_slug": null,
+   "dex_no": 910,
+   "sprite_id": 910
+  },
+  {
+   "slug": "skeledirge",
+   "name": "Skeledirge",
+   "base_slug": "skeledirge",
+   "form_slug": null,
+   "dex_no": 911,
+   "sprite_id": 911
+  },
+  {
+   "slug": "quaxly",
+   "name": "Quaxly",
+   "base_slug": "quaxly",
+   "form_slug": null,
+   "dex_no": 912,
+   "sprite_id": 912
+  },
+  {
+   "slug": "quaxwell",
+   "name": "Quaxwell",
+   "base_slug": "quaxwell",
+   "form_slug": null,
+   "dex_no": 913,
+   "sprite_id": 913
+  },
+  {
+   "slug": "quaquaval",
+   "name": "Quaquaval",
+   "base_slug": "quaquaval",
+   "form_slug": null,
+   "dex_no": 914,
+   "sprite_id": 914
+  },
+  {
+   "slug": "lechonk",
+   "name": "Lechonk",
+   "base_slug": "lechonk",
+   "form_slug": null,
+   "dex_no": 915,
+   "sprite_id": 915
+  },
+  {
+   "slug": "oinkologne",
+   "name": "Oinkologne",
+   "base_slug": "oinkologne",
+   "form_slug": null,
+   "dex_no": 916,
+   "sprite_id": 916
+  },
+  {
+   "slug": "oinkologne-male",
+   "name": "Oinkologne-Male",
+   "base_slug": "oinkologne",
+   "form_slug": "male",
+   "dex_no": 916,
+   "sprite_id": 916
+  },
+  {
+   "slug": "oinkologne-female",
+   "name": "Oinkologne-Female",
+   "base_slug": "oinkologne",
+   "form_slug": "female",
+   "dex_no": 916,
+   "sprite_id": 10254
+  },
+  {
+   "slug": "tarountula",
+   "name": "Tarountula",
+   "base_slug": "tarountula",
+   "form_slug": null,
+   "dex_no": 917,
+   "sprite_id": 917
+  },
+  {
+   "slug": "spidops",
+   "name": "Spidops",
+   "base_slug": "spidops",
+   "form_slug": null,
+   "dex_no": 918,
+   "sprite_id": 918
+  },
+  {
+   "slug": "nymble",
+   "name": "Nymble",
+   "base_slug": "nymble",
+   "form_slug": null,
+   "dex_no": 919,
+   "sprite_id": 919
+  },
+  {
+   "slug": "lokix",
+   "name": "Lokix",
+   "base_slug": "lokix",
+   "form_slug": null,
+   "dex_no": 920,
+   "sprite_id": 920
+  },
+  {
+   "slug": "pawmi",
+   "name": "Pawmi",
+   "base_slug": "pawmi",
+   "form_slug": null,
+   "dex_no": 921,
+   "sprite_id": 921
+  },
+  {
+   "slug": "pawmo",
+   "name": "Pawmo",
+   "base_slug": "pawmo",
+   "form_slug": null,
+   "dex_no": 922,
+   "sprite_id": 922
+  },
+  {
+   "slug": "pawmot",
+   "name": "Pawmot",
+   "base_slug": "pawmot",
+   "form_slug": null,
+   "dex_no": 923,
+   "sprite_id": 923
+  },
+  {
+   "slug": "tandemaus",
+   "name": "Tandemaus",
+   "base_slug": "tandemaus",
+   "form_slug": null,
+   "dex_no": 924,
+   "sprite_id": 924
+  },
+  {
+   "slug": "maushold",
+   "name": "Maushold",
+   "base_slug": "maushold",
+   "form_slug": null,
+   "dex_no": 925,
+   "sprite_id": 925
+  },
+  {
+   "slug": "maushold-family-of-four",
+   "name": "Maushold-Family-Of-Four",
+   "base_slug": "maushold",
+   "form_slug": "family-of-four",
+   "dex_no": 925,
+   "sprite_id": 925
+  },
+  {
+   "slug": "maushold-family-of-three",
+   "name": "Maushold-Family-Of-Three",
+   "base_slug": "maushold",
+   "form_slug": "family-of-three",
+   "dex_no": 925,
+   "sprite_id": 10257
+  },
+  {
+   "slug": "fidough",
+   "name": "Fidough",
+   "base_slug": "fidough",
+   "form_slug": null,
+   "dex_no": 926,
+   "sprite_id": 926
+  },
+  {
+   "slug": "dachsbun",
+   "name": "Dachsbun",
+   "base_slug": "dachsbun",
+   "form_slug": null,
+   "dex_no": 927,
+   "sprite_id": 927
+  },
+  {
+   "slug": "smoliv",
+   "name": "Smoliv",
+   "base_slug": "smoliv",
+   "form_slug": null,
+   "dex_no": 928,
+   "sprite_id": 928
+  },
+  {
+   "slug": "dolliv",
+   "name": "Dolliv",
+   "base_slug": "dolliv",
+   "form_slug": null,
+   "dex_no": 929,
+   "sprite_id": 929
+  },
+  {
+   "slug": "arboliva",
+   "name": "Arboliva",
+   "base_slug": "arboliva",
+   "form_slug": null,
+   "dex_no": 930,
+   "sprite_id": 930
+  },
+  {
+   "slug": "squawkabilly",
+   "name": "Squawkabilly",
+   "base_slug": "squawkabilly",
+   "form_slug": null,
+   "dex_no": 931,
+   "sprite_id": 931
+  },
+  {
+   "slug": "squawkabilly-green-plumage",
+   "name": "Squawkabilly-Green-Plumage",
+   "base_slug": "squawkabilly",
+   "form_slug": "green-plumage",
+   "dex_no": 931,
+   "sprite_id": 931
+  },
+  {
+   "slug": "squawkabilly-blue-plumage",
+   "name": "Squawkabilly-Blue-Plumage",
+   "base_slug": "squawkabilly",
+   "form_slug": "blue-plumage",
+   "dex_no": 931,
+   "sprite_id": 10260
+  },
+  {
+   "slug": "squawkabilly-yellow-plumage",
+   "name": "Squawkabilly-Yellow-Plumage",
+   "base_slug": "squawkabilly",
+   "form_slug": "yellow-plumage",
+   "dex_no": 931,
+   "sprite_id": 10261
+  },
+  {
+   "slug": "squawkabilly-white-plumage",
+   "name": "Squawkabilly-White-Plumage",
+   "base_slug": "squawkabilly",
+   "form_slug": "white-plumage",
+   "dex_no": 931,
+   "sprite_id": 10262
+  },
+  {
+   "slug": "nacli",
+   "name": "Nacli",
+   "base_slug": "nacli",
+   "form_slug": null,
+   "dex_no": 932,
+   "sprite_id": 932
+  },
+  {
+   "slug": "naclstack",
+   "name": "Naclstack",
+   "base_slug": "naclstack",
+   "form_slug": null,
+   "dex_no": 933,
+   "sprite_id": 933
+  },
+  {
+   "slug": "garganacl",
+   "name": "Garganacl",
+   "base_slug": "garganacl",
+   "form_slug": null,
+   "dex_no": 934,
+   "sprite_id": 934
+  },
+  {
+   "slug": "charcadet",
+   "name": "Charcadet",
+   "base_slug": "charcadet",
+   "form_slug": null,
+   "dex_no": 935,
+   "sprite_id": 935
+  },
+  {
+   "slug": "armarouge",
+   "name": "Armarouge",
+   "base_slug": "armarouge",
+   "form_slug": null,
+   "dex_no": 936,
+   "sprite_id": 936
+  },
+  {
+   "slug": "ceruledge",
+   "name": "Ceruledge",
+   "base_slug": "ceruledge",
+   "form_slug": null,
+   "dex_no": 937,
+   "sprite_id": 937
+  },
+  {
+   "slug": "tadbulb",
+   "name": "Tadbulb",
+   "base_slug": "tadbulb",
+   "form_slug": null,
+   "dex_no": 938,
+   "sprite_id": 938
+  },
+  {
+   "slug": "bellibolt",
+   "name": "Bellibolt",
+   "base_slug": "bellibolt",
+   "form_slug": null,
+   "dex_no": 939,
+   "sprite_id": 939
+  },
+  {
+   "slug": "wattrel",
+   "name": "Wattrel",
+   "base_slug": "wattrel",
+   "form_slug": null,
+   "dex_no": 940,
+   "sprite_id": 940
+  },
+  {
+   "slug": "kilowattrel",
+   "name": "Kilowattrel",
+   "base_slug": "kilowattrel",
+   "form_slug": null,
+   "dex_no": 941,
+   "sprite_id": 941
+  },
+  {
+   "slug": "maschiff",
+   "name": "Maschiff",
+   "base_slug": "maschiff",
+   "form_slug": null,
+   "dex_no": 942,
+   "sprite_id": 942
+  },
+  {
+   "slug": "mabosstiff",
+   "name": "Mabosstiff",
+   "base_slug": "mabosstiff",
+   "form_slug": null,
+   "dex_no": 943,
+   "sprite_id": 943
+  },
+  {
+   "slug": "shroodle",
+   "name": "Shroodle",
+   "base_slug": "shroodle",
+   "form_slug": null,
+   "dex_no": 944,
+   "sprite_id": 944
+  },
+  {
+   "slug": "grafaiai",
+   "name": "Grafaiai",
+   "base_slug": "grafaiai",
+   "form_slug": null,
+   "dex_no": 945,
+   "sprite_id": 945
+  },
+  {
+   "slug": "bramblin",
+   "name": "Bramblin",
+   "base_slug": "bramblin",
+   "form_slug": null,
+   "dex_no": 946,
+   "sprite_id": 946
+  },
+  {
+   "slug": "brambleghast",
+   "name": "Brambleghast",
+   "base_slug": "brambleghast",
+   "form_slug": null,
+   "dex_no": 947,
+   "sprite_id": 947
+  },
+  {
+   "slug": "toedscool",
+   "name": "Toedscool",
+   "base_slug": "toedscool",
+   "form_slug": null,
+   "dex_no": 948,
+   "sprite_id": 948
+  },
+  {
+   "slug": "toedscruel",
+   "name": "Toedscruel",
+   "base_slug": "toedscruel",
+   "form_slug": null,
+   "dex_no": 949,
+   "sprite_id": 949
+  },
+  {
+   "slug": "klawf",
+   "name": "Klawf",
+   "base_slug": "klawf",
+   "form_slug": null,
+   "dex_no": 950,
+   "sprite_id": 950
+  },
+  {
+   "slug": "capsakid",
+   "name": "Capsakid",
+   "base_slug": "capsakid",
+   "form_slug": null,
+   "dex_no": 951,
+   "sprite_id": 951
+  },
+  {
+   "slug": "scovillain",
+   "name": "Scovillain",
+   "base_slug": "scovillain",
+   "form_slug": null,
+   "dex_no": 952,
+   "sprite_id": 952
+  },
+  {
+   "slug": "scovillain-mega",
+   "name": "Scovillain-Mega",
+   "base_slug": "scovillain",
+   "form_slug": "mega",
+   "dex_no": 952,
+   "sprite_id": 10320
+  },
+  {
+   "slug": "rellor",
+   "name": "Rellor",
+   "base_slug": "rellor",
+   "form_slug": null,
+   "dex_no": 953,
+   "sprite_id": 953
+  },
+  {
+   "slug": "rabsca",
+   "name": "Rabsca",
+   "base_slug": "rabsca",
+   "form_slug": null,
+   "dex_no": 954,
+   "sprite_id": 954
+  },
+  {
+   "slug": "flittle",
+   "name": "Flittle",
+   "base_slug": "flittle",
+   "form_slug": null,
+   "dex_no": 955,
+   "sprite_id": 955
+  },
+  {
+   "slug": "espathra",
+   "name": "Espathra",
+   "base_slug": "espathra",
+   "form_slug": null,
+   "dex_no": 956,
+   "sprite_id": 956
+  },
+  {
+   "slug": "tinkatink",
+   "name": "Tinkatink",
+   "base_slug": "tinkatink",
+   "form_slug": null,
+   "dex_no": 957,
+   "sprite_id": 957
+  },
+  {
+   "slug": "tinkatuff",
+   "name": "Tinkatuff",
+   "base_slug": "tinkatuff",
+   "form_slug": null,
+   "dex_no": 958,
+   "sprite_id": 958
+  },
+  {
+   "slug": "tinkaton",
+   "name": "Tinkaton",
+   "base_slug": "tinkaton",
+   "form_slug": null,
+   "dex_no": 959,
+   "sprite_id": 959
+  },
+  {
+   "slug": "wiglett",
+   "name": "Wiglett",
+   "base_slug": "wiglett",
+   "form_slug": null,
+   "dex_no": 960,
+   "sprite_id": 960
+  },
+  {
+   "slug": "wugtrio",
+   "name": "Wugtrio",
+   "base_slug": "wugtrio",
+   "form_slug": null,
+   "dex_no": 961,
+   "sprite_id": 961
+  },
+  {
+   "slug": "bombirdier",
+   "name": "Bombirdier",
+   "base_slug": "bombirdier",
+   "form_slug": null,
+   "dex_no": 962,
+   "sprite_id": 962
+  },
+  {
+   "slug": "finizen",
+   "name": "Finizen",
+   "base_slug": "finizen",
+   "form_slug": null,
+   "dex_no": 963,
+   "sprite_id": 963
+  },
+  {
+   "slug": "palafin",
+   "name": "Palafin",
+   "base_slug": "palafin",
+   "form_slug": null,
+   "dex_no": 964,
+   "sprite_id": 964
+  },
+  {
+   "slug": "palafin-zero",
+   "name": "Palafin-Zero",
+   "base_slug": "palafin",
+   "form_slug": "zero",
+   "dex_no": 964,
+   "sprite_id": 964
+  },
+  {
+   "slug": "varoom",
+   "name": "Varoom",
+   "base_slug": "varoom",
+   "form_slug": null,
+   "dex_no": 965,
+   "sprite_id": 965
+  },
+  {
+   "slug": "revavroom",
+   "name": "Revavroom",
+   "base_slug": "revavroom",
+   "form_slug": null,
+   "dex_no": 966,
+   "sprite_id": 966
+  },
+  {
+   "slug": "cyclizar",
+   "name": "Cyclizar",
+   "base_slug": "cyclizar",
+   "form_slug": null,
+   "dex_no": 967,
+   "sprite_id": 967
+  },
+  {
+   "slug": "orthworm",
+   "name": "Orthworm",
+   "base_slug": "orthworm",
+   "form_slug": null,
+   "dex_no": 968,
+   "sprite_id": 968
+  },
+  {
+   "slug": "glimmet",
+   "name": "Glimmet",
+   "base_slug": "glimmet",
+   "form_slug": null,
+   "dex_no": 969,
+   "sprite_id": 969
+  },
+  {
+   "slug": "glimmora",
+   "name": "Glimmora",
+   "base_slug": "glimmora",
+   "form_slug": null,
+   "dex_no": 970,
+   "sprite_id": 970
+  },
+  {
+   "slug": "glimmora-mega",
+   "name": "Glimmora-Mega",
+   "base_slug": "glimmora",
+   "form_slug": "mega",
+   "dex_no": 970,
+   "sprite_id": 10321
+  },
+  {
+   "slug": "greavard",
+   "name": "Greavard",
+   "base_slug": "greavard",
+   "form_slug": null,
+   "dex_no": 971,
+   "sprite_id": 971
+  },
+  {
+   "slug": "houndstone",
+   "name": "Houndstone",
+   "base_slug": "houndstone",
+   "form_slug": null,
+   "dex_no": 972,
+   "sprite_id": 972
+  },
+  {
+   "slug": "flamigo",
+   "name": "Flamigo",
+   "base_slug": "flamigo",
+   "form_slug": null,
+   "dex_no": 973,
+   "sprite_id": 973
+  },
+  {
+   "slug": "cetoddle",
+   "name": "Cetoddle",
+   "base_slug": "cetoddle",
+   "form_slug": null,
+   "dex_no": 974,
+   "sprite_id": 974
+  },
+  {
+   "slug": "cetitan",
+   "name": "Cetitan",
+   "base_slug": "cetitan",
+   "form_slug": null,
+   "dex_no": 975,
+   "sprite_id": 975
+  },
+  {
+   "slug": "veluza",
+   "name": "Veluza",
+   "base_slug": "veluza",
+   "form_slug": null,
+   "dex_no": 976,
+   "sprite_id": 976
+  },
+  {
+   "slug": "dondozo",
+   "name": "Dondozo",
+   "base_slug": "dondozo",
+   "form_slug": null,
+   "dex_no": 977,
+   "sprite_id": 977
+  },
+  {
+   "slug": "tatsugiri",
+   "name": "Tatsugiri",
+   "base_slug": "tatsugiri",
+   "form_slug": null,
+   "dex_no": 978,
+   "sprite_id": 978
+  },
+  {
+   "slug": "tatsugiri-curly",
+   "name": "Tatsugiri-Curly",
+   "base_slug": "tatsugiri",
+   "form_slug": "curly",
+   "dex_no": 978,
+   "sprite_id": 978
+  },
+  {
+   "slug": "tatsugiri-droopy",
+   "name": "Tatsugiri-Droopy",
+   "base_slug": "tatsugiri",
+   "form_slug": "droopy",
+   "dex_no": 978,
+   "sprite_id": 10258
+  },
+  {
+   "slug": "tatsugiri-stretchy",
+   "name": "Tatsugiri-Stretchy",
+   "base_slug": "tatsugiri",
+   "form_slug": "stretchy",
+   "dex_no": 978,
+   "sprite_id": 10259
+  },
+  {
+   "slug": "tatsugiri-curly-mega",
+   "name": "Tatsugiri-Curly-Mega",
+   "base_slug": "tatsugiri",
+   "form_slug": "curly-mega",
+   "dex_no": 978,
+   "sprite_id": 10322
+  },
+  {
+   "slug": "tatsugiri-droopy-mega",
+   "name": "Tatsugiri-Droopy-Mega",
+   "base_slug": "tatsugiri",
+   "form_slug": "droopy-mega",
+   "dex_no": 978,
+   "sprite_id": 10323
+  },
+  {
+   "slug": "tatsugiri-stretchy-mega",
+   "name": "Tatsugiri-Stretchy-Mega",
+   "base_slug": "tatsugiri",
+   "form_slug": "stretchy-mega",
+   "dex_no": 978,
+   "sprite_id": 10324
+  },
+  {
+   "slug": "annihilape",
+   "name": "Annihilape",
+   "base_slug": "annihilape",
+   "form_slug": null,
+   "dex_no": 979,
+   "sprite_id": 979
+  },
+  {
+   "slug": "clodsire",
+   "name": "Clodsire",
+   "base_slug": "clodsire",
+   "form_slug": null,
+   "dex_no": 980,
+   "sprite_id": 980
+  },
+  {
+   "slug": "farigiraf",
+   "name": "Farigiraf",
+   "base_slug": "farigiraf",
+   "form_slug": null,
+   "dex_no": 981,
+   "sprite_id": 981
+  },
+  {
+   "slug": "dudunsparce",
+   "name": "Dudunsparce",
+   "base_slug": "dudunsparce",
+   "form_slug": null,
+   "dex_no": 982,
+   "sprite_id": 982
+  },
+  {
+   "slug": "dudunsparce-two-segment",
+   "name": "Dudunsparce-Two-Segment",
+   "base_slug": "dudunsparce",
+   "form_slug": "two-segment",
+   "dex_no": 982,
+   "sprite_id": 982
+  },
+  {
+   "slug": "kingambit",
+   "name": "Kingambit",
+   "base_slug": "kingambit",
+   "form_slug": null,
+   "dex_no": 983,
+   "sprite_id": 983
+  },
+  {
+   "slug": "great-tusk",
+   "name": "Great-Tusk",
+   "base_slug": "great-tusk",
+   "form_slug": null,
+   "dex_no": 984,
+   "sprite_id": 984
+  },
+  {
+   "slug": "scream-tail",
+   "name": "Scream-Tail",
+   "base_slug": "scream-tail",
+   "form_slug": null,
+   "dex_no": 985,
+   "sprite_id": 985
+  },
+  {
+   "slug": "brute-bonnet",
+   "name": "Brute-Bonnet",
+   "base_slug": "brute-bonnet",
+   "form_slug": null,
+   "dex_no": 986,
+   "sprite_id": 986
+  },
+  {
+   "slug": "flutter-mane",
+   "name": "Flutter-Mane",
+   "base_slug": "flutter-mane",
+   "form_slug": null,
+   "dex_no": 987,
+   "sprite_id": 987
+  },
+  {
+   "slug": "slither-wing",
+   "name": "Slither-Wing",
+   "base_slug": "slither-wing",
+   "form_slug": null,
+   "dex_no": 988,
+   "sprite_id": 988
+  },
+  {
+   "slug": "sandy-shocks",
+   "name": "Sandy-Shocks",
+   "base_slug": "sandy-shocks",
+   "form_slug": null,
+   "dex_no": 989,
+   "sprite_id": 989
+  },
+  {
+   "slug": "iron-treads",
+   "name": "Iron-Treads",
+   "base_slug": "iron-treads",
+   "form_slug": null,
+   "dex_no": 990,
+   "sprite_id": 990
+  },
+  {
+   "slug": "iron-bundle",
+   "name": "Iron-Bundle",
+   "base_slug": "iron-bundle",
+   "form_slug": null,
+   "dex_no": 991,
+   "sprite_id": 991
+  },
+  {
+   "slug": "iron-hands",
+   "name": "Iron-Hands",
+   "base_slug": "iron-hands",
+   "form_slug": null,
+   "dex_no": 992,
+   "sprite_id": 992
+  },
+  {
+   "slug": "iron-jugulis",
+   "name": "Iron-Jugulis",
+   "base_slug": "iron-jugulis",
+   "form_slug": null,
+   "dex_no": 993,
+   "sprite_id": 993
+  },
+  {
+   "slug": "iron-moth",
+   "name": "Iron-Moth",
+   "base_slug": "iron-moth",
+   "form_slug": null,
+   "dex_no": 994,
+   "sprite_id": 994
+  },
+  {
+   "slug": "iron-thorns",
+   "name": "Iron-Thorns",
+   "base_slug": "iron-thorns",
+   "form_slug": null,
+   "dex_no": 995,
+   "sprite_id": 995
+  },
+  {
+   "slug": "frigibax",
+   "name": "Frigibax",
+   "base_slug": "frigibax",
+   "form_slug": null,
+   "dex_no": 996,
+   "sprite_id": 996
+  },
+  {
+   "slug": "arctibax",
+   "name": "Arctibax",
+   "base_slug": "arctibax",
+   "form_slug": null,
+   "dex_no": 997,
+   "sprite_id": 997
+  },
+  {
+   "slug": "baxcalibur",
+   "name": "Baxcalibur",
+   "base_slug": "baxcalibur",
+   "form_slug": null,
+   "dex_no": 998,
+   "sprite_id": 998
+  },
+  {
+   "slug": "baxcalibur-mega",
+   "name": "Baxcalibur-Mega",
+   "base_slug": "baxcalibur",
+   "form_slug": "mega",
+   "dex_no": 998,
+   "sprite_id": 10325
+  },
+  {
+   "slug": "gimmighoul",
+   "name": "Gimmighoul",
+   "base_slug": "gimmighoul",
+   "form_slug": null,
+   "dex_no": 999,
+   "sprite_id": 999
+  },
+  {
+   "slug": "gholdengo",
+   "name": "Gholdengo",
+   "base_slug": "gholdengo",
+   "form_slug": null,
+   "dex_no": 1000,
+   "sprite_id": 1000
+  },
+  {
+   "slug": "wo-chien",
+   "name": "Wo-Chien",
+   "base_slug": "wo-chien",
+   "form_slug": null,
+   "dex_no": 1001,
+   "sprite_id": 1001
+  },
+  {
+   "slug": "chien-pao",
+   "name": "Chien-Pao",
+   "base_slug": "chien-pao",
+   "form_slug": null,
+   "dex_no": 1002,
+   "sprite_id": 1002
+  },
+  {
+   "slug": "ting-lu",
+   "name": "Ting-Lu",
+   "base_slug": "ting-lu",
+   "form_slug": null,
+   "dex_no": 1003,
+   "sprite_id": 1003
+  },
+  {
+   "slug": "chi-yu",
+   "name": "Chi-Yu",
+   "base_slug": "chi-yu",
+   "form_slug": null,
+   "dex_no": 1004,
+   "sprite_id": 1004
+  },
+  {
+   "slug": "roaring-moon",
+   "name": "Roaring-Moon",
+   "base_slug": "roaring-moon",
+   "form_slug": null,
+   "dex_no": 1005,
+   "sprite_id": 1005
+  },
+  {
+   "slug": "iron-valiant",
+   "name": "Iron-Valiant",
+   "base_slug": "iron-valiant",
+   "form_slug": null,
+   "dex_no": 1006,
+   "sprite_id": 1006
+  },
+  {
+   "slug": "koraidon",
+   "name": "Koraidon",
+   "base_slug": "koraidon",
+   "form_slug": null,
+   "dex_no": 1007,
+   "sprite_id": 1007
+  },
+  {
+   "slug": "koraidon-limited-build",
+   "name": "Koraidon-Limited-Build",
+   "base_slug": "koraidon",
+   "form_slug": "limited-build",
+   "dex_no": 1007,
+   "sprite_id": 10264
+  },
+  {
+   "slug": "koraidon-sprinting-build",
+   "name": "Koraidon-Sprinting-Build",
+   "base_slug": "koraidon",
+   "form_slug": "sprinting-build",
+   "dex_no": 1007,
+   "sprite_id": 10265
+  },
+  {
+   "slug": "koraidon-swimming-build",
+   "name": "Koraidon-Swimming-Build",
+   "base_slug": "koraidon",
+   "form_slug": "swimming-build",
+   "dex_no": 1007,
+   "sprite_id": 10266
+  },
+  {
+   "slug": "koraidon-gliding-build",
+   "name": "Koraidon-Gliding-Build",
+   "base_slug": "koraidon",
+   "form_slug": "gliding-build",
+   "dex_no": 1007,
+   "sprite_id": 10267
+  },
+  {
+   "slug": "miraidon",
+   "name": "Miraidon",
+   "base_slug": "miraidon",
+   "form_slug": null,
+   "dex_no": 1008,
+   "sprite_id": 1008
+  },
+  {
+   "slug": "miraidon-low-power-mode",
+   "name": "Miraidon-Low-Power-Mode",
+   "base_slug": "miraidon",
+   "form_slug": "low-power-mode",
+   "dex_no": 1008,
+   "sprite_id": 10268
+  },
+  {
+   "slug": "miraidon-drive-mode",
+   "name": "Miraidon-Drive-Mode",
+   "base_slug": "miraidon",
+   "form_slug": "drive-mode",
+   "dex_no": 1008,
+   "sprite_id": 10269
+  },
+  {
+   "slug": "miraidon-aquatic-mode",
+   "name": "Miraidon-Aquatic-Mode",
+   "base_slug": "miraidon",
+   "form_slug": "aquatic-mode",
+   "dex_no": 1008,
+   "sprite_id": 10270
+  },
+  {
+   "slug": "miraidon-glide-mode",
+   "name": "Miraidon-Glide-Mode",
+   "base_slug": "miraidon",
+   "form_slug": "glide-mode",
+   "dex_no": 1008,
+   "sprite_id": 10271
+  },
+  {
+   "slug": "walking-wake",
+   "name": "Walking-Wake",
+   "base_slug": "walking-wake",
+   "form_slug": null,
+   "dex_no": 1009,
+   "sprite_id": 1009
+  },
+  {
+   "slug": "iron-leaves",
+   "name": "Iron-Leaves",
+   "base_slug": "iron-leaves",
+   "form_slug": null,
+   "dex_no": 1010,
+   "sprite_id": 1010
+  },
+  {
+   "slug": "dipplin",
+   "name": "Dipplin",
+   "base_slug": "dipplin",
+   "form_slug": null,
+   "dex_no": 1011,
+   "sprite_id": 1011
+  },
+  {
+   "slug": "poltchageist",
+   "name": "Poltchageist",
+   "base_slug": "poltchageist",
+   "form_slug": null,
+   "dex_no": 1012,
+   "sprite_id": 1012
+  },
+  {
+   "slug": "sinistcha",
+   "name": "Sinistcha",
+   "base_slug": "sinistcha",
+   "form_slug": null,
+   "dex_no": 1013,
+   "sprite_id": 1013
+  },
+  {
+   "slug": "okidogi",
+   "name": "Okidogi",
+   "base_slug": "okidogi",
+   "form_slug": null,
+   "dex_no": 1014,
+   "sprite_id": 1014
+  },
+  {
+   "slug": "munkidori",
+   "name": "Munkidori",
+   "base_slug": "munkidori",
+   "form_slug": null,
+   "dex_no": 1015,
+   "sprite_id": 1015
+  },
+  {
+   "slug": "fezandipiti",
+   "name": "Fezandipiti",
+   "base_slug": "fezandipiti",
+   "form_slug": null,
+   "dex_no": 1016,
+   "sprite_id": 1016
+  },
+  {
+   "slug": "ogerpon",
+   "name": "Ogerpon",
+   "base_slug": "ogerpon",
+   "form_slug": null,
+   "dex_no": 1017,
+   "sprite_id": 1017
+  },
+  {
+   "slug": "ogerpon-wellspring-mask",
+   "name": "Ogerpon-Wellspring-Mask",
+   "base_slug": "ogerpon",
+   "form_slug": "wellspring-mask",
+   "dex_no": 1017,
+   "sprite_id": 10273
+  },
+  {
+   "slug": "ogerpon-hearthflame-mask",
+   "name": "Ogerpon-Hearthflame-Mask",
+   "base_slug": "ogerpon",
+   "form_slug": "hearthflame-mask",
+   "dex_no": 1017,
+   "sprite_id": 10274
+  },
+  {
+   "slug": "ogerpon-cornerstone-mask",
+   "name": "Ogerpon-Cornerstone-Mask",
+   "base_slug": "ogerpon",
+   "form_slug": "cornerstone-mask",
+   "dex_no": 1017,
+   "sprite_id": 10275
+  },
+  {
+   "slug": "archaludon",
+   "name": "Archaludon",
+   "base_slug": "archaludon",
+   "form_slug": null,
+   "dex_no": 1018,
+   "sprite_id": 1018
+  },
+  {
+   "slug": "hydrapple",
+   "name": "Hydrapple",
+   "base_slug": "hydrapple",
+   "form_slug": null,
+   "dex_no": 1019,
+   "sprite_id": 1019
+  },
+  {
+   "slug": "gouging-fire",
+   "name": "Gouging-Fire",
+   "base_slug": "gouging-fire",
+   "form_slug": null,
+   "dex_no": 1020,
+   "sprite_id": 1020
+  },
+  {
+   "slug": "raging-bolt",
+   "name": "Raging-Bolt",
+   "base_slug": "raging-bolt",
+   "form_slug": null,
+   "dex_no": 1021,
+   "sprite_id": 1021
+  },
+  {
+   "slug": "iron-boulder",
+   "name": "Iron-Boulder",
+   "base_slug": "iron-boulder",
+   "form_slug": null,
+   "dex_no": 1022,
+   "sprite_id": 1022
+  },
+  {
+   "slug": "iron-crown",
+   "name": "Iron-Crown",
+   "base_slug": "iron-crown",
+   "form_slug": null,
+   "dex_no": 1023,
+   "sprite_id": 1023
+  },
+  {
+   "slug": "terapagos",
+   "name": "Terapagos",
+   "base_slug": "terapagos",
+   "form_slug": null,
+   "dex_no": 1024,
+   "sprite_id": 1024
+  },
+  {
+   "slug": "pecharunt",
+   "name": "Pecharunt",
+   "base_slug": "pecharunt",
+   "form_slug": null,
+   "dex_no": 1025,
+   "sprite_id": 1025
+  }
+ ]
+}

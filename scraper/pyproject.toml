@@ -1,0 +1,19 @@
+[project]
+name = "champions-ingest"
+version = "0.1.0"
+description = "Ingestion pipeline for Pokemon Champions team data"
+requires-python = ">=3.11"
+# Depends on the backend package for the SQLAlchemy models, so schema drift
+# between the API and the ingestion pipeline is impossible.
+dependencies = [
+    "champions-api",
+    "sqlalchemy>=2.0.36",
+    "psycopg[binary]>=3.2",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["champions_ingest*"]
