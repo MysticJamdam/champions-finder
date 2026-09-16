@@ -3,6 +3,7 @@ import { useQuery } from "@tanstack/react-query";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { PokemonSprite } from "@/components/PokemonSprite";
 import { fetchTeam } from "@/lib/api";
+import { useFormat } from "@/lib/useFormat";
 import { cn, formatDate } from "@/lib/utils";
 import {
   SP_PER_STAT_MAX,
@@ -15,17 +16,24 @@ import {
 export function TeamPage() {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
+  const { format, current } = useFormat();
   const { data: team, isLoading, isError } = useQuery({
-    queryKey: ["team", id],
-    queryFn: () => fetchTeam(Number(id)),
-    enabled: Boolean(id),
+    queryKey: ["team", format, id],
+    queryFn: () => fetchTeam(format!, Number(id)),
+    enabled: Boolean(id) && Boolean(format),
   });
 
   if (isLoading) {
     return <div className="p-10 text-center text-sm text-base-400">Loading…</div>;
   }
   if (isError || !team) {
-    return <div className="p-10 text-center text-sm text-accent-400">Team not found.</div>;
+    // Naming the regulation matters: each ships its own corpus, so a team from
+    // one is genuinely absent from the other rather than missing outright.
+    return (
+      <div className="p-10 text-center text-sm text-accent-400">
+        Team not found{current ? ` in ${current.name}` : ""}.
+      </div>
+    );
   }
 
   return (

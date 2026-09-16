@@ -1,0 +1,4 @@
+{
+ "current": "reg-mc",
+ "note": "The regulation the app is scoped to. Everything defaults to it: the API, ingestion, the tools, and which section the frontend opens on. Changing it here is the whole change; ACTIVE_FORMAT in .env overrides it for one machine. The list of regulations is not written here \u2014 it is whichever <key>.json files exist beside this one."
+}

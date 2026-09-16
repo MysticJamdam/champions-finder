@@ -31,6 +31,8 @@ import re
 from collections.abc import Iterator
 from datetime import datetime
 
+from champions_api.formats import source_config
+
 from ..core.cache import DocumentCache
 from ..core.models import NormalizedMember, NormalizedTeam
 from ..parsers.showdown_paste import parse_team
@@ -39,8 +41,10 @@ from .base import HttpSource
 SHEET_ID = "1axlwmzPA49rYkqXh7zHvAtSP-TKbM0ijGYBPRflLSWw"
 GVIZ = "https://docs.google.com/spreadsheets/d/{sheet}/gviz/tq?tqx=out:csv&sheet={tab}"
 
-#: format key -> the tab name inside the repository workbook
-TABS = {"reg-mb": "Champions M-B", "reg-ma": "Champions M-A"}
+#: The tab name inside the repository workbook lives in each regulation's own
+#: definition, beside everything else that is true about that regulation.
+def _sheet_tab(format_key: str) -> str | None:
+    return source_config(format_key, "vgcpastes").get("sheet_tab")
 
 # Column layout of the repository sheet. The header row is row index 2 and the
 # columns are spaced out for the sheet's own visual grouping, so positions are
@@ -93,7 +97,7 @@ class VgcPastesSource(HttpSource):
         self.max_builds = int(max_builds or os.environ.get("VGCPASTES_MAX_BUILDS", 60))
 
     def fetch(self, format_key: str) -> Iterator[NormalizedTeam]:
-        tab = TABS.get(format_key)
+        tab = _sheet_tab(format_key)
         if tab is None:
             return
 

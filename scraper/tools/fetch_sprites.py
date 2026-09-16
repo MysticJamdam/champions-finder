@@ -10,7 +10,7 @@ Mirroring makes them same-origin, cache-controlled, and served over the same
 connection as everything else. The pool is only a few hundred entries, so the
 whole mirror is a few megabytes fetched once.
 
-    python scraper/tools/fetch_sprites.py --format reg-mb
+    python scraper/tools/fetch_sprites.py --format reg-mc
 
 Note this copies Pokemon sprite assets locally. That is fine for development;
 redistributing them from a public deployment is a separate question from

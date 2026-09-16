@@ -9,14 +9,30 @@ architecture here. There is no database to keep awake, no cold start between
 typing a Pokémon and seeing the answer, and the app keeps working if your
 connection drops mid-battle.
 
-| | size | on the wire |
-|---|---|---|
-| `reference.json` — the legal pool, items, moves | 0.03 MB | **0.01 MB** |
-| `teams.json` — search index, all 27,990 teams | 6.6 MB | **1.19 MB** |
-| `builds-*.json` — 64 shards, one fetched per team sheet | 9.7 MB | ~30 KB each |
-| sprites | 1.3 MB | cached forever |
+Each regulation is exported into its own directory and fetched only when it is
+opened, so a visit pays for the regulation being played rather than for every
+regulation that has ever been played.
 
-First visit downloads about **1.2 MB** and then searches cost no network at all.
+| `data/reg-mc/` (the default) | size |
+|---|---|
+| `reference.json` — the legal pool, items, moves | 0.03 MB |
+| `teams.json` — search index, 3,187 teams | 0.81 MB |
+| `builds-*.json` — 64 shards, one fetched per team sheet | 1.11 MB (18 KB each) |
+
+| `data/reg-mb/` (fetched only if switched to) | size |
+|---|---|
+| `reference.json` | 0.03 MB |
+| `teams.json` — 38,181 teams | 9.74 MB |
+| `builds-*.json` | 13.12 MB (210 KB each) |
+
+| shared | size |
+|---|---|
+| `formats.json` — which regulations exist, and the default | 0.3 KB |
+| sprites | 1.3 MB, cached forever |
+
+First visit downloads under **1 MB** and then searches cost no network at all.
+Opening M-B costs one 9.7 MB fetch (about 1.9 MB on the wire) and is then cached
+for the session — the page says which regulation it is loading while it does.
 
 Postgres stays exactly where it is. Ingestion, dedup, fingerprints and
 loadout-matched spreads all still happen there — it just becomes a build-time
@@ -36,7 +52,10 @@ docker compose up -d
 .venv/Scripts/python.exe scraper/tools/export_static.py
 ```
 
-Writes `frontend/public/data/`. Takes about 50 seconds for the full corpus.
+Writes one directory per regulation under `frontend/public/data/`, plus
+`formats.json` naming which one the app opens on (`ACTIVE_FORMAT`). Every
+regulation that has teams is exported; any files left from the old single-format
+layout are swept. Takes about a minute for both corpora.
 
 ### 2. Build
 

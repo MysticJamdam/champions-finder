@@ -25,8 +25,11 @@ from __future__ import annotations
 
 import json
 import os
+import re
 from collections.abc import Iterator
 from datetime import datetime, timedelta, timezone
+
+from champions_api.formats import known_keys, source_config, window
 
 from ..core.cache import DocumentCache
 from ..core.models import NormalizedMember, NormalizedTeam
@@ -75,7 +78,7 @@ class LimitlessVgcSource(HttpSource):
         )
         self.max_tournaments = int(raw) or None
 
-    def _list_tournaments(self, wanted: str) -> list[dict]:
+    def _list_tournaments(self, format_key: str) -> list[dict]:
         """Walk the paginated listing until it stops yielding new entries.
 
         The listing is ordered newest-first and mixes formats, so pages are
@@ -92,9 +95,7 @@ class LimitlessVgcSource(HttpSource):
             new = [
                 t
                 for t in rows
-                if (t.get("format") or "").upper() == wanted
-                and t.get("id")
-                and t["id"] not in found
+                if t.get("id") and t["id"] not in found and _belongs(t, format_key)
             ]
             for t in new:
                 found[t["id"]] = t
@@ -103,15 +104,17 @@ class LimitlessVgcSource(HttpSource):
         return list(found.values())
 
     def fetch(self, format_key: str) -> Iterator[NormalizedTeam]:
-        wanted = _format_code(format_key)
-        if wanted is None:
+        if _format_code(format_key) is None:
             return
 
-        tournaments = self._list_tournaments(wanted)
+        tournaments = self._list_tournaments(format_key)
         tournaments.sort(key=lambda t: t.get("date") or "", reverse=True)
         if self.max_tournaments:
             tournaments = tournaments[: self.max_tournaments]
-        print(f"  {len(tournaments)} {wanted} tournaments to fetch")
+        by_name = sum(1 for t in tournaments if not _code_matches(t, format_key))
+        print(f"  {len(tournaments)} {format_key} tournaments to fetch", end="")
+        print(f" ({by_name} of them identified by name, not by the API's format field)"
+              if by_name else "")
 
         by_id = {t["id"]: t for t in tournaments if t.get("id")}
         urls = {f"{API}/tournaments/{tid}/standings": tid for tid in by_id}
@@ -220,13 +223,86 @@ def _to_member(mon: dict) -> NormalizedMember:
     )
 
 
-#: our format keys -> the code Limitless puts in a tournament's `format` field.
-#: Explicit rather than derived: only these are confirmed against live data.
-FORMAT_CODES = {"reg-mb": "M-B", "reg-ma": "M-A"}
-
-
+#: The code Limitless puts in a tournament's `format` field, read from each
+#: regulation's own definition rather than listed here. A source adapter that
+#: carries its own list of regulations is a second place for them to be wrong,
+#: and this one used to offer `reg-ma` — which has no definition at all, so
+#: ingesting it would have listed tournaments and then failed at the database.
+#:
+#: M-C's code is recorded for the day Limitless adopts it. As of 2026-09-16, a
+#: week into the regulation, it has not: all 45 Regulation M-C events on the
+#: site are filed under either "M-B" or "CUSTOM". See _belongs.
 def _format_code(format_key: str) -> str | None:
-    return FORMAT_CODES.get(format_key)
+    return source_config(format_key, "limitless-vgc").get("format_code")
+
+
+def _code_matches(tournament: dict, format_key: str) -> bool:
+    return (tournament.get("format") or "").upper() == _format_code(format_key)
+
+
+#: "Reg M-C", "Champions-MC", "REG MC BO3", "champions M/C #1" — but not the
+#: "mc" inside "Smackdown". The regulation letter is matched only as a
+#: standalone token, with any single separator or none between the two letters:
+#: organisers write the same regulation four different ways, and an event whose
+#: only mistake is a slash should not end up in the previous regulation.
+def _declares(code: str) -> re.Pattern:
+    a, b = code.lower().split("-")
+    return re.compile(rf"(?<![a-z0-9]){a}\W?{b}(?![a-z0-9])", re.I)
+
+
+#: Built from every regulation that has a definition, so the next one is matched
+#: by name the day its format file lands.
+_DECLARES = {
+    key: _declares(code) for key in known_keys() if (code := _format_code(key))
+}
+
+
+def _belongs(tournament: dict, format_key: str) -> bool:
+    """Does this tournament belong to this regulation?
+
+    The API's `format` field is the obvious answer and usually the right one,
+    but it is not evidence of much at a regulation changeover. A week into M-C,
+    Limitless has created no M-C code, so organisers file M-C events under
+    whatever the dropdown still offers: "r/VGC Regulation M-C Kickoff Cup"
+    (165 players) is filed as M-B, "Tenki's Cart Weekly #117 - Reg M-C" as
+    CUSTOM. Reading the field alone finds zero M-C events — all 44 in the
+    current corpus were matched by name — and quietly files several hundred
+    M-C teams as M-B.
+
+    So the name is read too, and believed over the field when the two disagree:
+    an organiser who types "Reg M-C" in the title of an event held during M-C
+    is stating the regulation, while the field may only mean they did not
+    change a dropdown. The date window keeps that from over-reaching — an
+    August event called "Road to M-C" is not an M-C event.
+
+    What this deliberately does NOT do is reassign an event on the strength of
+    its date alone. An event held during M-C, filed as M-B, with a name that
+    says nothing, stays in M-B: there is no evidence either way, and guessing
+    from the calendar would move events that really were M-B side events. Those
+    are the only teams this can still misfile, and only until Limitless adds
+    the code.
+    """
+    claimed = _declared_format(tournament)
+    if claimed is not None:
+        return claimed == format_key
+    return _code_matches(tournament, format_key)
+
+
+def _declared_format(tournament: dict) -> str | None:
+    """The regulation the organiser named in the title, if they named one.
+
+    Only counts inside that regulation's own dates, which is what separates a
+    Regulation M-C event from an M-B event called "Road to M-C" held in August.
+    """
+    played = _to_date(tournament.get("date"))
+    name = tournament.get("name") or ""
+    if played is None or not name:
+        return None
+    for key, rx in _DECLARES.items():
+        starts, ends = window(key)
+        if starts and ends and starts <= played <= ends and rx.search(name):
+            return key
+    return None
 
 
 def _to_datetime(raw: str | None):

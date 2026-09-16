@@ -8,6 +8,14 @@ serving infrastructure.
 
     python scraper/tools/export_static.py
 
+Every regulation that has teams is exported into its own directory, with an
+index at data/formats.json naming them and which one the app opens on. The
+regulations are genuinely separate corpora — different legal pools, different
+metas, and a team belongs to exactly one of them — so they are separate files
+rather than one file with a column to filter on. Switching regulation in the UI
+then costs one fetch of that regulation's index, and nothing is loaded for a
+regulation the user never opens.
+
 Everything the app needs at runtime is resolved HERE, not in the browser.
 Loadout-matched spread references in particular need the whole corpus to
 compute, and shipping the corpus so the browser could compute them would defeat
@@ -61,13 +69,11 @@ def _payload(m: TeamPokemon) -> dict:
     }
 
 
-def main() -> int:
-    OUT.mkdir(parents=True, exist_ok=True)
-    for stale in OUT.glob("builds-*.json"):
+def export_format(db, fmt: Format, out: pathlib.Path) -> dict:
+    """Write one regulation's corpus into its own directory."""
+    out.mkdir(parents=True, exist_ok=True)
+    for stale in out.glob("builds-*.json"):
         stale.unlink()
-
-    db = SessionLocal()
-    fmt = db.execute(select(Format).where(Format.key == settings.active_format)).scalar_one()
 
     pool = list(
         db.execute(
@@ -212,7 +218,7 @@ def main() -> int:
     }
 
     def write(name: str, payload) -> int:
-        path = OUT / name
+        path = out / name
         path.write_text(json.dumps(payload, separators=(",", ":")), encoding="utf-8")
         return path.stat().st_size
 
@@ -223,17 +229,83 @@ def main() -> int:
     }
     shard_total = sum(write(f"builds-{i}.json", shards.get(i, {})) for i in range(SHARDS))
 
-    db.close()
     for name, size in sizes.items():
-        print(f"  {name:16} {size / 1024 / 1024:6.2f} MB")
+        print(f"    {name:16} {size / 1024 / 1024:6.2f} MB")
     print(
-        f"  {'builds-*.json':16} {shard_total / 1024 / 1024:6.2f} MB across {SHARDS} shards"
+        f"    {'builds-*.json':16} {shard_total / 1024 / 1024:6.2f} MB across {SHARDS} shards"
         f"  ({shard_total / SHARDS / 1024:.0f} KB each)"
     )
     print(
-        f"  {manifest['teams']} teams, {manifest['compositions']} compositions, "
+        f"    {manifest['teams']} teams, {manifest['compositions']} compositions, "
         f"{manifest['borrowed_spreads']} borrowed spreads"
     )
+    return manifest
+
+
+def main() -> int:
+    db = SessionLocal()
+
+    # Only regulations that actually have teams. An empty one in the switcher
+    # would be a section that looks broken rather than a section that is empty.
+    populated = {
+        key
+        for key in db.execute(
+            select(Format.key).join(Team, Team.format_id == Format.id).distinct()
+        ).scalars()
+    }
+    formats = [
+        f
+        for f in db.execute(
+            select(Format).order_by(Format.starts_on.desc().nullslast())
+        ).scalars()
+        if f.key in populated
+    ]
+    if not formats:
+        print("no format has any teams — nothing to export")
+        return 1
+
+    default = settings.active_format
+    if default not in {f.key for f in formats}:
+        # Never point the app at a directory that was not written.
+        default = formats[0].key
+        print(f"  !! ACTIVE_FORMAT={settings.active_format} has no teams; "
+              f"defaulting the app to {default}")
+
+    OUT.mkdir(parents=True, exist_ok=True)
+    # Sweep the pre-split layout, where one regulation's files sat at the top
+    # level. Left behind they are dead weight in the deploy and, worse, a second
+    # copy of a corpus that nothing updates.
+    legacy = [*OUT.glob("builds-*.json"), OUT / "reference.json", OUT / "teams.json",
+              OUT / "manifest.json"]
+    stale = [f for f in legacy if f.exists()]
+    for f in stale:
+        f.unlink()
+    if stale:
+        print(f"  removed {len(stale)} files from the pre-split layout")
+
+    index = []
+    for fmt in formats:
+        print(f"  {fmt.key} ({fmt.name})")
+        manifest = export_format(db, fmt, OUT / fmt.key)
+        index.append(
+            {
+                "key": fmt.key,
+                "name": fmt.name,
+                "starts_on": str(fmt.starts_on) if fmt.starts_on else None,
+                "ends_on": str(fmt.ends_on) if fmt.ends_on else None,
+                "teams": manifest["teams"],
+                "compositions": manifest["compositions"],
+                "generated_at": manifest["generated_at"],
+            }
+        )
+
+    (OUT / "formats.json").write_text(
+        json.dumps({"default": default, "formats": index}, separators=(",", ":")),
+        encoding="utf-8",
+    )
+    db.close()
+    print(f"  formats.json     default={default}, "
+          f"{', '.join(f['key'] for f in index)}")
     return 0
 
 

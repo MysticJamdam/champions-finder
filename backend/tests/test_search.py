@@ -28,7 +28,21 @@ def db():
 
 @pytest.fixture(scope="module")
 def sample_team(db) -> Team:
-    return db.execute(select(Team).limit(1)).scalar_one()
+    """A team from the format under test, chosen deterministically.
+
+    The database holds every regulation that has been ingested, and search is
+    scoped to one of them. An unordered `LIMIT 1` picked whichever row Postgres
+    reached first — an M-B team once M-B was loaded — and searching its six in
+    M-C then returned nothing, which reads as the core guarantee failing when
+    it is really being asked about the wrong corpus.
+    """
+    return db.execute(
+        select(Team)
+        .join(Format, Format.id == Team.format_id)
+        .where(Format.key == settings.active_format)
+        .order_by(Team.id)
+        .limit(1)
+    ).scalar_one()
 
 
 def _mons(db, ids: list[int]) -> list[Pokemon]:
@@ -93,9 +107,21 @@ def test_searching_base_species_matches_its_mega(db):
     assert base.id in team.pokemon_ids
 
 
+def _nth_team(db, n: int) -> Team:
+    """The nth team of the format under test — same reason as `sample_team`."""
+    return db.execute(
+        select(Team)
+        .join(Format, Format.id == Team.format_id)
+        .where(Format.key == settings.active_format)
+        .order_by(Team.id)
+        .offset(n)
+        .limit(1)
+    ).scalar_one()
+
+
 def test_partial_ranks_by_overlap(db, sample_team):
-    a = db.execute(select(Team).offset(3).limit(1)).scalar_one()
-    b = db.execute(select(Team).offset(30).limit(1)).scalar_one()
+    a = _nth_team(db, 3)
+    b = _nth_team(db, 30)
     mons = _mons(db, [a.pokemon_ids[0], b.pokemon_ids[0], b.pokemon_ids[1]])
     wanted = {p.base_id or p.id for p in mons}
 

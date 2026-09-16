@@ -2,10 +2,12 @@ import { useCallback, useMemo } from "react";
 import { useSearchParams } from "react-router-dom";
 import { keepPreviousData, useQuery } from "@tanstack/react-query";
 import { AlertTriangle } from "lucide-react";
+import { FormatTabs } from "@/components/FormatTabs";
 import { PokemonCombobox } from "@/components/PokemonCombobox";
 import { SelectedChips } from "@/components/SelectedChips";
 import { TeamRow } from "@/components/TeamRow";
 import { fetchPokemonIndex, searchTeams } from "@/lib/api";
+import { useFormat } from "@/lib/useFormat";
 import { cn } from "@/lib/utils";
 import type { Pokemon } from "@/lib/types";
 
@@ -19,9 +21,12 @@ export function SearchPage() {
     [params],
   );
 
+  const { format, formats, current, setFormat } = useFormat();
+
   const { data: pool = [], isLoading: poolLoading } = useQuery({
-    queryKey: ["pokemon-index"],
-    queryFn: fetchPokemonIndex,
+    queryKey: ["pokemon-index", format],
+    queryFn: () => fetchPokemonIndex(format!),
+    enabled: Boolean(format),
     staleTime: Infinity,
     gcTime: Infinity,
   });
@@ -32,12 +37,25 @@ export function SearchPage() {
     [slugs, bySlug],
   );
 
+  // Picks that exist in the other regulation but not this one. Switching
+  // regulation keeps them in the URL, so the search survives switching back —
+  // but they are not silently pretended away while they cannot match anything.
+  const notLegalHere = useMemo(
+    () => (poolLoading || !pool.length ? [] : slugs.filter((s) => !bySlug.has(s))),
+    [poolLoading, pool.length, slugs, bySlug],
+  );
+
   const setSelected = useCallback(
     (next: Pokemon[]) => {
       const value = next.map((p) => p.slug).join(",");
-      setParams(value ? { p: value } : {}, { replace: false });
+      const updated = new URLSearchParams();
+      if (value) updated.set("p", value);
+      // Carry the regulation through a selection change, if one was chosen.
+      const f = params.get("f");
+      if (f) updated.set("f", f);
+      setParams(updated, { replace: false });
     },
-    [setParams],
+    [params, setParams],
   );
 
   const ids = selected.map((p) => p.id);
@@ -45,9 +63,9 @@ export function SearchPage() {
   // Fires the moment a chip is added — there is no Search button. The previous
   // result set stays on screen while the next loads so the list never blanks.
   const { data, isFetching, isError, isPlaceholderData } = useQuery({
-    queryKey: ["teams", ids],
-    queryFn: ({ signal }) => searchTeams(ids, signal),
-    enabled: ids.length > 0,
+    queryKey: ["teams", format, ids],
+    queryFn: ({ signal }) => searchTeams(format!, ids, signal),
+    enabled: ids.length > 0 && Boolean(format),
     placeholderData: keepPreviousData,
     staleTime: 5 * 60 * 1000,
   });
@@ -75,9 +93,7 @@ export function SearchPage() {
             <span className="font-semibold text-base-100">all</span> of them.
           </p>
         </div>
-        <span className="hidden shrink-0 rounded border border-base-800 px-2 py-1 font-mono text-[10px] uppercase tracking-wider text-base-400 sm:block">
-          Reg M-B
-        </span>
+        <FormatTabs formats={formats} active={format} onSelect={setFormat} />
       </header>
 
       <PokemonCombobox
@@ -88,6 +104,13 @@ export function SearchPage() {
         onRemoveLast={() => setSelected(selected.slice(0, -1))}
       />
 
+      {/* A regulation is fetched when it is opened, and the finished M-B corpus
+          is an order of magnitude bigger than a young one. Saying which
+          regulation is loading beats an empty page that looks broken. */}
+      {poolLoading && current && (
+        <p className="mt-3 text-xs text-base-400">Loading {current.name}…</p>
+      )}
+
       {selected.length > 0 && (
         <div className="mt-3">
           <SelectedChips
@@ -95,6 +118,17 @@ export function SearchPage() {
             onRemove={(p) => setSelected(selected.filter((x) => x.id !== p.id))}
             onClear={() => setSelected([])}
           />
+        </div>
+      )}
+
+      {notLegalHere.length > 0 && current && (
+        <div className="mt-3 flex items-start gap-2 rounded-lg border border-amber-500/30 bg-amber-500/5 px-3 py-2 text-xs text-amber-200/90">
+          <AlertTriangle className="mt-px h-4 w-4 shrink-0" />
+          <span>
+            Not legal in {current.name}:{" "}
+            <span className="font-mono">{notLegalHere.join(", ")}</span> — still
+            in the link, so switching back restores the search.
+          </span>
         </div>
       )}
 

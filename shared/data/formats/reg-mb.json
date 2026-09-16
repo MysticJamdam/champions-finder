@@ -65,6 +65,14 @@
    "basis": "Champions' only Floette is the Eternal Flower form; Mega Floette is the Mega of that form. Sources label it inconsistently."
   }
  },
+ "sources": {
+  "limitless-vgc": {
+   "format_code": "M-B"
+  },
+  "vgcpastes": {
+   "sheet_tab": "Champions M-B"
+  }
+ },
  "provenance": {
   "legal_lists": {
    "url": "https://metavgc.com/guides/pokemon-champions-regulation-m-b-legal-pokemon-items-moves",

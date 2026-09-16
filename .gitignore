@@ -22,3 +22,6 @@ scraper/data/cache/
 frontend/public/data/
 build/
 .vercel/
+
+# Local cache written by `wrangler` when deploying. Machine-specific.
+.wrangler/

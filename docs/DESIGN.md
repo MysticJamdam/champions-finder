@@ -1,6 +1,7 @@
 # Champions Team Finder — Design
 
-Reverse-search engine for Pokémon Champions teams, scoped to **Regulation M-B**.
+Reverse-search engine for Pokémon Champions teams, scoped to **Regulation M-C**
+(9 Sep – 2 Dec 2026). M-B is kept as a loadable format, not deleted.
 
 > During team preview you recognise 2–3 of the opponent's six. You type them in.
 > The app returns every *known, published* team containing **all** of them.
@@ -9,15 +10,15 @@ Reverse-search engine for Pokémon Champions teams, scoped to **Regulation M-B**
 
 ---
 
-## 0. Regulation M-B: what is actually known
+## 0. Regulation M-C: what is actually known
 
 Everything below is sourced, not assumed. Rules are stored in
-`shared/data/formats/reg-mb.json` with a `confidence` marker per rule, and the
+`shared/data/formats/reg-mc.json` with a `confidence` marker per rule, and the
 disputed ones are **not enforced anywhere in the codebase**.
 
 | Fact | Value | Confidence |
 |---|---|---|
-| Active window | 17 Jun 2026 – 9 Sep 2026 | high |
+| Active window | 9 Sep 2026 – 2 Dec 2026 | high |
 | Battle format | Double Battles | high |
 | Battle Team size | 6, bring 4 | high |
 | Level | 50, auto-levelled | high |
@@ -26,8 +27,24 @@ disputed ones are **not enforced anywhere in the codebase**.
 | Natures | Exist, renamed **Stat Alignment**, still ±10% | medium |
 | **Gimmick** | **Mega Evolution** (there is no Tera in Champions) | high |
 | Megas per battle | 1 (team-wide) | **disputed** — not enforced |
-| Item clause | Sources contradict each other | **disputed** — not enforced |
-| Legal pool | 224 Pokémon / 148 items / 502 moves | medium (community list) |
+| Item clause | No two Pokémon hold the same item | medium — **still not enforced** |
+| Legal pool | 258 Pokémon / 166 items / 514 moves | medium (community list) |
+
+M-C is purely additive over M-B: 30 Pokémon, 6 Mega Evolutions, 18 items and 12
+moves arrive, and nothing is removed. Two details of that deserve naming.
+
+**Three species now have two Mega Stones.** Absolite Z, Garchompite Z and
+Lucarionite Z sit beside the plain stones Absol, Garchomp and Lucario already
+had. The stone→Mega mapping reads the trailing letter to tell them apart, which
+previously understood only X and Y; without Z both stones point at the same Mega
+and the three new ones are unreachable.
+
+**The item clause moved, the code did not.** M-B recorded it as `disputed`
+because Victory Road asserted it while the official pokemon.com overview showed
+duplicate Sitrus Berries. For M-C, Victory Road and MetaVGC agree and nothing
+contradicts them, so it is recorded at `medium` — and still enforced nowhere. A
+rule that is not enforced cannot corrupt data if the sources turn out to be
+wrong, and `medium` is not `settled`.
 
 Three schema consequences fall straight out of this, and they are the reason the
 schema below deviates from the one in the brief:
@@ -76,8 +93,8 @@ all 2,261.
 
 A format's name for a species is not always the Pokédex entry being played.
 **Every Floette in Champions is the Eternal Flower form**, and Mega Floette is
-the Mega of that form — so Regulation M-B has exactly one Floette, and it is not
-the Pokédex's base entry.
+the Mega of that form — so the format has exactly one Floette, and it is not the
+Pokédex's base entry.
 
 `species_aliases` records that: the format's own label ("Floette") is kept for
 display while the entry behind it is `floette-eternal`, which gives the right
@@ -105,7 +122,7 @@ the sources, not about the game.
 ## 1. Architecture
 
 ```
-                    shared/data/          ← pokedex.json, formats/reg-mb.json
+                    shared/data/          ← pokedex.json, formats/reg-mc.json
                          │                  (provenance-tracked reference data)
         ┌────────────────┼────────────────┐
         ▼                ▼                ▼
@@ -225,6 +242,51 @@ State lives in the **URL** (`/?p=incineroar,farigiraf,rillaboom`), so back/forwa
 work, results are shareable, and a reload restores instantly. TanStack Query
 caches the search; the species index is cached indefinitely.
 
+### One place knows which regulation is current
+
+`shared/data/formats/index.json` names it, `champions_api/formats.py` reads it,
+and everything else asks: the API's `active_format`, the ingestion CLI, the
+tools, the export's default section. Each regulation's own definition also
+carries how every source spells it, so adding one is a new file plus a
+one-line change to `index.json`.
+
+That was not free to arrive at. The regulation key had been written into the
+API settings, both source adapters, three tools and the tests, and those copies
+disagreed — two adapters offered `reg-ma`, which has no definition file and
+could never have been ingested past the first database write. Scattered
+identity is also what let a test search an M-B team's six inside M-C and report
+the product's core guarantee as broken.
+
+### Regulations are separate sections, not a filter
+
+M-B and M-C are different legal pools with different metas, and every team
+belongs to exactly one of them. Nothing in the product ever wants both at once:
+a search is run against the regulation you are about to play.
+
+So the export writes one directory per regulation with its own `reference.json`,
+`teams.json` and shards, indexed by `data/formats.json`, and the app loads a
+regulation only when you open it. Opening the app pays for the current
+regulation alone — which matters, because the finished M-B corpus is an order of
+magnitude bigger than a regulation three weeks old, and making every user
+download it to search M-C would be paying the cost of history on every visit.
+
+The alternative — one corpus with a format column — would have meant shipping
+both to everyone and filtering in the browser, and a legal pool that is the
+union of two regulations, which is the one thing autocomplete must not be: it
+would offer Rillaboom while you are searching M-B.
+
+The regulation lives in the URL too (`?f=reg-mb`), for the same reason the
+selection does: the same six Pokémon mean different things in each, so a link
+that dropped it would point at the wrong answer rather than a stale one. A bare
+URL means the deploy's default, which is the current regulation.
+
+Switching regulation keeps the selection rather than clearing it. Picks are
+spelled as slugs, which mean the same thing everywhere, so the ones that are
+legal in both carry over — and the ones that are not are **named in a notice
+and left in the URL**, so switching back restores the search exactly. Dropping
+them silently would leave a search that quietly means something narrower than
+what is on screen.
+
 ---
 
 ## 5a. Ranking without a popularity signal
@@ -258,9 +320,19 @@ scraper/champions_ingest/
 ```
 
 Every source subclasses `Source` and yields the same `NormalizedTeam`. Species
-normalization is a four-stage ladder: exact slug → alias table → punctuation/
-whitespace-stripped match → bounded fuzzy match, with anything below threshold
-**rejected and reported** rather than guessed.
+normalization is a five-stage ladder: exact slug → alias table → form
+abbreviation → punctuation/whitespace-stripped match → bounded fuzzy match, with
+anything below threshold **rejected and reported** rather than guessed.
+
+The form-abbreviation rung exists because fuzzy matching is good at absorbing
+typos and bad at knowing what a suffix means. Limitless writes `indeedee-f`,
+which is a 0.94 fuzzy match for `indeedee` — the **male** form, a different
+sprite at team preview. Indeedee-F is one of the most-played Pokémon in M-C, so
+that is not a rounding error; `basculegion-f` and `meowstic-f` have the same
+shape. Gendered suffixes are therefore expanded explicitly, and the ladder is
+run to exhaustion on *both* vocabularies — the legal pool and the whole Pokédex
+— before either is allowed to fuzzy-match. An exact answer from the second
+vocabulary beats a guess from the first.
 
 `polite.py` enforces robots.txt (failing **closed** on an unreadable one) and
 per-host rate limiting for any HTTP source. `HttpSource` refuses to construct
@@ -276,6 +348,38 @@ unless the subclass explicitly declares `automated_access_allowed` with a
 
 Neither is scraped as rendered HTML — both expose structured data, which is
 politer and far less brittle.
+
+### Which regulation a tournament belongs to
+
+Limitless tags each tournament with a `format` code, and for a whole regulation
+that field is the answer. At a changeover it is not.
+
+A week into Regulation M-C, Limitless has not created an M-C code. All 44 M-C
+events on the site are filed under something else — `CUSTOM` or `M-B`,
+including the 165-player *r/VGC Regulation M-C Kickoff Cup*. Reading the field
+alone therefore does two wrong things at once. It finds **zero** M-C events
+(every one of the 2,762 tournament teams in this corpus was matched by name),
+and it quietly files several hundred M-C teams into the M-B corpus, where the
+ones built entirely from M-B-legal species are undetectable.
+
+So the tournament **name** is read too, and believed over the field when the two
+disagree: an organiser who types "Reg M-C" in the title of an event held during
+M-C is stating the regulation, while the field may only mean they never changed
+a dropdown. Two guards keep that from over-reaching:
+
+* The letter is matched as a **token**, not a substring — "Champions-MC" and
+  "BPL MC KICKOFF" count, the "mc" inside "Smackdown" does not.
+* The name only counts **inside that regulation's own dates**, read from its
+  format definition. An M-B event called "Road to M-C" held in August stays in
+  M-B.
+
+What this deliberately does not do is reassign an event on its date alone. An
+event held during M-C, filed as M-B, whose name says nothing, stays in M-B:
+there is no evidence either way, and reading the calendar as evidence would move
+genuine M-B side events. Those are the only teams still misfiled, and only until
+Limitless adds the code — at which point the `FORMAT_CODES` entry that already
+names `M-C` starts matching and the name rule simply stops being the only thing
+finding them.
 
 ### Keeping ingestion fast without being rude
 

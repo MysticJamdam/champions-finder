@@ -6,6 +6,10 @@
  * from the request path entirely — a search costs no network at all once the
  * index is loaded, which matters most in the situation this app exists for.
  *
+ * Each regulation is a separate corpus in its own directory, loaded on demand:
+ * opening the app fetches one regulation's index, and the other is fetched only
+ * if the user switches to it.
+ *
  * The matching rules mirror the server exactly (see backend search.py):
  * matching is form-exact because every form is a distinct sprite at team
  * preview, with Mega Evolution the one exception, because it happens during the
@@ -13,6 +17,8 @@
  */
 import type {
   Build,
+  FormatIndex,
+  FormatSummary,
   Item,
   Move,
   Pokemon,
@@ -24,6 +30,8 @@ import type {
 } from "./types";
 
 const DATA = "/data";
+
+const dataUrl = (format: string, file: string) => `${DATA}/${format}/${file}`;
 const PAGE = 25;
 
 // Column order of a row in teams.json. Positional to keep the file small —
@@ -70,7 +78,9 @@ interface Bundle {
   moves: Map<number, Move>;
 }
 
-let bundlePromise: Promise<Bundle> | null = null;
+/** One bundle per regulation, so switching back costs nothing. */
+const bundles = new Map<string, Promise<Bundle>>();
+let formatIndexPromise: Promise<FormatIndex> | null = null;
 
 async function getJson<T>(path: string, signal?: AbortSignal): Promise<T> {
   const res = await fetch(path, { signal });
@@ -78,13 +88,25 @@ async function getJson<T>(path: string, signal?: AbortSignal): Promise<T> {
   return res.json() as Promise<T>;
 }
 
-/** Loaded once per session; both files are immutable for a given deploy. */
-export function loadBundle(): Promise<Bundle> {
-  if (bundlePromise) return bundlePromise;
-  bundlePromise = (async () => {
+/**
+ * The regulations this deploy carries, and which one to open on.
+ *
+ * Read from the export rather than hardcoded, so adding next regulation is a
+ * scraper run and an export — the UI learns about it from the data.
+ */
+export function fetchFormats(): Promise<FormatIndex> {
+  if (!formatIndexPromise) formatIndexPromise = getJson<FormatIndex>(`${DATA}/formats.json`);
+  return formatIndexPromise;
+}
+
+/** Loaded once per regulation per session; the files are immutable per deploy. */
+export function loadBundle(format: string): Promise<Bundle> {
+  const cached = bundles.get(format);
+  if (cached) return cached;
+  const promise = (async () => {
     const [reference, rows] = await Promise.all([
-      getJson<Reference>(`${DATA}/reference.json`),
-      getJson<Row[]>(`${DATA}/teams.json`),
+      getJson<Reference>(dataUrl(format, "reference.json")),
+      getJson<Row[]>(dataUrl(format, "teams.json")),
     ]);
 
     const pokemon = new Map<number, Pokemon>();
@@ -142,11 +164,18 @@ export function loadBundle(): Promise<Bundle> {
       ),
     };
   })();
-  return bundlePromise;
+  bundles.set(format, promise);
+  return promise;
 }
 
-export async function fetchPokemonIndex(): Promise<Pokemon[]> {
-  return (await loadBundle()).pokemonList;
+/** The regulation as its own export records it. */
+export async function fetchFormat(format: string): Promise<FormatSummary> {
+  const b = await loadBundle(format);
+  return { key: b.reference.format.key, name: b.reference.format.name };
+}
+
+export async function fetchPokemonIndex(format: string): Promise<Pokemon[]> {
+  return (await loadBundle(format)).pokemonList;
 }
 
 /**
@@ -207,10 +236,11 @@ function rank(a: Row, z: Row): number {
 }
 
 export async function searchTeams(
+  format: string,
   ids: number[],
   signal?: AbortSignal,
 ): Promise<TeamSearchResponse> {
-  const b = await loadBundle();
+  const b = await loadBundle(format);
   if (signal?.aborted) throw new DOMException("aborted", "AbortError");
 
   const picks = ids.map((id) => b.pokemon.get(id)).filter((p): p is Pokemon => Boolean(p));
@@ -285,23 +315,26 @@ interface ShardEntry {
   ref?: { slots: Record<string, Record<string, number>>; team_id: number; source_id: number; player: string };
 }
 
-const shardCache = new Map<number, Promise<Record<string, ShardEntry>>>();
+// Keyed by regulation as well as shard number: team ids are unique across the
+// whole corpus, but each regulation ships its own set of shard files.
+const shardCache = new Map<string, Promise<Record<string, ShardEntry>>>();
 
-function loadShard(id: number, shards: number) {
+function loadShard(format: string, id: number, shards: number) {
   const n = ((id % shards) + shards) % shards;
-  let p = shardCache.get(n);
+  const key = `${format}:${n}`;
+  let p = shardCache.get(key);
   if (!p) {
-    p = getJson<Record<string, ShardEntry>>(`${DATA}/builds-${n}.json`);
-    shardCache.set(n, p);
+    p = getJson<Record<string, ShardEntry>>(dataUrl(format, `builds-${n}.json`));
+    shardCache.set(key, p);
   }
   return p;
 }
 
-export async function fetchTeam(id: number): Promise<TeamDetail> {
-  const b = await loadBundle();
+export async function fetchTeam(format: string, id: number): Promise<TeamDetail> {
+  const b = await loadBundle(format);
   const row = b.byId.get(id);
   if (!row) throw new Error(`Team ${id} not found`);
-  const shard = await loadShard(id, b.reference.shards);
+  const shard = await loadShard(format, id, b.reference.shards);
   const entry = shard[String(id)];
   if (!entry) throw new Error(`Team ${id} has no build detail`);
 

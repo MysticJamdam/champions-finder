@@ -138,7 +138,20 @@ class FormatVocabulary:
         )
 
     def resolve_species(self, raw: str) -> ResolvedSpecies | None:
-        hit = self._species_resolver.resolve(raw)
+        # Both vocabularies are asked for an exact answer before either is
+        # allowed to guess. The pool is the smaller, more authoritative set, so
+        # it goes first — but its fuzzy stage must not pre-empt an exact hit in
+        # the other: "meowstic-f" is a 0.94 fuzzy match for pool entry
+        # "Meowstic" and an exact match for the form meowstic-female, and the
+        # fuzzy answer is the wrong sprite.
+        hit = self._species_resolver.resolve_exact(raw)
+        if hit is None:
+            form = self._form_resolver.resolve_exact(raw)
+            resolved = self._legal_form(form["slug"]) if form is not None else None
+            if resolved is not None:
+                return resolved
+            hit = self._species_resolver.resolve(raw)
+
         if hit is not None:
             p = self.pokemon[hit["slug"]]
             base = self.db.get(Pokemon, p.base_id) if p.base_id else p
@@ -147,10 +160,9 @@ class FormatVocabulary:
         # Not in the legal pool. Try to read it as a form of a legal species.
         form = self._form_resolver.resolve(raw)
         if form is not None:
-            p = self._all_pokemon[form["slug"]]
-            base = self.db.get(Pokemon, p.base_id) if p.base_id else None
-            if base is not None and base.slug in self.legal_base_slugs:
-                return ResolvedSpecies(pokemon=p, base=base)
+            resolved = self._legal_form(form["slug"])
+            if resolved is not None:
+                return resolved
 
         # Still nothing. Some sources use form names the Pokedex does not carry
         # ("Maushold-Four" for maushold-family-of-four, "Sinistcha-Masterpiece").
@@ -169,6 +181,14 @@ class FormatVocabulary:
                     return ResolvedSpecies(pokemon=base, base=base)
 
         return None
+
+    def _legal_form(self, slug: str) -> ResolvedSpecies | None:
+        """A Pokedex form, accepted only when its base species is legal here."""
+        p = self._all_pokemon[slug]
+        base = self.db.get(Pokemon, p.base_id) if p.base_id else None
+        if base is None or base.slug not in self.legal_base_slugs:
+            return None
+        return ResolvedSpecies(pokemon=p, base=base)
 
     def mega_form(self, item: Item | None, base: Pokemon) -> Pokemon | None:
         """The Mega this species becomes while holding this stone, if any.

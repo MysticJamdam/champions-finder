@@ -5,8 +5,18 @@ No database required. The DB-backed search is covered in test_search.py.
 
 from __future__ import annotations
 
+import json
+import pathlib
+
 import pytest
-from champions_api.services.naming import SpeciesResolver, mega_variants, slugify, squash
+from champions_api.seeds.load_reference import _is_mega_stone
+from champions_api.services.naming import (
+    SpeciesResolver,
+    gender_variants,
+    mega_variants,
+    slugify,
+    squash,
+)
 from champions_ingest.core.models import (
     SP_PER_STAT_MAX,
     SP_TOTAL_MAX,
@@ -15,6 +25,8 @@ from champions_ingest.core.models import (
     evs_to_stat_points,
 )
 from champions_ingest.dedup.fingerprint import build_fingerprint, species_fingerprint
+from champions_api.formats import known_keys
+from champions_ingest.sources.limitless_vgc import _belongs
 from champions_ingest.parsers.showdown_paste import (
     looks_like_stat_points,
     parse_member,
@@ -29,6 +41,8 @@ POOL = [
     {"slug": "mr-rime", "name": "Mr-Rime", "display_name": "Mr-Rime"},
     {"slug": "kommo-o", "name": "Kommo-O", "display_name": "Kommo-O"},
     {"slug": "farigiraf", "name": "Farigiraf", "display_name": "Farigiraf"},
+    {"slug": "indeedee", "name": "Indeedee", "display_name": "Indeedee"},
+    {"slug": "indeedee-female", "name": "Indeedee-Female", "display_name": "Indeedee-Female"},
 ]
 
 
@@ -58,6 +72,9 @@ class TestSpeciesResolution:
             ("Kommo-o", "kommo-o"),
             # nickname in parentheses, Showdown style
             ("Sizzler (Incineroar)", "incineroar"),
+            # Limitless abbreviates the gendered forms
+            ("indeedee-f", "indeedee-female"),
+            ("Indeedee-F", "indeedee-female"),
         ],
     )
     def test_resolves(self, resolver, raw, expected):
@@ -65,18 +82,35 @@ class TestSpeciesResolution:
         assert hit is not None, f"failed to resolve {raw!r}"
         assert hit["slug"] == expected
 
-    @pytest.mark.parametrize("raw", ["", "   ", "Pikachuuuuuuuuu", "Rillaboom", "asdfghjkl"])
+    @pytest.mark.parametrize("raw", ["", "   ", "Pikachuuuuuuuuu", "Flutter Mane", "asdfghjkl"])
     def test_rejects_rather_than_guesses(self, resolver, raw):
         """Anything not clearly in the pool must resolve to None.
 
-        Rillaboom is a real Pokemon but is NOT legal in Regulation M-B, so it
-        must not fuzzy-match onto something that is.
+        Flutter Mane is a real Pokemon that no Champions regulation has made
+        legal, so it must not fuzzy-match onto something that is.
         """
         assert resolver.resolve(raw) is None
 
     def test_base_and_mega_stay_distinct(self, resolver):
         assert resolver.resolve("Metagross")["slug"] == "metagross"
         assert resolver.resolve("Mega Metagross")["slug"] == "metagross-mega"
+
+    def test_gendered_form_is_not_absorbed_by_its_base(self, resolver):
+        """"indeedee-f" is a 0.94 fuzzy match for "indeedee" — the MALE form.
+
+        Indeedee-F is one of the most played Pokemon in Regulation M-C and a
+        different sprite at team preview, so losing the suffix to the fuzzy
+        stage would put the wrong Pokemon on hundreds of teams.
+        """
+        assert resolver.resolve("indeedee-f")["slug"] == "indeedee-female"
+        assert resolver.resolve("indeedee")["slug"] == "indeedee"
+
+    def test_resolve_exact_does_not_guess(self, resolver):
+        """The stage that lets a caller try a second vocabulary before fuzzing."""
+        assert resolver.resolve_exact("Incineroar")["slug"] == "incineroar"
+        assert resolver.resolve_exact("Sizzler (Incineroar)")["slug"] == "incineroar"
+        assert resolver.resolve_exact("Inceneroar") is None
+        assert resolver.resolve("Inceneroar")["slug"] == "incineroar"
 
 
 def test_slugify_and_squash():
@@ -90,6 +124,14 @@ def test_mega_variants():
     assert "metagross-mega" in mega_variants("mega-metagross")
     assert "raichu-mega-x" in mega_variants("mega-raichu-x")
     assert mega_variants("incineroar") == []
+
+
+def test_gender_variants():
+    assert gender_variants("indeedee-f") == ["indeedee-female"]
+    assert gender_variants("meowstic-m") == ["meowstic-male"]
+    assert gender_variants("incineroar") == []
+    # "-o" is not a gender suffix, and Kommo-o must not become "kommo-male".
+    assert gender_variants("kommo-o") == []
 
 
 class TestFingerprints:
@@ -241,3 +283,128 @@ def _team(members: list[NormalizedMember]) -> NormalizedTeam:
     return NormalizedTeam(
         source_key="t", source_team_key="t1", format_key="reg-mb", members=members
     )
+
+
+class TestMegaStoneLettering:
+    """Regulation M-C put a second stone on three species that already had one.
+
+    Absolite and Absolite Z are different stones producing different Pokemon.
+    A stone that is not recognised as a stone is never linked to a Mega at all,
+    and a stone whose letter is not read is linked to the wrong one — either
+    way every team holding it is mislabelled.
+    """
+
+    @pytest.mark.parametrize(
+        "name", ["Absolite", "Absolite Z", "Charizardite X", "Raichunite Y", "Salamencite"]
+    )
+    def test_stones_are_recognised(self, name):
+        assert _is_mega_stone(name)
+
+    @pytest.mark.parametrize("name", ["Sitrus Berry", "Leek", "Rocky Helmet", "White Herb"])
+    def test_non_stones_are_not(self, name):
+        assert not _is_mega_stone(name)
+
+    def test_lettered_stones_reach_different_megas(self):
+        """The whole point of reading the letter."""
+        pokedex = json.loads(
+            (pathlib.Path(__file__).resolve().parents[2] / "shared/data/pokedex.json")
+            .read_text(encoding="utf-8")
+        )
+        slugs = {p["slug"] for p in pokedex["pokemon"]}
+        for base in ("absol", "garchomp", "lucario"):
+            assert f"{base}-mega" in slugs and f"{base}-mega-z" in slugs
+
+
+class TestLimitlessFormatRouting:
+    """Which regulation a Limitless tournament belongs to.
+
+    Two days into Regulation M-C, Limitless had not created an M-C format code:
+    every M-C event was filed under M-B or CUSTOM, so reading the field alone
+    both finds no M-C events and files M-C teams as M-B.
+    """
+
+    def _t(self, fmt, name, day):
+        return {"id": "x", "format": fmt, "name": name, "date": f"{day}T12:00:00.000Z"}
+
+    def test_name_beats_a_stale_format_field(self):
+        t = self._t("M-B", "r/VGC Regulation M-C Kickoff Cup", "2026-09-09")
+        assert _belongs(t, "reg-mc")
+        assert not _belongs(t, "reg-mb")
+
+    @pytest.mark.parametrize(
+        "name",
+        [
+            "Tenki's Cart Weekly #117 - Reg M-C",
+            "BPL MC KICKOFF TOURNAMENT",
+            "Sitrus-Series|Champions-MC|$50 to First|#75",
+            "WARTORTLE WEDNESDAYS #65 REG M-C BO3 OTS",
+        ],
+    )
+    def test_custom_events_that_name_the_regulation(self, name):
+        assert _belongs(self._t("CUSTOM", name, "2026-09-10"), "reg-mc")
+
+    @pytest.mark.parametrize(
+        "name",
+        [
+            "GRAVEMINE CIRCUT #01 (M-C)",
+            "Circuito VGC #7 REG MC | Z2 Gaming",
+            "VGC Trainer School; champions M/C #1",
+        ],
+    )
+    def test_organisers_spell_the_regulation_four_ways(self, name):
+        """M-C, MC and M/C all appear in real titles for the same regulation.
+
+        The slash cost 13 teams: the event was filed as M-B by a stale dropdown
+        and its title was the only evidence, so a separator the matcher did not
+        know put a Regulation M-C event into the M-B corpus.
+        """
+        assert _belongs(self._t("CUSTOM", name, "2026-09-13"), "reg-mc")
+
+    def test_a_previous_regulation_side_event_is_left_alone(self):
+        """"VGC UU Regulation M-B Weekly #6", held during M-C, is still M-B.
+
+        Real events, and the reason a regulation is not decided by the calendar:
+        both were held after M-B ended and both really were M-B.
+        """
+        for name in ("VGC UU Regulation M-B Weekly #6", "IV Clash - Reg. M-B"):
+            t = self._t("M-B", name, "2026-09-12")
+            assert _belongs(t, "reg-mb")
+            assert not _belongs(t, "reg-mc")
+
+    def test_the_letter_is_a_token_not_a_substring(self):
+        """"Smackdown" contains "mc". It is not a Regulation M-C declaration."""
+        t = self._t("CUSTOM", "Pokepal Smackdown #157", "2026-09-10")
+        assert not _belongs(t, "reg-mc")
+
+    def test_an_unnamed_event_keeps_its_format_field(self):
+        """No evidence either way — the field is all there is, so it stands."""
+        t = self._t("M-B", "Off Meta Fight Club #2", "2026-09-10")
+        assert _belongs(t, "reg-mb")
+        assert not _belongs(t, "reg-mc")
+
+    def test_the_name_only_counts_inside_the_regulation_dates(self):
+        """An M-B event called "Road to M-C" in August is still an M-B event."""
+        t = self._t("M-B", "Road to M-C practice", "2026-08-20")
+        assert _belongs(t, "reg-mb")
+        assert not _belongs(t, "reg-mc")
+
+    def test_every_event_lands_in_at_most_one_regulation(self):
+        """Checked against every regulation that has a definition, not a list
+        written here — a list in the test is one more place to forget."""
+        events = [
+            self._t("M-B", "r/VGC Regulation M-C Kickoff Cup", "2026-09-09"),
+            self._t("CUSTOM", "Tenki's Cart Weekly - Reg M-C", "2026-09-10"),
+            self._t("M-B", "Off Meta Fight Club #2", "2026-09-10"),
+            self._t("M-B", "VGC UU Regulation M-B Weekly #6", "2026-09-12"),
+        ]
+        for t in events:
+            assert sum(_belongs(t, k) for k in known_keys()) <= 1
+
+    def test_a_regulation_exists_only_if_it_has_a_definition(self):
+        """`reg-ma` was offered by two source adapters and defined by neither.
+
+        Ingesting it would have listed tournaments, fetched standings and then
+        failed at the database, because no reg-ma.json has ever been written.
+        """
+        assert "reg-ma" not in known_keys()
+        assert _belongs(self._t("M-A", "An M-A event", "2026-05-01"), "reg-ma") is False

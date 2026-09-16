@@ -4,7 +4,7 @@ Idempotent: safe to re-run after updating shared/data. Reference data only —
 this never creates teams. Sample teams come from scraper's dev-sample source.
 
     python -m champions_api.seeds.load_reference
-    python -m champions_api.seeds.load_reference --format reg-mb
+    python -m champions_api.seeds.load_reference --format reg-mc
 """
 
 from __future__ import annotations
@@ -32,7 +32,7 @@ from ..models import (
 )
 from ..services.naming import SpeciesResolver, slugify, squash
 
-MEGA_STONE_HINT = ("ite", "ite x", "ite y")
+MEGA_STONE_HINT = ("ite", "ite x", "ite y", "ite z")
 
 
 def load_pokedex(db: Session) -> dict[str, Pokemon]:
@@ -188,7 +188,13 @@ def link_mega_stones(db: Session, pokedex: dict[str, Pokemon], verbose: bool = T
     Blastoisinite -> blastoise, Sablenite -> sableye, Manectite -> manectric,
     Heracronite -> heracross. So each stone is matched to the base species it
     shares the longest prefix with, among species that actually have a Mega
-    form, and X/Y variants are resolved by the trailing letter.
+    form, and lettered variants are resolved by the trailing letter.
+
+    Regulation M-C added a third letter: Absolite Z, Garchompite Z and
+    Lucarionite Z sit beside the plain stones those species already had, so the
+    letter is what separates Mega Absol from Mega Absol Z. Reading the letter
+    off only X and Y would map both stones to the same Mega and leave the three
+    new ones unreachable.
 
     The full mapping is printed because a wrong link here would mislabel a
     Pokemon on every team that holds the stone.
@@ -205,7 +211,7 @@ def link_mega_stones(db: Session, pokedex: dict[str, Pokemon], verbose: bool = T
     for item in db.execute(select(Item).where(Item.is_mega_stone)).scalars():
         stem = squash(item.name)
         variant = None
-        if stem.endswith(("x", "y")) and len(stem) > 4:
+        if stem.endswith(("x", "y", "z")) and len(stem) > 4:
             # "charizarditey" -> stem "charizardite", variant "y"
             variant = stem[-1]
             stem = stem[:-1]
@@ -350,7 +356,7 @@ def _is_mega_stone(name: str) -> bool:
     n = name.lower().rstrip()
     if n.endswith(" berry"):
         return False
-    stem = n[:-2].strip() if n.endswith((" x", " y")) else n
+    stem = n[:-2].strip() if n.endswith((" x", " y", " z")) else n
     return stem.endswith("ite") or stem.endswith("nite")
 
 

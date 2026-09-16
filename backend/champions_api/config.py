@@ -4,6 +4,8 @@ import pathlib
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from . import formats
+
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[2]
 SHARED_DATA = REPO_ROOT / "shared" / "data"
 
@@ -22,7 +24,11 @@ class Settings(BaseSettings):
     #: Set on platforms that freeze the process between requests, so the engine
     #: keeps no connection pool of its own.
     serverless: bool = False
-    active_format: str = "reg-mb"
+    #: Which regulation everything is scoped to. The default is whatever
+    #: shared/data/formats/index.json names as current — one place, not a
+    #: constant repeated in every module that needs it. ACTIVE_FORMAT in the
+    #: environment still overrides it for a single machine.
+    active_format: str = formats.current_key()
     cors_origins: str = "http://localhost:5173"
     # Served from the frontend's own origin by default. Hotlinking the upstream
     # sprite repo cost an extra DNS + TLS handshake and ~52 ms per sprite across
@@ -39,7 +45,7 @@ class Settings(BaseSettings):
         return SHARED_DATA / "pokedex.json"
 
     def format_path(self, key: str) -> pathlib.Path:
-        return SHARED_DATA / "formats" / f"{key}.json"
+        return formats.format_path(key)
 
 
 settings = Settings()

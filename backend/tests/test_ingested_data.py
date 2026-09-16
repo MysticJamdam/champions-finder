@@ -11,7 +11,7 @@ import json
 import pytest
 from champions_api.config import settings
 from champions_api.db import SessionLocal
-from champions_api.models import Build, BuildMove, Pokemon, Team, TeamPokemon
+from champions_api.models import Build, BuildMove, Format, Pokemon, Team, TeamPokemon
 from champions_api.services.naming import slugify
 from sqlalchemy import func, select
 
@@ -210,8 +210,29 @@ def test_spread_reference_matches_slot_for_slot(db):
     """
     from champions_api.services.spreads import find_spread_reference
 
+    # Only a spread-less team can borrow, and those that find a match are a few
+    # percent of the corpus — an arbitrary slice of 400 teams contained none of
+    # them, and the check skipped itself precisely when the feature was live.
+    #
+    # Scoped to one format and ordered, so this either runs or skips for a
+    # reason, rather than varying with whatever order Postgres returns rows in:
+    # an unordered LIMIT over two regulations made the same test skip on one
+    # run and pass on the next.
+    spreadless = (
+        select(TeamPokemon.team_id)
+        .join(Build, Build.team_pokemon_id == TeamPokemon.id)
+        .where(Build.stat_points.is_(None))
+    )
     candidates = db.execute(
-        select(Team).where(Team.loadout_fingerprint.isnot(None)).limit(400)
+        select(Team)
+        .join(Format, Format.id == Team.format_id)
+        .where(
+            Format.key == settings.active_format,
+            Team.loadout_fingerprint.isnot(None),
+            Team.id.in_(spreadless),
+        )
+        .order_by(Team.id)
+        .limit(2000)
     ).scalars().all()
 
     checked = 0

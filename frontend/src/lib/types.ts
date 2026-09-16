@@ -63,6 +63,28 @@ export interface Source {
   is_sample: boolean;
 }
 
+/** Just enough of a Format to label the page. */
+export interface FormatSummary {
+  key: string;
+  name: string;
+}
+
+/** One selectable regulation, as data/formats.json describes it. */
+export interface FormatOption extends FormatSummary {
+  starts_on: string | null;
+  ends_on: string | null;
+  teams: number;
+  compositions: number;
+}
+
+/** data/formats.json: the regulations this deploy carries. */
+export interface FormatIndex {
+  /** Key of the regulation the app opens on. */
+  default: string;
+  /** Newest regulation first. */
+  formats: FormatOption[];
+}
+
 export interface Format {
   id: number;
   key: string;
@@ -119,6 +141,6 @@ export const STAT_LABELS: Record<string, string> = {
   spd: "SpD",
   spe: "Spe",
 };
-/** Regulation M-B stat point limits. */
+/** Stat point limits. Unchanged from Regulation M-B through M-C. */
 export const SP_TOTAL_MAX = 66;
 export const SP_PER_STAT_MAX = 32;

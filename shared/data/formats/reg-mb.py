@@ -77,6 +77,18 @@ RULES = {
     "time_limits": {"game": "20 minutes", "per_move": "45 seconds", "confidence": "medium"},
 }
 
+# How each ingestion source spells this regulation.
+#
+# It lives with the regulation rather than in the source adapters, because it
+# is a fact about the regulation: adding the next one should not mean editing
+# every source that can fetch it. `limitless_code` is also what the title
+# matcher looks for when Limitless has not yet created the code (see
+# sources/limitless_vgc.py).
+SOURCES = {
+    "limitless-vgc": {"format_code": "M-B"},
+    "vgcpastes": {"sheet_tab": "Champions M-B"},
+}
+
 STARTS = "2026-06-17"
 ENDS = "2026-09-09"
 
@@ -232,6 +244,7 @@ def main() -> int:
         "ends_on": ENDS,
         "rules": RULES,
         "species_aliases": SPECIES_ALIASES,
+        "sources": SOURCES,
         "provenance": PROVENANCE,
         "legal_pokemon": parse(LEGAL_POKEMON),
         "legal_items": parse(LEGAL_ITEMS),

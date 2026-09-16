@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import { ExternalLink } from "lucide-react";
 import { PokemonSprite } from "./PokemonSprite";
 import { cn, formatDate } from "@/lib/utils";
@@ -13,6 +13,12 @@ function tier(appearances: number): "dominant" | "common" | "seen" | "rare" {
 }
 
 export function TeamRow({ team }: { team: TeamSummary }) {
+  // The team sheet is loaded from its own regulation's export, so the link has
+  // to say which one — a team id alone does not identify a shard file.
+  const [params] = useSearchParams();
+  const f = params.get("f");
+  const formatQuery = f ? `?f=${encodeURIComponent(f)}` : "";
+
   const full = team.match_count === team.searched_count && team.searched_count > 0;
   const t = tier(team.appearances);
   const searching = team.searched_count > 0;
@@ -30,7 +36,7 @@ export function TeamRow({ team }: { team: TeamSummary }) {
         "hover:bg-base-850",
       )}
     >
-      <Link to={`/team/${team.id}`} className="block px-3 py-2.5">
+      <Link to={`/team/${team.id}${formatQuery}`} className="block px-3 py-2.5">
         <div className="flex items-center gap-3">
           {/* Usage sits in a fixed gutter so counts line up down the column and
               the drop from 877 to 4 is visible without reading any of them. */}

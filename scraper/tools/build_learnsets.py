@@ -4,7 +4,7 @@ Used only to generate *legal* development sample data. Without this, sample
 teams would carry moves the species cannot learn, which makes the UI misleading
 to look at while developing.
 
-    python scraper/tools/build_learnsets.py --format reg-mb
+    python scraper/tools/build_learnsets.py --format reg-mc
 
 Output: shared/data/learnsets.reg-mb.json
 """
@@ -18,6 +18,8 @@ import re
 import sys
 import time
 import urllib.request
+
+from champions_api.formats import current_key
 
 API = "https://pokeapi.co/api/v2"
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -36,7 +38,7 @@ def fetch(url: str) -> dict:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--format", default="reg-mb")
+    ap.add_argument("--format", default=current_key())
     args = ap.parse_args()
 
     dex = json.loads((ROOT / "shared" / "data" / "pokedex.json").read_text(encoding="utf-8"))
